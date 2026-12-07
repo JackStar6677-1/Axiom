@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "axiom-framework"
-version = "0.1.0"
-description = "PROJECT AXIOM: Computational Research of Information, Hidden Interactions, and Spacetime"
+version = "0.3.0"
+description = "PROJECT AXIOM: Autonomous Scientific Discovery, Real Anomaly Forensics, Auditory Lab, and Computational Physics Framework"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

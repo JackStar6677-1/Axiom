@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="PROJECT AXIOM Verified Scientific Metrics Dashboard">
+  <defs>
+    <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="barSlate" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="barRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE123C"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" rx="16" fill="url(#dashBg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="32" y="34" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.4">
+    MEASURED SCIENTIFIC TELEMETRY · EXP-001 TO EXP-050 (ZERO FABRICATED METRICS)
+  </text>
+  <text x="1168" y="34" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#64748B">
+    JackStar Observatory · v0.3.0
+  </text>
+
+  <!-- Top Row: 6 KPI Cards -->
+  <g transform="translate(32, 50)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="178" height="86" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="14" y="22" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">REAL PUBLIC DATA</text>
+    <text x="14" y="52" font-family="'Segoe UI', Inter, sans-serif" font-size="26" font-weight="800" fill="#38BDF8">324.26 MB</text>
+    <text x="14" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#64748B">29 SHA-256 datasets</text>
+
+    <!-- Card 2 -->
+    <rect x="192" y="0" width="178" height="86" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="206" y="22" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">GBT X-BAND SCAN</text>
+    <text x="206" y="52" font-family="'Segoe UI', Inter, sans-serif" font-size="26" font-weight="800" fill="#A5B4FC">5.66M ch</text>
+    <text x="206" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#64748B">6-scan ABACAD cadence</text>
+
+    <!-- Card 3 -->
+    <rect x="384" y="0" width="178" height="86" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="398" y="22" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">GW170814 CLOSURE</text>
+    <text x="398" y="52" font-family="'Segoe UI', Inter, sans-serif" font-size="26" font-weight="800" fill="#34D399">0.0000 ms</text>
+    <text x="398" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#64748B">H1·L1·V1 exact residual</text>
+
+    <!-- Card 4 -->
+    <rect x="576" y="0" width="178" height="86" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="590" y="22" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">TABBY'S STAR Q16</text>
+    <text x="590" y="52" font-family="'Segoe UI', Inter, sans-serif" font-size="26" font-weight="800" fill="#FBBF24">20.72% dip</text>
+    <text x="590" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#64748B">47.67σ · 2,060.2 hrs</text>
+
+    <!-- Card 5 -->
+    <rect x="768" y="0" width="178" height="86" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="782" y="22" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">NEXUS-SSH (TIER 2)</text>
+    <text x="782" y="52" font-family="'Segoe UI', Inter, sans-serif" font-size="26" font-weight="800" fill="#C084FC">0.00% BER</text>
+    <text x="782" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#64748B">100% CRC · 0% at ε=0</text>
+
+    <!-- Card 6 -->
+    <rect x="960" y="0" width="176" height="86" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="974" y="22" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">SUITE &amp; INVARIANTS</text>
+    <text x="974" y="52" font-family="'Segoe UI', Inter, sans-serif" font-size="26" font-weight="800" fill="#34D399">33 / 26</text>
+    <text x="974" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#64748B">Tests · Audit PASS</text>
+  </g>
+
+  <!-- Left Benchmark Panel: EXP-050 Reserved GBT ON-3/OFF-3 Paired Bootstrap -->
+  <g transform="translate(32, 154)">
+    <rect x="0" y="0" width="554" height="202" rx="12" fill="#0F172A" stroke="#1E293B"/>
+    <text x="18" y="26" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
+      EXP-050 · Reserved GBT ON-3/OFF-3 ROC-AUC (Real Background + Blind Injections)
+    </text>
+    <text x="18" y="43" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">
+      Paired bootstrap ΔAUC = +0.233, 95% CI [+0.145, +0.324], p = 0.001 · Tier 1/Injection Audit
+    </text>
+
+    <!-- Bar 1: AXIOM Cortex -->
+    <text x="18" y="76" font-family="'Segoe UI', sans-serif" font-size="12" fill="#E2E8F0">AXIOM Cortex (Unsupervised)</text>
+    <rect x="200" y="63" width="280" height="18" rx="4" fill="#1E293B"/>
+    <rect x="200" y="63" width="265" height="18" rx="4" fill="url(#barCyan)"/>
+    <text x="490" y="77" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">0.947</text>
+
+    <!-- Bar 2: Audited Triage -->
+    <text x="18" y="110" font-family="'Segoe UI', sans-serif" font-size="12" fill="#CBD5E1">Audited Triage (Calibrated)</text>
+    <rect x="200" y="97" width="280" height="18" rx="4" fill="#1E293B"/>
+    <rect x="200" y="97" width="214" height="18" rx="4" fill="url(#barAmber)"/>
+    <text x="490" y="111" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#FBBF24">0.764</text>
+
+    <!-- Bar 3: Linear Dedrift -->
+    <text x="18" y="144" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94A3B8">Linear Doppler Dedrift</text>
+    <rect x="200" y="131" width="280" height="18" rx="4" fill="#1E293B"/>
+    <rect x="200" y="131" width="200" height="18" rx="4" fill="url(#barSlate)"/>
+    <text x="490" y="145" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8">0.713</text>
+
+    <!-- Honest finding note -->
+    <rect x="18" y="164" width="518" height="24" rx="5" fill="#1E1B4B" stroke="#4338CA" stroke-opacity="0.6"/>
+    <text x="28" y="180" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#C7D2FE">
+      HONEST SHIFT AUDIT: Fixed OFF-2 threshold fired 80/80 FPs on OFF-3 → rejects fake "0.00 FA/hr"
+    </text>
+  </g>
+
+  <!-- Right Benchmark Panel: EXP-044/045 Independent Photochemical ODE Biosignatures -->
+  <g transform="translate(614, 154)">
+    <rect x="0" y="0" width="554" height="202" rx="12" fill="#0F172A" stroke="#1E293B"/>
+    <text x="18" y="26" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
+      EXP-044/045 · Independent Photochemical ODE Worlds (n = 150, 12% Noise)
+    </text>
+    <text x="18" y="43" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94A3B8">
+      Zero-shot OOD ROC-AUC against abiotic UV photolysis &amp; volcanic false positives · Tier 2
+    </text>
+
+    <!-- Bar 1: Context-Aware Bios -->
+    <text x="18" y="73" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0">AXIOM Context-Aware (0-shot)</text>
+    <rect x="210" y="61" width="270" height="16" rx="4" fill="#1E293B"/>
+    <rect x="210" y="61" width="270" height="16" rx="4" fill="url(#barEmerald)"/>
+    <text x="490" y="73" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#34D399">1.000</text>
+
+    <!-- Bar 2: Cryo-Anaerobe -->
+    <text x="18" y="101" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#CBD5E1">Cryo-Anaerobe Observer</text>
+    <rect x="210" y="89" width="270" height="16" rx="4" fill="#1E293B"/>
+    <rect x="210" y="89" width="215" height="16" rx="4" fill="url(#barCyan)"/>
+    <text x="490" y="101" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">0.796</text>
+
+    <!-- Bar 3: Hot-H2 -->
+    <text x="18" y="129" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Hot-H2 Biased Observer</text>
+    <rect x="210" y="117" width="270" height="16" rx="4" fill="#1E293B"/>
+    <rect x="210" y="117" width="145" height="16" rx="4" fill="url(#barAmber)"/>
+    <text x="490" y="129" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FBBF24">0.537</text>
+
+    <!-- Bar 4: Naive Gibbs -->
+    <text x="18" y="157" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Naive Gibbs Disequilibrium</text>
+    <rect x="210" y="145" width="270" height="16" rx="4" fill="#1E293B"/>
+    <rect x="210" y="145" width="142" height="16" rx="4" fill="url(#barSlate)"/>
+    <text x="490" y="157" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">0.526</text>
+
+    <!-- Bar 5: Earth-O2 -->
+    <text x="18" y="185" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#FDA4AF">Earth-O2 Biased Observer</text>
+    <rect x="210" y="173" width="270" height="16" rx="4" fill="#1E293B"/>
+    <rect x="210" y="173" width="112" height="16" rx="4" fill="url(#barRose)"/>
+    <text x="490" y="185" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185">0.415</text>
+  </g>
+</svg>

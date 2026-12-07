@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="PROJECT AXIOM Hybrid Rust + Python Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A17"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="410" rx="16" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="32" y="34" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.4">
+    HYBRID SYSTEM ARCHITECTURE · JACKSTAR OBSERVATORY — EVENT HORIZON
+  </text>
+
+  <!-- Column 1: Tier 1 Real Public Data -->
+  <g transform="translate(32, 56)">
+    <rect x="0" y="0" width="250" height="322" rx="12" fill="#0B132B" stroke="#0284C7" stroke-opacity="0.7"/>
+    <rect x="0" y="0" width="250" height="34" rx="12" fill="#0C4A6E"/>
+    <text x="14" y="21" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#E0F2FE">1. REAL DATA INGESTION</text>
+
+    <rect x="14" y="48" width="222" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="66" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Breakthrough Listen GBT</text>
+    <text x="24" y="82" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">6-scan ABACAD · 5.66M ch</text>
+
+    <rect x="14" y="102" width="222" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="120" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">LIGO / Virgo GWOSC</text>
+    <text x="24" y="136" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">GW150914·170814·170817·190521</text>
+
+    <rect x="14" y="156" width="222" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="174" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">NASA MAST &amp; Exoplanets</text>
+    <text x="24" y="190" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">Kepler Q16 · 501 Planets · TAP</text>
+
+    <rect x="14" y="210" width="222" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="228" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">NOAA SWPC Space Weather</text>
+    <text x="24" y="244" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">GOES-18 · Kp · RTSW Wind/Bz</text>
+
+    <rect x="14" y="266" width="222" height="42" rx="7" fill="#052E16" stroke="#16A34A" stroke-opacity="0.7"/>
+    <text x="24" y="284" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#86EFAC">SHA-256 manifest.json</text>
+    <text x="24" y="299" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#BBF7D0">29 tracked · 4 unreachable logged</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <line x1="286" y1="217" x2="316" y2="217" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 2: Rust High-Performance Engine -->
+  <g transform="translate(322, 56)">
+    <rect x="0" y="0" width="250" height="322" rx="12" fill="#0B132B" stroke="#EA580C" stroke-opacity="0.7"/>
+    <rect x="0" y="0" width="250" height="34" rx="12" fill="#7C2D12"/>
+    <text x="14" y="21" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#FFEDD5">2. RUST ENGINE (axiom_core)</text>
+
+    <rect x="14" y="48" width="222" height="54" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="67" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FB923C">spectrum.rs</text>
+    <text x="24" y="83" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">Rayon parallel Doppler de-drift</text>
+    <text x="24" y="96" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">FFT/PSD · I/Q modulation</text>
+
+    <rect x="14" y="112" width="222" height="54" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="131" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FB923C">genesis.rs</text>
+    <text x="24" y="147" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">4th-order Yoshida symplectic</text>
+    <text x="24" y="160" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">Klein-Gordon CFL &amp; light cone</text>
+
+    <rect x="14" y="176" width="222" height="54" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="195" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FB923C">nexus.rs</text>
+    <text x="24" y="211" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">Coupled 2-sector field bridge</text>
+    <text x="24" y="224" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">Joint Noether energy &lt; 1e-4</text>
+
+    <rect x="14" y="240" width="222" height="68" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="259" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FB923C">continuum.rs</text>
+    <text x="24" y="275" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">RK4 Schwarzschild geodesics</text>
+    <text x="24" y="288" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">Morris-Thorne NEC audit</text>
+    <text x="24" y="301" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#FDBA74">7/7 Rust unit tests PASS</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <line x1="576" y1="217" x2="606" y2="217" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 3: Python Scientific Modules -->
+  <g transform="translate(612, 56)">
+    <rect x="0" y="0" width="268" height="322" rx="12" fill="#0B132B" stroke="#6366F1" stroke-opacity="0.7"/>
+    <rect x="0" y="0" width="268" height="34" rx="12" fill="#312E81"/>
+    <text x="14" y="21" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#E0E7FF">3. PYTHON SCIENCE MODULES</text>
+
+    <rect x="14" y="48" width="240" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="66" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#A5B4FC">Forensics &amp; Historical Lab</text>
+    <text x="24" y="82" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">GW170814 · OFF-1 · Tabby · FRB</text>
+
+    <rect x="14" y="102" width="240" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="120" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#A5B4FC">Cortex &amp; Unknown Signals</text>
+    <text x="24" y="136" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">IForest · Hilbert · LZ76 · DWT</text>
+
+    <rect x="14" y="156" width="240" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="174" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#A5B4FC">NEXUS-SSH &amp; Quantum</text>
+    <text x="24" y="190" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">QPSK · Hamming(7,4) · Lindblad</text>
+
+    <rect x="14" y="210" width="240" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="228" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#A5B4FC">Bios v3 &amp; AXIOM Beyond</text>
+    <text x="24" y="244" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">ODE Worlds · Fisher Bounds</text>
+
+    <rect x="14" y="264" width="240" height="44" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="282" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#34D399">Committee &amp; Invariant Audit</text>
+    <text x="24" y="298" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">7 Roles · 26/26 Checks · 26 Tests</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <line x1="884" y1="217" x2="914" y2="217" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 4: Live Observatory & Auditory Lab -->
+  <g transform="translate(920, 56)">
+    <rect x="0" y="0" width="248" height="322" rx="12" fill="#0B132B" stroke="#10B981" stroke-opacity="0.7"/>
+    <rect x="0" y="0" width="248" height="34" rx="12" fill="#065F46"/>
+    <text x="14" y="21" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#D1FAE5">4. OBSERVATORY &amp; AUDIO</text>
+
+    <rect x="14" y="48" width="220" height="54" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="67" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#34D399">AXIOM Observatory UI</text>
+    <text x="24" y="83" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">http://127.0.0.1:8765</text>
+    <text x="24" y="96" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">8 Live Tabs · Registry · Plots</text>
+
+    <rect x="14" y="112" width="220" height="54" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="131" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">AXIOM Auditory Lab</text>
+    <text x="24" y="147" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">13 Signals · 136 WAV &amp; MP3</text>
+    <text x="24" y="160" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">WebAudio FFT · Biquad · Speed</text>
+
+    <rect x="14" y="176" width="220" height="54" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="195" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Ecosystem Bridges</text>
+    <text x="24" y="211" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">AstroControlSim TCP 86B :9000</text>
+    <text x="24" y="224" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">OmniSky Audited Triage</text>
+
+    <rect x="14" y="240" width="220" height="68" rx="7" fill="#0F172A" stroke="#1E293B"/>
+    <text x="24" y="259" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Research Deliverables</text>
+    <text x="24" y="275" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">DOCX Papers · Review ZIP</text>
+    <text x="24" y="288" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8">7 PowerShell Launchers</text>
+    <text x="24" y="301" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#6EE7B7">Graphify: 1,063 nodes · 2,155 edges</text>
+  </g>
+</svg>

@@ -60,7 +60,7 @@ def test_phase3_measured_invariants_and_gw170814_closure() -> None:
 
 
 def test_desktop_word_docs_and_review_zip_open_cleanly() -> None:
-    desktop_axiom = Path(r"C:\Users\Pablo - JackStar\Desktop\AXIOM")
+    desktop_axiom = Path.home() / "Desktop" / "AXIOM"
     if not desktop_axiom.exists():
         return
     master_docx = desktop_axiom / "08_REVISION_CHATGPT" / "AXIOM_MASTER_REVIEW.docx"

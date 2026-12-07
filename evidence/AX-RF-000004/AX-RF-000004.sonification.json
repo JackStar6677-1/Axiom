@@ -1,5 +1,5 @@
 {
-  "wav_path": "C:\\Users\\Pablo - JackStar\\Downloads\\Axiom\\evidence\\AX-RF-000004\\AX-RF-000004.wav",
+  "wav_path": "evidence\\AX-RF-000004\\AX-RF-000004.wav",
   "sample_rate_hz": 22050,
   "duration_s": 4.0,
   "audio_mapping_band_hz": [

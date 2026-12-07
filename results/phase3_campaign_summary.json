@@ -861,7 +861,7 @@
     },
     "honest_poisson_note": "Observed 80 FPs over 4.9 min of OFF-3 single-scan exposure yields a Poisson 95% upper bound of 1187.6 FA/hr \u2014 explicitly rejecting any claim of a true zero false-alarm rate from short exposures."
   },
-  "registry_path": "C:\\Users\\Pablo - JackStar\\Downloads\\Axiom\\registry\\phenomena_registry.json",
+  "registry_path": "registry\\phenomena_registry.json",
   "hardware_end": {
     "timestamp_utc": "2026-12-07T15:00:17.120833+00:00",
     "cpu_logical_cores": 8,
