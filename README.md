@@ -8,8 +8,8 @@
 [![Release Binaries](https://github.com/JackStar6677-1/Axiom/actions/workflows/release.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/releases)
 [![Version](https://img.shields.io/badge/version-v0.3.0%20EVENT%20HORIZON-0ea5e9?style=flat-square)](PROGRESS.md)
 [![Rust](https://img.shields.io/badge/Rust-axiom__core%20(7%2F7)-ea580c?style=flat-square&logo=rust&logoColor=white)](rust/Cargo.toml)
-[![Python](https://img.shields.io/badge/Python-3.12%2B%20(26%2F26)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
-[![Invariants](https://img.shields.io/badge/invariants-26%2F26%20verified-10b981?style=flat-square)](VALIDATION.md)
+[![Python](https://img.shields.io/badge/Python-3.12%2B%20(29%2F29)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Invariants](https://img.shields.io/badge/invariants-27%2F27%20verified-10b981?style=flat-square)](VALIDATION.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-475569?style=flat-square)](LICENSE)
 
 <p>
@@ -67,8 +67,8 @@ Ordered strictly by **strength of evidence, reproducibility, and follow-up value
 
 | Rank | Experiment | Evidence Origin | Verified Result | Scientific Significance |
 | :---: | :---: | :---: | :--- | :--- |
-| **1** | **`EXP-025`** | `REAL_OBSERVATION` | **`GW170814` exact triangle closure (`0.0000 ms`)** via PSD-weighted complex inspiral matched filter ($M_c = 27.0\,M_\odot$): `H1-L1 = +6.43 ms`, `V1-H1 = +7.29 ms`, `V1-L1 = +13.72 ms` (`L1 SNR 9.58`, `H1 6.67`, `V1 3.92`). | Resolved Phase II's `-7.08 ms` xcorr residual and matched Abbott et al. (*PRL* 119, 141101, 2017: `~8, 6, 14 ms`). |
-| **2** | **`EXP-026`** | `REAL_OBSERVATION` | **Forensic refutation of GBT `OFF-1` (`0012`) spikes:** 6-scan ABACAD counts `ON1=10, OFF1=79, ON2=10, OFF2=0, ON3=10, OFF3=0`; `0` spikes in first `200 s`, **`77.2%` peaking in a ~65 s transient burst (`t=12–13`)**, `0/79` recurring across the other 5 scans (`CV = 1.00`). | Overturned Phase II's premature continuous receiver-birdie label; consistent with transient satellite sidelobe or momentary gain transient requiring raw baseband/polarization inspection. |
+| **1** | **`EXP-051`** | `REAL_OBSERVATION` | **AXIOM GEOLOCATOR resolution of `AX-RF-OFF1-BURST` (`OFF-1`):** True GBT pointing verified `+1.000° N` of Voyager 1 (`RA 258.1687°, DEC +13.4038°`); BLP23 GUPPI RAW HTTP Range proves flat `+238–258%` unpolarized surge across `187.5 MHz` (`P_R/P_L` const `<1.3%`) decaying across `OFF1→ON2→OFF2` during ERA5 rain (`2.0 mm/h`, `96%` clouds); time-row variance normalization removes **100% of the 79 spikes (`0` channels `≥6σ`)** while keeping Voyager 1 intact (`0` July 2020 SGP4 sats `<1°`). | End-to-end astronomical forensics uniting dual-pol raw I/Q, 858 July 2020 TLEs, JPL Horizons, MAST/HEASARC catalogs, and ERA5 weather to solve an open anomaly cleanly. |
+| **2** | **`EXP-025`** | `REAL_OBSERVATION` | **`GW170814` exact triangle closure (`0.0000 ms`)** via PSD-weighted complex inspiral matched filter ($M_c = 27.0\,M_\odot$): `H1-L1 = +6.43 ms`, `V1-H1 = +7.29 ms`, `V1-L1 = +13.72 ms` (`L1 SNR 9.58`, `H1 6.67`, `V1 3.92`). | Resolved Phase II's `-7.08 ms` xcorr residual and matched Abbott et al. (*PRL* 119, 141101, 2017: `~8, 6, 14 ms`). |
 | **3** | **`EXP-028`** | `REAL_OBSERVATION` | **Blind recovery of Tabby's Star (`KIC 8462852`)** real Kepler Q16 FITS dip: **`20.72%` depth (`47.67σ`)** at `BKJD 1519.52` (`138` cadences `> 1.5%`, asymmetry `1.03`), plus `GW170817` (`H1 11.44`, `L1 14.01`) and `GW190521` (`H1 6.58`, `L1 9.27`). | Independently validates optical and multi-messenger pipelines on real NASA MAST and GWOSC datasets alongside explicitly labeled historical reconstructions (`Wow!`, `BLC1`, `FRB 121102` vs `Peryton`). |
 | **4** | **`EXP-050`** | `REAL_OBS + INJECTION` | **Reserved `ON-3`/`OFF-3` paired bootstrap:** Unsupervised `AXIOM Cortex` (`AUC = 0.947`) significantly beats `Linear Dedrift` (`0.713`, `ΔAUC = +0.233`, **`p = 0.001`**); fixed `OFF-2` threshold triggers `80/80` FPs on `OFF-3` (Poisson 95% upper bound `1,187.6 FA/hr`). | Demonstrates both statistically significant ML gain and real cross-pointing background shift, refuting claims of true zero false-alarm rates from short exposures. |
 | **5** | **`EXP-035..037`** | `PHYSICAL_SIMULATION` | **`NEXUS-SSH` multi-seed digital protocol** (Resonant QPSK + Full-Duplex local echo cancellation + Hamming(7,4) + CRC-8 across 5 seeds × 32 random bits): **`0.00%` BER, `100%` CRC, `0.2286 bits/sim-s`** coupled vs **`46.88%` post-FEC BER & `0.0%` CRC** at $\varepsilon = 0$. | Improves on Phase II's channel (`0.190 b/s`, `12.5% BER`) with zero leakage under adversarial null control ($\varepsilon = 0$). |
@@ -88,8 +88,8 @@ All figures below are direct outputs from measured runs stored under `results/fi
       <p align="center"><sub><b>EXP-025 (Real LIGO/Virgo):</b> PSD-weighted matched filter on GW170814 achieving exact <code>0.0000 ms</code> triangle closure across L1, H1, and V1.</sub></p>
     </td>
     <td width="50%">
-      <img src="results/figures/exp_026_off1_48_spikes_forensics.png" alt="EXP-026 GBT OFF-1 Spike Burst Forensics"/>
-      <p align="center"><sub><b>EXP-026 (Real GBT ABACAD):</b> Forensic time-bin histogram proving the 79 OFF-1 spikes erupted in a single ~65 s burst at <code>t=12–13</code> with 0/79 recurrence.</sub></p>
+      <img src="results/figures/exp_051_geolocator_off1_forensics.png" alt="EXP-051 AXIOM GEOLOCATOR Resolution of OFF-1"/>
+      <p align="center"><sub><b>EXP-051 (AXIOM GEOLOCATOR):</b> 6-scan broadband surge (3.80×), flat 187.5 MHz BLP23 dual-pol Stokes, zero narrowband hits after time-norm, and July 2020 SGP4 satellites.</sub></p>
     </td>
   </tr>
   <tr>
@@ -139,7 +139,7 @@ All figures below are direct outputs from measured runs stored under `results/fi
 | Layer | Module | Responsibility |
 | :--- | :--- | :--- |
 | **Rust Core** (`rust/src/`) | `spectrum.rs`, `genesis.rs`, `nexus.rs`, `continuum.rs` | Rayon parallel Doppler de-drifting, FFT/PSD, I/Q check, 4th-order Yoshida symplectic Klein-Gordon PDE, coupled 2-sector field bridge, RK4 Schwarzschild geodesics & Morris-Thorne NEC violation auditing. |
-| **Observational Forensics** | `atlas.py`, `phase3_audit.py`, `historical_lab.py`, `unknown_signals.py` | SHA-256 dataset ingestion, `GW170814` matched-filter closure, 6-scan GBT ABACAD forensics, Kepler Q16 photometry, Hilbert/Cepstrum/LZ76/DWT OOD detection, NOAA SWPC lagged space-weather analysis. |
+| **Observational Forensics** | `atlas.py`, `geolocator.py`, `phase3_audit.py`, `historical_lab.py`, `unknown_signals.py` | SHA-256 dataset ingestion, **AXIOM GEOLOCATOR** (GUPPI RAW Range Stokes, SGP4 historical TLEs, JPL Horizons, MAST/HEASARC/ERA5, interactive Sky/Earth/3D maps), `GW170814` matched-filter closure, 6-scan GBT ABACAD forensics, Kepler Q16 photometry, Hilbert/Cepstrum/LZ76/DWT OOD detection. |
 | **Physics & Astrobiology** | `nexus_ssh.py`, `quantum.py`, `bios_v3.py`, `beyond.py`, `discovery.py` | Resonant QPSK + Hamming(7,4) + CRC-8 full-duplex portal protocol, Lindblad capacity & GJW no-signaling, independent photochemical ODE worlds, Fisher observability horizons, blind SINDy recovery, 7-role Scientific Committee. |
 | **Observatory & Audio** | `observatory.py`, `auditory_lab.py`, `desktop_entry.py`, `ecosystem/astrocontrol_server.py` | Local web observatory (`http://127.0.0.1:8765`), WebAudio scientific player (0.25×–2× speed, biquad filters, live FFT), 11-folder WAV+MP3 generator, live 50-antenna 86-byte TCP bridge (`127.0.0.1:9000`), audited `omnisky-miner` adapter. |
 

@@ -138,10 +138,40 @@ def cmd_audit() -> int:
                 if not ok:
                     all_ok = False
     if all_ok:
+        geo_path = results_dir / "geolocator" / "geolocator_off1_summary.json"
+        if geo_path.exists():
+            g = json.loads(geo_path.read_text(encoding="utf-8"))
+            off1_dec = g["coordinates_verified"]["scans"]["OFF1_0012"]["dec_deg"]
+            tn_off1 = g["continuum_and_forensics"]["time_normalized_narrowband_control"]["OFF1_0012"]["channels_ge_6sigma"]
+            sats_1deg = g["historical_satellites_july2020"]["satellites_inside_1deg_of_off1"]
+            g_ok = (
+                abs(off1_dec - 13.403784) < 0.01
+                and tn_off1 == 0
+                and sats_1deg == 0
+                and g["blp23_raw_polarimetry"]["http_range_206_verified"] is True
+                and g["astrocontrol_virtual_replay"]["evidence_origin"] == "SIMULATED_INSTRUMENT"
+            )
+            print(f"[{'PASS' if g_ok else 'FAIL'}] Phase IV EXP-051 GEOLOCATOR OFF-1 resolved (+1 deg N, 0 spikes time-norm, BLP23 Stokes)")
+            if not g_ok:
+                all_ok = False
+    if all_ok:
         print("ALL SCIENTIFIC & MATHEMATICAL INVARIANTS VERIFIED")
         return 0
     print("AUDIT FAILED")
     return 1
+
+
+def cmd_geolocate(no_desktop: bool = False) -> int:
+    from axiom.geolocator import run_off1_geolocator_investigation
+    from axiom.geolocator_viz import export_geolocator_desktop_package
+
+    summary = run_off1_geolocator_investigation(save_results=True)
+    if not no_desktop:
+        paths = export_geolocator_desktop_package(summary)
+        print(json.dumps({"classification": summary["final_classification"], "exported": paths}, indent=2))
+    else:
+        print(json.dumps({"classification": summary["final_classification"]}, indent=2))
+    return 0
 
 
 def main() -> None:
@@ -153,6 +183,8 @@ def main() -> None:
     sub.add_parser("run-phase2")
     obs_p = sub.add_parser("observatory")
     obs_p.add_argument("--port", type=int, default=8765)
+    geo_p = sub.add_parser("geolocate")
+    geo_p.add_argument("--no-desktop", action="store_true")
     sub.add_parser("audit")
     args = parser.parse_args()
 
@@ -166,5 +198,7 @@ def main() -> None:
         raise SystemExit(cmd_run_phase2())
     if args.cmd == "observatory":
         raise SystemExit(cmd_observatory(port=args.port))
+    if args.cmd == "geolocate":
+        raise SystemExit(cmd_geolocate(no_desktop=args.no_desktop))
     if args.cmd == "audit":
         raise SystemExit(cmd_audit())

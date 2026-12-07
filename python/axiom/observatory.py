@@ -35,6 +35,9 @@ def build_observatory_snapshot() -> dict[str, Any]:
     aud_path = results_dir / "auditory_lab" / "catalog.json"
     auditory = json.loads(aud_path.read_text(encoding="utf-8")) if aud_path.exists() else {"items": []}
 
+    geo_path = results_dir / "geolocator" / "geolocator_off1_summary.json"
+    geolocator = json.loads(geo_path.read_text(encoding="utf-8")) if geo_path.exists() else {}
+
     e5_path = results_dir / "exp_005_quantum_and_continuum.json"
     exp5 = json.loads(e5_path.read_text(encoding="utf-8")) if e5_path.exists() else {}
 
@@ -77,6 +80,7 @@ def build_observatory_snapshot() -> dict[str, Any]:
         "jobs": jobs,
         "registry": registry,
         "auditory_lab": auditory,
+        "geolocator": geolocator,
         "exp5_quantum_continuum": exp5,
         "phase3_summary": phase3,
         "phase2_summary": {

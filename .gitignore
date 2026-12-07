@@ -22,6 +22,7 @@ data/raw/*.fil
 data/raw/*.fits
 data/raw/*.xlsx
 data/raw/noaa_rtsw_*.json
+data/raw/historical_tle_2020_07/
 data/logs/
 data/observatory_pids.json
 data/processed/*.npz
@@ -30,8 +31,9 @@ results/auditory_lab/*.wav
 results/auditory_lab/*.mp3
 *.bin
 
-# Graphify local AST caches & host-specific state
+# Graphify local AST caches, generated HTML view & host-specific state
 graphify-out/cache/
+graphify-out/graph.html
 graphify-out/.graphify_build_state.json
 
 # Packaging / build outputs
