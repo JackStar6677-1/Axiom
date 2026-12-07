@@ -185,6 +185,19 @@ def main() -> None:
     obs_p.add_argument("--port", type=int, default=8765)
     geo_p = sub.add_parser("geolocate")
     geo_p.add_argument("--no-desktop", action="store_true")
+
+    cln_p = sub.add_parser("cleanup")
+    cln_p.add_argument("--dry-run", action="store_true")
+    cln_p.add_argument("--safe", action="store_true")
+    cln_p.add_argument("--distributed", action="store_true")
+
+    st_p = sub.add_parser("storage")
+    st_p.add_argument("action", choices=["audit"])
+
+    cl_p = sub.add_parser("cluster")
+    cl_p.add_argument("action", choices=["status", "benchmark"])
+
+    sub.add_parser("maintenance")
     sub.add_parser("audit")
     args = parser.parse_args()
 
@@ -200,5 +213,24 @@ def main() -> None:
         raise SystemExit(cmd_observatory(port=args.port))
     if args.cmd == "geolocate":
         raise SystemExit(cmd_geolocate(no_desktop=args.no_desktop))
+    if args.cmd == "cleanup":
+        from axiom.janitor import run_cleanup
+        print(json.dumps(run_cleanup(dry_run=args.dry_run or not args.safe, distributed=args.distributed), indent=2))
+        raise SystemExit(0)
+    if args.cmd == "storage":
+        from axiom.janitor import audit_storage
+        print(json.dumps(audit_storage(), indent=2))
+        raise SystemExit(0)
+    if args.cmd == "cluster":
+        from axiom.distributed import get_cluster_status, run_cluster_benchmark
+        out = get_cluster_status() if args.action == "status" else run_cluster_benchmark()
+        print(json.dumps(out, indent=2))
+        raise SystemExit(0)
+    if args.cmd == "maintenance":
+        from axiom.janitor import export_maintenance_reports, run_cleanup
+        res = run_cleanup(dry_run=False, distributed=False)
+        exp = export_maintenance_reports(res)
+        print(json.dumps({"cleanup": res, "reports": exp}, indent=2))
+        raise SystemExit(0)
     if args.cmd == "audit":
         raise SystemExit(cmd_audit())
