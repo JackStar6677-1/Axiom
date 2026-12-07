@@ -1,12 +1,21 @@
-# GitHub Linguist classification so repository language stats reflect actual Python + Rust source code
-graphify-out/** linguist-generated=true linguist-vendored=true
-results/** linguist-generated=true
-evidence/** linguist-generated=true
-data/** linguist-vendored=true
-reports/** linguist-documentation=true
+# Preserve exact bytes of tracked scientific datasets so SHA-256 hashes match across Windows, Linux, and macOS
+data/raw/* -text linguist-vendored=true
+data/raw/**/* -text linguist-vendored=true
+data/* linguist-vendored=true
+
+# GitHub Linguist classification so language stats reflect Python + Rust source code (not generated graph HTML)
+graphify-out/* linguist-generated=true linguist-vendored=true
+graphify-out/**/* linguist-generated=true linguist-vendored=true
+graphify-out/graph.html linguist-generated=true linguist-vendored=true
+results/* linguist-generated=true
+results/**/* linguist-generated=true
+evidence/* linguist-generated=true
+evidence/**/* linguist-generated=true
+reports/* linguist-documentation=true
+reports/**/* linguist-documentation=true
 docs/assets/*.svg linguist-generated=true
 
-# Normalize line endings across Windows & POSIX
+# Normalize source code line endings
 *.sh text eol=lf
 Makefile text eol=lf
 *.ps1 text eol=crlf
