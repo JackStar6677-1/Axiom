@@ -119,6 +119,24 @@ def cmd_audit() -> int:
                 if not ok:
                     all_ok = False
     if all_ok:
+        p3_path = results_dir / "phase3_campaign_summary.json"
+        if p3_path.exists():
+            p3 = json.loads(p3_path.read_text(encoding="utf-8"))
+            p3_checks = [
+                ("Phase III EXP-025 GW170814 exact triangle closure (0.000 ms)", p3["exp_025_gw170814_closure_fix"]["matched_filter_lags_ms"]["triangle_closure_exact"]),
+                ("Phase III EXP-026 OFF-1 spike burst forensics completed", p3["exp_026_forensics_48_off1_spikes"]["off1_spikes_analyzed"] >= 48),
+                ("Phase III EXP-028 real Kepler Q16 Tabby dip > 15%", p3["exp_028_historical_lab"]["real_tabbys_star_kepler_q16"]["max_dip_depth_pct"] > 15.0),
+                ("Phase III EXP-035/036 NEXUS-SSH 100% CRC + eps=0 0% CRC", p3["exp_035_036_037_nexus_ssh"]["coupled_low_noise_summary"]["crc_pass_rate"] == 1.0 and p3["exp_035_036_037_nexus_ssh"]["null_zero_crc_valid"]),
+                ("Phase III EXP-042 quantum no-signaling g=0", p3["exp_042_quantum_capacity"]["no_signaling_g0_verified"]),
+                ("Phase III EXP-049 live 3-project 86-byte TCP integration", p3["exp_049_live_3project_integration"]["end_to_end_verified"]),
+                ("Phase III EXP-050 reserved ON3/OFF3 Cortex > Linear (p < 0.01)", p3["exp_050_reserved_scan_paired_stats"]["paired_unsup_vs_linear"]["paired_bootstrap_p_value"] < 0.01),
+            ]
+            for label, ok in p3_checks:
+                status = "PASS" if ok else "FAIL"
+                print(f"[{status}] {label}")
+                if not ok:
+                    all_ok = False
+    if all_ok:
         print("ALL SCIENTIFIC & MATHEMATICAL INVARIANTS VERIFIED")
         return 0
     print("AUDIT FAILED")

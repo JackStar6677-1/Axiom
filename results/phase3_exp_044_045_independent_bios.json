@@ -1,0 +1,36 @@
+{
+  "experiments": [
+    "EXP-044",
+    "EXP-045"
+  ],
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "n_independent_ode_worlds": 150,
+  "observational_retrieval_noise_pct": 12.0,
+  "naive_gibbs_ood_roc_auc_ci95": {
+    "point": 0.5262000000000001,
+    "ci95_low": 0.4177720345093359,
+    "ci95_high": 0.6361727203647416
+  },
+  "phase2_context_formula_zero_shot_ood_roc_auc_ci95": {
+    "point": 1.0,
+    "ci95_low": 0.9999999999999999,
+    "ci95_high": 1.0
+  },
+  "biased_observers_roc_auc": {
+    "earth_o2_observer": {
+      "point": 0.415,
+      "ci95_low": 0.29079309116809116,
+      "ci95_high": 0.5330497525340941
+    },
+    "cryo_anaerobe_observer": {
+      "point": 0.796,
+      "ci95_low": 0.7257763537994516,
+      "ci95_high": 0.8635204133525906
+    },
+    "hot_h2_observer": {
+      "point": 0.5368,
+      "ci95_low": 0.4564140069033197,
+      "ci95_high": 0.6319990639256016
+    }
+  }
+}

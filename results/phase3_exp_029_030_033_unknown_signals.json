@@ -1,0 +1,74 @@
+{
+  "experiments": [
+    "EXP-029",
+    "EXP-030",
+    "EXP-033"
+  ],
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "feature_profiles": {
+    "gaussian_noise": {
+      "hilbert_envelope_cv": 0.5278791918358662,
+      "inst_freq_std_hz": 243.38656489694324,
+      "cepstrum_prominence": 2.5997153667497934,
+      "lempel_ziv_norm": 1.072265625,
+      "zlib_compressibility": 0.96875,
+      "dwt_scale_entropy": 0.8293446999802998,
+      "recurrence_rate": 0.15618480900106016
+    },
+    "frequency_hopping_fhss": {
+      "hilbert_envelope_cv": 0.3046892620515071,
+      "inst_freq_std_hz": 111.79916591187782,
+      "cepstrum_prominence": 5.126860929970541,
+      "lempel_ziv_norm": 0.73828125,
+      "zlib_compressibility": 1.0107421875,
+      "dwt_scale_entropy": 0.8738872841173875,
+      "recurrence_rate": 0.14325775452275913
+    },
+    "nonlinear_chirp": {
+      "hilbert_envelope_cv": 0.303296851220435,
+      "inst_freq_std_hz": 132.23526476934353,
+      "cepstrum_prominence": 3.3120619580531794,
+      "lempel_ziv_norm": 0.650390625,
+      "zlib_compressibility": 1.0107421875,
+      "dwt_scale_entropy": 0.8892108765122753,
+      "recurrence_rate": 0.1426421804999829
+    },
+    "harmonic_pulsar_comb": {
+      "hilbert_envelope_cv": 0.5300187812281542,
+      "inst_freq_std_hz": 110.08024381987262,
+      "cepstrum_prominence": 2.7356427214622783,
+      "lempel_ziv_norm": 0.421875,
+      "zlib_compressibility": 1.0107421875,
+      "dwt_scale_entropy": 0.6646651818870738,
+      "recurrence_rate": 0.13258780479463766
+    },
+    "bpsk_random_frames": {
+      "hilbert_envelope_cv": 0.31835788931314807,
+      "inst_freq_std_hz": 85.592064993087,
+      "cepstrum_prominence": 4.025209059419304,
+      "lempel_ziv_norm": 0.6328125,
+      "zlib_compressibility": 1.0107421875,
+      "dwt_scale_entropy": 0.6170323911561412,
+      "recurrence_rate": 0.14366813720460997
+    },
+    "fractal_weierstrass": {
+      "hilbert_envelope_cv": 0.45675508778113805,
+      "inst_freq_std_hz": 116.29251826654989,
+      "cepstrum_prominence": 3.4189897597270806,
+      "lempel_ziv_norm": 0.650390625,
+      "zlib_compressibility": 1.001953125,
+      "dwt_scale_entropy": 0.41500012067172354,
+      "recurrence_rate": 0.1445572996819534
+    }
+  },
+  "ood_mahalanobis_distances": {
+    "gaussian_noise": 2.4183235851420126,
+    "frequency_hopping_fhss": 27.25006301974121,
+    "nonlinear_chirp": 26.566149408433983,
+    "harmonic_pulsar_comb": 27.967061534611496,
+    "bpsk_random_frames": 27.520773829019365,
+    "fractal_weierstrass": 23.420669490187194
+  },
+  "noise_99th_percentile_threshold": 3.381112180736988,
+  "all_5_unseen_signal_classes_flagged_ood": true
+}

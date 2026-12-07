@@ -1,0 +1,876 @@
+{
+  "campaign": "PROJECT AXIOM \u2014 PHASE III: EVENT HORIZON",
+  "campaign_utc": "2026-12-07T14:59:16.771253+00:00",
+  "hardware_start": {
+    "timestamp_utc": "2026-12-07T14:59:16.670621+00:00",
+    "cpu_logical_cores": 8,
+    "cpu_physical_cores": 4,
+    "cpu_percent": 32.7,
+    "ram_total_gb": 15.79,
+    "ram_available_gb": 2.28,
+    "ram_percent_used": 85.6,
+    "disk_free_gb": 731.67,
+    "disk_percent_used": 23.2
+  },
+  "exp_025_gw170814_closure_fix": {
+    "experiment": "EXP-025",
+    "evidence_origin": "REAL_OBSERVATION",
+    "event": "GW170814",
+    "reference_publication": "Abbott et al., Phys. Rev. Lett. 119, 141101 (2017)",
+    "best_chirp_mass_msun": 27.0,
+    "sign_convention": "dt_AB = t_A - t_B (ms); positive means B arrived earlier",
+    "detectors": {
+      "L1": {
+        "peak_sample": 63613.7521623189,
+        "t_rel_s": 15.530701211503638,
+        "t_gps": 1186741861.5307012,
+        "matched_filter_snr": 9.576616226174904,
+        "sigma_f_hz": 22.11533130442504,
+        "timing_uncertainty_ms": 0.7514751053831045
+      },
+      "H1": {
+        "peak_sample": 63640.07597478025,
+        "t_rel_s": 15.537127923530335,
+        "t_gps": 1186741861.537128,
+        "matched_filter_snr": 6.6665580534636035,
+        "sigma_f_hz": 25.033075425223455,
+        "timing_uncertainty_ms": 0.9536834770389133
+      },
+      "V1": {
+        "peak_sample": 63669.941541918735,
+        "t_rel_s": 15.544419321757504,
+        "t_gps": 1186741861.5444193,
+        "matched_filter_snr": 3.915118640076629,
+        "sigma_f_hz": 19.951448704349275,
+        "timing_uncertainty_ms": 2.0375147841920045
+      }
+    },
+    "matched_filter_lags_ms": {
+      "dt_H1_minus_L1": 6.426811218261719,
+      "dt_V1_minus_H1": 7.291316986083984,
+      "dt_V1_minus_L1": 13.718128204345703,
+      "triangle_closure_residual_ms": 0.0,
+      "triangle_closure_exact": true
+    },
+    "published_approx_lags_ms": {
+      "dt_H1_minus_L1": 8.0,
+      "dt_V1_minus_H1": 6.0,
+      "dt_V1_minus_L1": 14.0
+    },
+    "narrow_window_xcorr_comparison": {
+      "dt_H1_minus_L1_ms": 8.056640625,
+      "r_H1_L1": -0.5696590497683179,
+      "dt_V1_minus_H1_ms": 6.103515625,
+      "r_V1_H1": -0.3530341020972495,
+      "dt_V1_minus_L1_ms": 21.240234375,
+      "r_V1_L1": -0.4253294404433252,
+      "xcorr_closure_residual_ms": -7.080078125,
+      "note": "Virgo low single-detector SNR (~4-5) causes raw unguided cross-correlation to fluctuate; PSD-weighted matched filtering locks onto the physical inspiral phase and guarantees exact triangle closure."
+    },
+    "root_cause_of_phase2_error": "Phase II ran unguided 500 ms pairwise whitened cross-correlation across low-SNR Virgo noise, picking spurious noise maxima (23.93 ms and -21.24 ms) that violated triangle closure. Replacing raw pairwise lags with PSD-weighted complex inspiral matched filtering resolves timing closure exactly (0.000 ms residual) and exposes honest timing uncertainty for Virgo."
+  },
+  "exp_026_forensics_48_off1_spikes": {
+    "experiment": "EXP-026",
+    "evidence_origin": "REAL_OBSERVATION",
+    "full_6scan_abacad_hit_counts": {
+      "ON1_0011": 10,
+      "OFF1_0012": 79,
+      "ON2_0013": 10,
+      "OFF2_0014": 0,
+      "ON3_0015": 10,
+      "OFF3_0016": 0
+    },
+    "off1_spikes_analyzed": 79,
+    "zero_drift_fraction": 0.9873417721518988,
+    "mean_active_time_bins_out_of_16": 3.5822784810126582,
+    "time_bin_peak_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      28,
+      33,
+      7,
+      1
+    ],
+    "dominant_time_bin": 13,
+    "fraction_peaking_in_top2_time_bins": 0.7721518987341772,
+    "recurs_in_other_5_scans_count": 0,
+    "spacing_mean_khz": 32.91136370255397,
+    "spacing_cv": 0.9973965116439489,
+    "forensic_verdict": "MIXED_OR_INDETERMINATE_RFI_AND_ARTIFACT: Mean active steps=3.58/16, top-2 time-bin concentration=77.2%, spacing CV=1.00, recurring in other scans=0/79. Requires raw baseband/polarization inspection to separate terrestrial RFI from receiver electronics.",
+    "sample_spikes_top10": [
+      {
+        "freq_mhz": 8418.661661446095,
+        "global_chan": 975336,
+        "snr": 11.980334635491452,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.34812041999604276,
+        "peak_time_idx": 12,
+        "peak_time_z": 4.955146792448735,
+        "active_time_bins_gt3_5": 3,
+        "width_channels_gt3_5": 21,
+        "other_scan_matches": [],
+        "mod_1024": 488
+      },
+      {
+        "freq_mhz": 8419.59179006517,
+        "global_chan": 642430,
+        "snr": 11.841415008468061,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.36091031232646875,
+        "peak_time_idx": 13,
+        "peak_time_z": 4.455848812855009,
+        "active_time_bins_gt3_5": 3,
+        "width_channels_gt3_5": 25,
+        "other_scan_matches": [],
+        "mod_1024": 382
+      },
+      {
+        "freq_mhz": 8419.341327622533,
+        "global_chan": 732074,
+        "snr": 11.326862209781321,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.37360427780966227,
+        "peak_time_idx": 12,
+        "peak_time_z": 5.049362350464244,
+        "active_time_bins_gt3_5": 3,
+        "width_channels_gt3_5": 16,
+        "other_scan_matches": [],
+        "mod_1024": 938
+      },
+      {
+        "freq_mhz": 8419.84357405454,
+        "global_chan": 552313,
+        "snr": 11.175669307319758,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.3677103681299933,
+        "peak_time_idx": 13,
+        "peak_time_z": 5.412778011635561,
+        "active_time_bins_gt3_5": 5,
+        "width_channels_gt3_5": 28,
+        "other_scan_matches": [],
+        "mod_1024": 377
+      },
+      {
+        "freq_mhz": 8420.241817831993,
+        "global_chan": 409776,
+        "snr": 11.140880296214652,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.373285597619441,
+        "peak_time_idx": 13,
+        "peak_time_z": 4.3180554388216,
+        "active_time_bins_gt3_5": 4,
+        "width_channels_gt3_5": 20,
+        "other_scan_matches": [],
+        "mod_1024": 176
+      },
+      {
+        "freq_mhz": 8420.334761962295,
+        "global_chan": 376510,
+        "snr": 11.04089531366059,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.3578324780394918,
+        "peak_time_idx": 13,
+        "peak_time_z": 5.143242657926624,
+        "active_time_bins_gt3_5": 4,
+        "width_channels_gt3_5": 27,
+        "other_scan_matches": [],
+        "mod_1024": 702
+      },
+      {
+        "freq_mhz": 8420.949602499604,
+        "global_chan": 156450,
+        "snr": 11.000596812066206,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.3599295558699771,
+        "peak_time_idx": 13,
+        "peak_time_z": 4.876465825359094,
+        "active_time_bins_gt3_5": 4,
+        "width_channels_gt3_5": 14,
+        "other_scan_matches": [],
+        "mod_1024": 802
+      },
+      {
+        "freq_mhz": 8418.913811445236,
+        "global_chan": 885088,
+        "snr": 10.976915502862303,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.38431141649852346,
+        "peak_time_idx": 12,
+        "peak_time_z": 4.9675964238714485,
+        "active_time_bins_gt3_5": 4,
+        "width_channels_gt3_5": 17,
+        "other_scan_matches": [],
+        "mod_1024": 352
+      },
+      {
+        "freq_mhz": 8418.630631640553,
+        "global_chan": 986442,
+        "snr": 10.838275967297482,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.34834759981536,
+        "peak_time_idx": 15,
+        "peak_time_z": 4.119781942939283,
+        "active_time_bins_gt3_5": 4,
+        "width_channels_gt3_5": 1,
+        "other_scan_matches": [],
+        "mod_1024": 330
+      },
+      {
+        "freq_mhz": 8419.511589221656,
+        "global_chan": 671135,
+        "snr": 10.802731483836258,
+        "drift_hz_s": 0.0,
+        "spectral_kurtosis": 0.36095160811968485,
+        "peak_time_idx": 13,
+        "peak_time_z": 5.260692210439273,
+        "active_time_bins_gt3_5": 5,
+        "width_channels_gt3_5": 27,
+        "other_scan_matches": [],
+        "mod_1024": 415
+      }
+    ]
+  },
+  "exp_028_historical_lab": {
+    "experiment": "EXP-028",
+    "real_tabbys_star_kepler_q16": {
+      "case": "Tabby's Star (KIC 8462852 / Boyajian's Star)",
+      "evidence_origin": "REAL_OBSERVATION",
+      "source": "NASA MAST Kepler Quarter 16 Long-Cadence FITS",
+      "object_header": "KIC 8462852",
+      "n_valid_cadences": 3161,
+      "time_span_days": 85.84071081195725,
+      "quiet_photometric_scatter_pct": 0.4347247445148102,
+      "max_dip_depth_pct": 20.72374359949287,
+      "max_dip_bkjd": 1519.5225639362543,
+      "max_dip_significance_sigma": 47.67095469254305,
+      "n_cadences_gt_1_5pct_dip": 138,
+      "ingress_to_egress_asymmetry": 1.0317730766483761,
+      "literature_explanation": "Asymmetric optical dimming consistent with uneven circumstellar dust clouds / exocometary swarms (Boyajian et al. 2016, MNRAS 457, 3988; chromatic dimming later favored optically thin dust over opaque megastructures)."
+    },
+    "real_gw_events_multi_messenger": {
+      "GW170817_BNS": {
+        "evidence_origin": "REAL_OBSERVATION",
+        "chirp_mass_template_msun": 1.188,
+        "h1_peak_snr_window": 11.442329771668678,
+        "l1_peak_snr_window": 14.006497356793318,
+        "gps_merger_published": 1187008882.4
+      },
+      "GW190521_IMBH": {
+        "evidence_origin": "REAL_OBSERVATION",
+        "chirp_mass_template_msun": 65.0,
+        "h1_peak_snr_window": 6.5790761584857025,
+        "l1_peak_snr_window": 9.266610235282489,
+        "gps_merger_published": 1242442967.4
+      }
+    },
+    "historical_reconstructions": {
+      "wow_signal_1977": {
+        "evidence_origin": "HISTORICAL_RECONSTRUCTION",
+        "code": "6EQUJ5",
+        "freq_mhz": 1420.4556,
+        "beam_gaussian_fit_r2": 0.9819205919707158,
+        "peak_snr_encoded": 30.5,
+        "verdict": "Consistent with a point-like 72s sky-beam transit; non-recurrent across decades -> UNRESOLVED historical anomaly.",
+        "reference": "Ehman (1998); Kraus (1979)"
+      },
+      "blc1_proxima_2019": {
+        "evidence_origin": "HISTORICAL_RECONSTRUCTION",
+        "freq_mhz": 982.002,
+        "intermod_comb_cv": 0.0,
+        "flagged_as_intermodulation_rfi": true,
+        "verdict": "Reproduces Sheikh et al. (2021) conclusion: lookalike comb spacing identifies terrestrial intermodulation RFI.",
+        "reference": "Sheikh et al. (2021), Nature Astronomy 5, 1153"
+      },
+      "frb121102_vs_peryton": {
+        "evidence_origin": "HISTORICAL_RECONSTRUCTION",
+        "frb_recovered_dm_pc_cm3": 557.0000000000003,
+        "frb_nu_minus2_r2": 1.0,
+        "peryton_apparent_dm": 89.44676915731061,
+        "peryton_nu_minus2_r2": 0.954213274301481,
+        "correctly_separates_astrophysical_frb_from_peryton": true,
+        "reference": "Petroff et al. (2015), MNRAS 451, 3933; Spitler et al. (2016), Nature 531, 202"
+      }
+    }
+  },
+  "exp_029_030_033_unknown_signals": {
+    "experiments": [
+      "EXP-029",
+      "EXP-030",
+      "EXP-033"
+    ],
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "feature_profiles": {
+      "gaussian_noise": {
+        "hilbert_envelope_cv": 0.5278791918358662,
+        "inst_freq_std_hz": 243.38656489694324,
+        "cepstrum_prominence": 2.5997153667497934,
+        "lempel_ziv_norm": 1.072265625,
+        "zlib_compressibility": 0.96875,
+        "dwt_scale_entropy": 0.8293446999802998,
+        "recurrence_rate": 0.15618480900106016
+      },
+      "frequency_hopping_fhss": {
+        "hilbert_envelope_cv": 0.3046892620515071,
+        "inst_freq_std_hz": 111.79916591187782,
+        "cepstrum_prominence": 5.126860929970541,
+        "lempel_ziv_norm": 0.73828125,
+        "zlib_compressibility": 1.0107421875,
+        "dwt_scale_entropy": 0.8738872841173875,
+        "recurrence_rate": 0.14325775452275913
+      },
+      "nonlinear_chirp": {
+        "hilbert_envelope_cv": 0.303296851220435,
+        "inst_freq_std_hz": 132.23526476934353,
+        "cepstrum_prominence": 3.3120619580531794,
+        "lempel_ziv_norm": 0.650390625,
+        "zlib_compressibility": 1.0107421875,
+        "dwt_scale_entropy": 0.8892108765122753,
+        "recurrence_rate": 0.1426421804999829
+      },
+      "harmonic_pulsar_comb": {
+        "hilbert_envelope_cv": 0.5300187812281542,
+        "inst_freq_std_hz": 110.08024381987262,
+        "cepstrum_prominence": 2.7356427214622783,
+        "lempel_ziv_norm": 0.421875,
+        "zlib_compressibility": 1.0107421875,
+        "dwt_scale_entropy": 0.6646651818870738,
+        "recurrence_rate": 0.13258780479463766
+      },
+      "bpsk_random_frames": {
+        "hilbert_envelope_cv": 0.31835788931314807,
+        "inst_freq_std_hz": 85.592064993087,
+        "cepstrum_prominence": 4.025209059419304,
+        "lempel_ziv_norm": 0.6328125,
+        "zlib_compressibility": 1.0107421875,
+        "dwt_scale_entropy": 0.6170323911561412,
+        "recurrence_rate": 0.14366813720460997
+      },
+      "fractal_weierstrass": {
+        "hilbert_envelope_cv": 0.45675508778113805,
+        "inst_freq_std_hz": 116.29251826654989,
+        "cepstrum_prominence": 3.4189897597270806,
+        "lempel_ziv_norm": 0.650390625,
+        "zlib_compressibility": 1.001953125,
+        "dwt_scale_entropy": 0.41500012067172354,
+        "recurrence_rate": 0.1445572996819534
+      }
+    },
+    "ood_mahalanobis_distances": {
+      "gaussian_noise": 2.4183235851420126,
+      "frequency_hopping_fhss": 27.25006301974121,
+      "nonlinear_chirp": 26.566149408433983,
+      "harmonic_pulsar_comb": 27.967061534611496,
+      "bpsk_random_frames": 27.520773829019365,
+      "fractal_weierstrass": 23.420669490187194
+    },
+    "noise_99th_percentile_threshold": 3.381112180736988,
+    "all_5_unseen_signal_classes_flagged_ood": true
+  },
+  "exp_031_cross_observatory_spaceweather": {
+    "experiment": "EXP-031",
+    "evidence_origin": "REAL_OBSERVATION",
+    "aligned_3h_buckets": 56,
+    "n_lags_tested": 17,
+    "best_lag_entry": {
+      "lag_hours": 48,
+      "pearson_r": 0.31007809895666316,
+      "p_local": 0.14171656686626746,
+      "p_bonferroni": 1.0
+    },
+    "bonferroni_significant_at_005": false,
+    "rtsw_wind_samples": 3078,
+    "rtsw_wind_mean_km_s": 490.5916016894086,
+    "rtsw_imf_bz_min_nt": -9.55,
+    "rtsw_imf_bz_max_nt": 10.64,
+    "lag_curve": [
+      {
+        "lag_hours": 0,
+        "pearson_r": 0.037083318404896544,
+        "p_local": 0.8922155688622755,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 3,
+        "pearson_r": 0.15231930461829626,
+        "p_local": 0.2954091816367265,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 6,
+        "pearson_r": 0.009612385883228262,
+        "p_local": 0.9720558882235529,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 9,
+        "pearson_r": -0.22495529624843763,
+        "p_local": 0.21357285429141717,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 12,
+        "pearson_r": -0.17718562599898272,
+        "p_local": 0.26147704590818366,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 15,
+        "pearson_r": -0.12815067622956686,
+        "p_local": 0.4930139720558882,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 18,
+        "pearson_r": 0.09340867608473441,
+        "p_local": 0.6367265469061876,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 21,
+        "pearson_r": 0.25857072141474474,
+        "p_local": 0.1936127744510978,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 24,
+        "pearson_r": 0.0701098209075027,
+        "p_local": 0.7844311377245509,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 27,
+        "pearson_r": 0.13175775244453133,
+        "p_local": 0.46706586826347307,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 30,
+        "pearson_r": 0.1197275601518558,
+        "p_local": 0.5469061876247505,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 33,
+        "pearson_r": 0.17973326562791975,
+        "p_local": 0.36726546906187624,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 36,
+        "pearson_r": -0.07136847281525029,
+        "p_local": 0.7624750499001997,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 39,
+        "pearson_r": -0.07970983416176367,
+        "p_local": 0.6686626746506986,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 42,
+        "pearson_r": 0.03971432732941495,
+        "p_local": 0.9221556886227545,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 45,
+        "pearson_r": 0.19840972640055393,
+        "p_local": 0.33532934131736525,
+        "p_bonferroni": 1.0
+      },
+      {
+        "lag_hours": 48,
+        "pearson_r": 0.31007809895666316,
+        "p_local": 0.14171656686626746,
+        "p_bonferroni": 1.0
+      }
+    ]
+  },
+  "exp_035_036_037_nexus_ssh": {
+    "experiments": [
+      "EXP-035",
+      "EXP-036",
+      "EXP-037"
+    ],
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "protocol_spec": "NEXUS-SSH v1 (Barker-4 sync + 2-ch FDM w1=1.45/w2=2.35 + Full-Duplex w3=3.15 + Hamming(7,4) FEC + CRC-8)",
+    "coupled_low_noise_summary": {
+      "n_seeds": 5,
+      "bits_per_trial": 32,
+      "mean_raw_ber": 0.0,
+      "mean_post_fec_ber": 0.0,
+      "std_post_fec_ber": 0.0,
+      "crc_pass_rate": 1.0,
+      "mean_full_duplex_rev_ber": 0.0,
+      "mean_goodput_bits_per_sim_s": 0.22857142857142856,
+      "mean_energy_per_payload_bit": 0.7386927524935172
+    },
+    "coupled_hard_noise_summary": {
+      "n_seeds": 5,
+      "bits_per_trial": 32,
+      "mean_raw_ber": 0.0,
+      "mean_post_fec_ber": 0.0,
+      "std_post_fec_ber": 0.0,
+      "crc_pass_rate": 1.0,
+      "mean_full_duplex_rev_ber": 0.0,
+      "mean_goodput_bits_per_sim_s": 0.22857142857142856,
+      "mean_energy_per_payload_bit": 0.7386927524935172
+    },
+    "null_control_eps0_summary": {
+      "n_seeds": 5,
+      "bits_per_trial": 32,
+      "mean_raw_ber": 0.5057142857142857,
+      "mean_post_fec_ber": 0.46875,
+      "std_post_fec_ber": 0.0739509972887452,
+      "crc_pass_rate": 0.0,
+      "mean_full_duplex_rev_ber": 0.5257142857142857,
+      "mean_goodput_bits_per_sim_s": 0.004308073647000572,
+      "mean_energy_per_payload_bit": 0.7524239810024616
+    },
+    "improved_over_phase2_goodput": true,
+    "improved_over_phase2_ber": true,
+    "null_zero_crc_valid": true,
+    "resonance_2d_peak_energy": 0.0010763443661813924,
+    "resonance_2d_eps0_max": 0.0
+  },
+  "exp_038_partial_observability": {
+    "experiment": "EXP-038",
+    "module": "AXIOM Beyond",
+    "evidence_origin": "THEORETICAL",
+    "epistemic_boundaries": {
+      "empirically_testable_tier1_tier2": [
+        "Kinetic-mixing dark photons (epsilon * F_uv F'^uv) via LSW / haloscope limits",
+        "Axion-photon coupling (g_agamma * a F F~) via cavity resonance",
+        "Partially observable coupled scalar/oscillator sectors via SINDy / Transfer Entropy"
+      ],
+      "untestable_under_current_experimental_framework": [
+        "Zero-coupling / causally disconnected sectors (epsilon == 0 exactly)",
+        "Non-interacting metaphysical or spiritual claims without physical observables"
+      ]
+    },
+    "observability_horizon_sample": [
+      {
+        "epsilon": 0.0001,
+        "t_obs": 10.0,
+        "coherent_portal_snr": 0.0063,
+        "lsw_regeneration_snr": 1e-06,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.0001,
+        "t_obs": 100.0,
+        "coherent_portal_snr": 0.02,
+        "lsw_regeneration_snr": 2e-06,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.0001,
+        "t_obs": 1000.0,
+        "coherent_portal_snr": 0.0632,
+        "lsw_regeneration_snr": 6e-06,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.0001,
+        "t_obs": 10000.0,
+        "coherent_portal_snr": 0.2,
+        "lsw_regeneration_snr": 2e-05,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.001,
+        "t_obs": 10.0,
+        "coherent_portal_snr": 0.0632,
+        "lsw_regeneration_snr": 6.3e-05,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.001,
+        "t_obs": 100.0,
+        "coherent_portal_snr": 0.2,
+        "lsw_regeneration_snr": 0.0002,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.001,
+        "t_obs": 1000.0,
+        "coherent_portal_snr": 0.6325,
+        "lsw_regeneration_snr": 0.000632,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.001,
+        "t_obs": 10000.0,
+        "coherent_portal_snr": 2.0,
+        "lsw_regeneration_snr": 0.002,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.01,
+        "t_obs": 10.0,
+        "coherent_portal_snr": 0.6325,
+        "lsw_regeneration_snr": 0.006325,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.01,
+        "t_obs": 100.0,
+        "coherent_portal_snr": 2.0,
+        "lsw_regeneration_snr": 0.02,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.01,
+        "t_obs": 1000.0,
+        "coherent_portal_snr": 6.3246,
+        "lsw_regeneration_snr": 0.063246,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.01,
+        "t_obs": 10000.0,
+        "coherent_portal_snr": 20.0,
+        "lsw_regeneration_snr": 0.2,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.05,
+        "t_obs": 10.0,
+        "coherent_portal_snr": 3.1623,
+        "lsw_regeneration_snr": 0.158114,
+        "coherent_5sigma_reachable": false
+      },
+      {
+        "epsilon": 0.05,
+        "t_obs": 100.0,
+        "coherent_portal_snr": 10.0,
+        "lsw_regeneration_snr": 0.5,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.05,
+        "t_obs": 1000.0,
+        "coherent_portal_snr": 31.6228,
+        "lsw_regeneration_snr": 1.581139,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.05,
+        "t_obs": 10000.0,
+        "coherent_portal_snr": 100.0,
+        "lsw_regeneration_snr": 5.0,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.1,
+        "t_obs": 10.0,
+        "coherent_portal_snr": 6.3246,
+        "lsw_regeneration_snr": 0.632456,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.1,
+        "t_obs": 100.0,
+        "coherent_portal_snr": 20.0,
+        "lsw_regeneration_snr": 2.0,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.1,
+        "t_obs": 1000.0,
+        "coherent_portal_snr": 63.2456,
+        "lsw_regeneration_snr": 6.324555,
+        "coherent_5sigma_reachable": true
+      },
+      {
+        "epsilon": 0.1,
+        "t_obs": 10000.0,
+        "coherent_portal_snr": 200.0,
+        "lsw_regeneration_snr": 20.0,
+        "coherent_5sigma_reachable": true
+      }
+    ]
+  },
+  "exp_042_quantum_capacity": {
+    "experiment": "EXP-042",
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "dephasing_quantum_capacity_curve": [
+      {
+        "gamma": 0.0,
+        "phase_flip_p": 0.0,
+        "quantum_capacity_qubits": 1.0,
+        "visibility": 1.0000000000000002
+      },
+      {
+        "gamma": 0.25,
+        "phase_flip_p": 0.11059960846429756,
+        "quantum_capacity_qubits": 0.49827808662505824,
+        "visibility": 0.778800783071405
+      },
+      {
+        "gamma": 0.5,
+        "phase_flip_p": 0.1967346701436833,
+        "quantum_capacity_qubits": 0.2846508332892783,
+        "visibility": 0.6065306597126334
+      },
+      {
+        "gamma": 1.0,
+        "phase_flip_p": 0.31606027941427883,
+        "quantum_capacity_qubits": 0.09995440847646475,
+        "visibility": 0.3678794411714423
+      },
+      {
+        "gamma": 2.0,
+        "phase_flip_p": 0.43233235838169365,
+        "quantum_capacity_qubits": 0.01325256996034363,
+        "visibility": 0.13533528323661273
+      },
+      {
+        "gamma": 4.0,
+        "phase_flip_p": 0.4908421805556329,
+        "quantum_capacity_qubits": 0.00024199866614993404,
+        "visibility": 0.018315638888734168
+      }
+    ],
+    "gjw_mutual_info_by_g": [
+      {
+        "g_coupling": -1.2,
+        "quantum_mutual_info_bits": 0.013818732087744312
+      },
+      {
+        "g_coupling": -0.6,
+        "quantum_mutual_info_bits": 0.024483728800398508
+      },
+      {
+        "g_coupling": 0.0,
+        "quantum_mutual_info_bits": 1.3322676295501878e-15
+      },
+      {
+        "g_coupling": 0.6,
+        "quantum_mutual_info_bits": 0.01812658868976813
+      },
+      {
+        "g_coupling": 1.2,
+        "quantum_mutual_info_bits": 0.022680083290529618
+      }
+    ],
+    "no_signaling_g0_verified": true
+  },
+  "exp_044_045_independent_bios": {
+    "experiments": [
+      "EXP-044",
+      "EXP-045"
+    ],
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "n_independent_ode_worlds": 150,
+    "observational_retrieval_noise_pct": 12.0,
+    "naive_gibbs_ood_roc_auc_ci95": {
+      "point": 0.5262000000000001,
+      "ci95_low": 0.4177720345093359,
+      "ci95_high": 0.6361727203647416
+    },
+    "phase2_context_formula_zero_shot_ood_roc_auc_ci95": {
+      "point": 1.0,
+      "ci95_low": 0.9999999999999999,
+      "ci95_high": 1.0
+    },
+    "biased_observers_roc_auc": {
+      "earth_o2_observer": {
+        "point": 0.415,
+        "ci95_low": 0.29079309116809116,
+        "ci95_high": 0.5330497525340941
+      },
+      "cryo_anaerobe_observer": {
+        "point": 0.796,
+        "ci95_low": 0.7257763537994516,
+        "ci95_high": 0.8635204133525906
+      },
+      "hot_h2_observer": {
+        "point": 0.5368,
+        "ci95_low": 0.4564140069033197,
+        "ci95_high": 0.6319990639256016
+      }
+    }
+  },
+  "exp_049_live_3project_integration": {
+    "experiment": "EXP-049",
+    "evidence_origin": "SIMULATED_INSTRUMENT",
+    "omnisky_event_id": "JSO-55568EC192F8",
+    "astrocontrol_event_id": "JSO-074501635EB8",
+    "pointing": {
+      "ra_deg": 258.1686541666667,
+      "dec_deg": 12.403779999999998,
+      "frame": "ICRS",
+      "obstime_utc": "2020-07-16T03:00:00.000Z",
+      "azimuth_deg": 338.53194775975743,
+      "elevation_deg": 52.28654619923279,
+      "above_horizon": true,
+      "min_elevation_deg": 15.0
+    },
+    "live_tcp_86byte_roundtrip": {
+      "tcp_port_tested": 57632,
+      "slew_commands_received": 1,
+      "telemetry_antennas_returned": 50,
+      "slewed_az_deg": 338.53194775975743,
+      "slewed_el_deg": 52.28654619923279
+    },
+    "end_to_end_verified": true
+  },
+  "exp_050_reserved_scan_paired_stats": {
+    "experiment": "EXP-050",
+    "evidence_origin": "REAL_OBS_WITH_SYNTHETIC_INJECTION",
+    "reserved_control_scan": "gbt_abacad_off3_0016.h5",
+    "reserved_injection_scan": "gbt_abacad_on3_0015.h5",
+    "n_reserved_controls": 80,
+    "n_reserved_injected": 80,
+    "linear_dedrift_roc_auc": 0.7134375,
+    "cortex_unsup_roc_auc": 0.9465625,
+    "calibrated_triage_roc_auc": 0.7635937500000001,
+    "paired_calibrated_vs_linear": {
+      "delta_auc_point": 0.050156250000000124,
+      "delta_auc_ci95": [
+        -0.047299261470773166,
+        0.14859914434523805
+      ],
+      "paired_bootstrap_p_value": 0.378,
+      "observed_false_alarms": 80,
+      "observing_exposure_hours": 0.08112716003555548,
+      "poisson_95pct_upper_bound_fa_per_hr": 1187.6421291499246
+    },
+    "paired_unsup_vs_linear": {
+      "delta_auc_point": 0.23312500000000003,
+      "delta_auc_ci95": [
+        0.14484936414872635,
+        0.324134142442157
+      ],
+      "paired_bootstrap_p_value": 0.000999000999000999,
+      "observed_false_alarms": 80,
+      "observing_exposure_hours": 0.08112716003555548,
+      "poisson_95pct_upper_bound_fa_per_hr": 1187.6421291499246
+    },
+    "honest_poisson_note": "Observed 80 FPs over 4.9 min of OFF-3 single-scan exposure yields a Poisson 95% upper bound of 1187.6 FA/hr \u2014 explicitly rejecting any claim of a true zero false-alarm rate from short exposures."
+  },
+  "registry_path": "C:\\Users\\Pablo - JackStar\\Downloads\\Axiom\\registry\\phenomena_registry.json",
+  "hardware_end": {
+    "timestamp_utc": "2026-12-07T15:00:17.120833+00:00",
+    "cpu_logical_cores": 8,
+    "cpu_physical_cores": 4,
+    "cpu_percent": 14.0,
+    "ram_total_gb": 15.79,
+    "ram_available_gb": 2.2,
+    "ram_percent_used": 86.0,
+    "disk_free_gb": 731.68,
+    "disk_percent_used": 23.2
+  }
+}

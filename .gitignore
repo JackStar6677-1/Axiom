@@ -20,8 +20,14 @@ data/raw/*.h5
 data/raw/*.hdf5
 data/raw/*.fil
 data/raw/*.fits
+data/raw/*.xlsx
+data/raw/noaa_rtsw_*.json
+data/logs/
+data/observatory_pids.json
 data/processed/*.npz
 data/processed/*.zarr/
+results/auditory_lab/*.wav
+results/auditory_lab/*.mp3
 *.bin
 
 # OS / IDE

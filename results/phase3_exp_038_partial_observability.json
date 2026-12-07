@@ -1,0 +1,158 @@
+{
+  "experiment": "EXP-038",
+  "module": "AXIOM Beyond",
+  "evidence_origin": "THEORETICAL",
+  "epistemic_boundaries": {
+    "empirically_testable_tier1_tier2": [
+      "Kinetic-mixing dark photons (epsilon * F_uv F'^uv) via LSW / haloscope limits",
+      "Axion-photon coupling (g_agamma * a F F~) via cavity resonance",
+      "Partially observable coupled scalar/oscillator sectors via SINDy / Transfer Entropy"
+    ],
+    "untestable_under_current_experimental_framework": [
+      "Zero-coupling / causally disconnected sectors (epsilon == 0 exactly)",
+      "Non-interacting metaphysical or spiritual claims without physical observables"
+    ]
+  },
+  "observability_horizon_sample": [
+    {
+      "epsilon": 0.0001,
+      "t_obs": 10.0,
+      "coherent_portal_snr": 0.0063,
+      "lsw_regeneration_snr": 1e-06,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.0001,
+      "t_obs": 100.0,
+      "coherent_portal_snr": 0.02,
+      "lsw_regeneration_snr": 2e-06,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.0001,
+      "t_obs": 1000.0,
+      "coherent_portal_snr": 0.0632,
+      "lsw_regeneration_snr": 6e-06,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.0001,
+      "t_obs": 10000.0,
+      "coherent_portal_snr": 0.2,
+      "lsw_regeneration_snr": 2e-05,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.001,
+      "t_obs": 10.0,
+      "coherent_portal_snr": 0.0632,
+      "lsw_regeneration_snr": 6.3e-05,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.001,
+      "t_obs": 100.0,
+      "coherent_portal_snr": 0.2,
+      "lsw_regeneration_snr": 0.0002,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.001,
+      "t_obs": 1000.0,
+      "coherent_portal_snr": 0.6325,
+      "lsw_regeneration_snr": 0.000632,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.001,
+      "t_obs": 10000.0,
+      "coherent_portal_snr": 2.0,
+      "lsw_regeneration_snr": 0.002,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.01,
+      "t_obs": 10.0,
+      "coherent_portal_snr": 0.6325,
+      "lsw_regeneration_snr": 0.006325,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.01,
+      "t_obs": 100.0,
+      "coherent_portal_snr": 2.0,
+      "lsw_regeneration_snr": 0.02,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.01,
+      "t_obs": 1000.0,
+      "coherent_portal_snr": 6.3246,
+      "lsw_regeneration_snr": 0.063246,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.01,
+      "t_obs": 10000.0,
+      "coherent_portal_snr": 20.0,
+      "lsw_regeneration_snr": 0.2,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.05,
+      "t_obs": 10.0,
+      "coherent_portal_snr": 3.1623,
+      "lsw_regeneration_snr": 0.158114,
+      "coherent_5sigma_reachable": false
+    },
+    {
+      "epsilon": 0.05,
+      "t_obs": 100.0,
+      "coherent_portal_snr": 10.0,
+      "lsw_regeneration_snr": 0.5,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.05,
+      "t_obs": 1000.0,
+      "coherent_portal_snr": 31.6228,
+      "lsw_regeneration_snr": 1.581139,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.05,
+      "t_obs": 10000.0,
+      "coherent_portal_snr": 100.0,
+      "lsw_regeneration_snr": 5.0,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.1,
+      "t_obs": 10.0,
+      "coherent_portal_snr": 6.3246,
+      "lsw_regeneration_snr": 0.632456,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.1,
+      "t_obs": 100.0,
+      "coherent_portal_snr": 20.0,
+      "lsw_regeneration_snr": 2.0,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.1,
+      "t_obs": 1000.0,
+      "coherent_portal_snr": 63.2456,
+      "lsw_regeneration_snr": 6.324555,
+      "coherent_5sigma_reachable": true
+    },
+    {
+      "epsilon": 0.1,
+      "t_obs": 10000.0,
+      "coherent_portal_snr": 200.0,
+      "lsw_regeneration_snr": 20.0,
+      "coherent_5sigma_reachable": true
+    }
+  ]
+}

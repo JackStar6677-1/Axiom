@@ -1,0 +1,155 @@
+{
+  "registry_name": "AXIOM Phenomena & Anomaly Registry",
+  "schema_version": "3.0.0",
+  "updated_utc": "2026-12-07T15:00:17.120174+00:00",
+  "total_entries": 5,
+  "entries": [
+    {
+      "id": "AX-RF-000001",
+      "title": "Voyager 1 X-Band Telemetry Carrier (GBT 6-scan ABACAD)",
+      "origin": "OBSERVED",
+      "status": "KNOWN_PHENOMENON",
+      "instrument": "Green Bank Telescope",
+      "freq_mhz": 8419.542731,
+      "snr": 558.3,
+      "p_global": 0.0,
+      "controls_passed": true,
+      "notes": "Exact ABAC 1010 pattern; ON1->ON2 Doppler shift -237.49 Hz.",
+      "committee_review": {
+        "reviewed_utc": "2026-12-07T15:00:17.120149+00:00",
+        "committee_roles": [
+          "Observer",
+          "Researcher",
+          "Mathematician",
+          "Experimentalist",
+          "Skeptic",
+          "Auditor",
+          "Documentarian"
+        ],
+        "finding_id": "AX-RF-000001",
+        "origin": "OBSERVED",
+        "status": "KNOWN_PHENOMENON",
+        "skeptic_objections": [],
+        "audit_verdict": "ACCEPTED_WITH_CAVEATS"
+      }
+    },
+    {
+      "id": "AX-RF-OFF1-BURST",
+      "title": "GBT OFF-1 (0012) Stationary Multi-Spike Cluster Forensics",
+      "origin": "OBSERVED",
+      "status": "RFI",
+      "instrument": "Green Bank Telescope",
+      "freq_mhz": 8419.5,
+      "snr": 12.0,
+      "p_global": 0.0,
+      "controls_passed": true,
+      "notes": "MIXED_OR_INDETERMINATE_RFI_AND_ARTIFACT: Mean active steps=3.58/16, top-2 time-bin concentration=77.2%, spacing CV=1.00, recurring in other scans=0/79. Requires raw baseband/polarization inspection to separate terrestrial RFI from receiver electronics.",
+      "committee_review": {
+        "reviewed_utc": "2026-12-07T15:00:17.120162+00:00",
+        "committee_roles": [
+          "Observer",
+          "Researcher",
+          "Mathematician",
+          "Experimentalist",
+          "Skeptic",
+          "Auditor",
+          "Documentarian"
+        ],
+        "finding_id": "AX-RF-OFF1-BURST",
+        "origin": "OBSERVED",
+        "status": "RFI",
+        "skeptic_objections": [],
+        "audit_verdict": "ACCEPTED_WITH_CAVEATS"
+      }
+    },
+    {
+      "id": "AX-GW-170814",
+      "title": "GW170814 3-Detector Matched-Filter Arrival & Closure Reproduction",
+      "origin": "REPRODUCED",
+      "status": "KNOWN_PHENOMENON",
+      "instrument": "LIGO H1 + L1 + Virgo V1",
+      "freq_mhz": null,
+      "snr": 9.576616226174904,
+      "p_global": 1e-10,
+      "controls_passed": true,
+      "notes": "Phase II closure defect fixed via PSD-weighted complex matched filtering (residual = 0.000 ms).",
+      "committee_review": {
+        "reviewed_utc": "2026-12-07T15:00:17.120167+00:00",
+        "committee_roles": [
+          "Observer",
+          "Researcher",
+          "Mathematician",
+          "Experimentalist",
+          "Skeptic",
+          "Auditor",
+          "Documentarian"
+        ],
+        "finding_id": "AX-GW-170814",
+        "origin": "REPRODUCED",
+        "status": "KNOWN_PHENOMENON",
+        "skeptic_objections": [],
+        "audit_verdict": "ACCEPTED_WITH_CAVEATS"
+      }
+    },
+    {
+      "id": "AX-OPT-KIC8462852",
+      "title": "Tabby's Star (KIC 8462852) Real Kepler Q16 Asymmetric Flux Dips",
+      "origin": "OBSERVED",
+      "status": "KNOWN_PHENOMENON",
+      "instrument": "NASA Kepler Space Telescope",
+      "freq_mhz": null,
+      "snr": 47.67095469254305,
+      "p_global": 0.0,
+      "controls_passed": true,
+      "notes": "Max dip 20.72%, asymmetry 1.03.",
+      "committee_review": {
+        "reviewed_utc": "2026-12-07T15:00:17.120169+00:00",
+        "committee_roles": [
+          "Observer",
+          "Researcher",
+          "Mathematician",
+          "Experimentalist",
+          "Skeptic",
+          "Auditor",
+          "Documentarian"
+        ],
+        "finding_id": "AX-OPT-KIC8462852",
+        "origin": "OBSERVED",
+        "status": "KNOWN_PHENOMENON",
+        "skeptic_objections": [],
+        "audit_verdict": "ACCEPTED_WITH_CAVEATS"
+      }
+    },
+    {
+      "id": "AX-SIM-NEXUS-SSH",
+      "title": "NEXUS-SSH Cross-Sector Hamming(7,4) + FDM + Full-Duplex Digital Channel",
+      "origin": "SIMULATED",
+      "status": "EXPLAINED",
+      "instrument": "Coupled Klein-Gordon PDE Simulator",
+      "freq_mhz": null,
+      "snr": null,
+      "p_global": null,
+      "controls_passed": true,
+      "notes": "Goodput 0.003 bits/sim-s, Post-FEC BER 0.5375; eps=0 CRC valid=0%.",
+      "committee_review": {
+        "reviewed_utc": "2026-12-07T15:00:17.120172+00:00",
+        "committee_roles": [
+          "Observer",
+          "Researcher",
+          "Mathematician",
+          "Experimentalist",
+          "Skeptic",
+          "Auditor",
+          "Documentarian"
+        ],
+        "finding_id": "AX-SIM-NEXUS-SSH",
+        "origin": "SIMULATED",
+        "status": "EXPLAINED",
+        "skeptic_objections": [
+          "Model-internal result: cannot be cited as empirical evidence of physical reality."
+        ],
+        "audit_verdict": "ACCEPTED_WITH_CAVEATS"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "experiments": [
+    "EXP-035",
+    "EXP-036",
+    "EXP-037"
+  ],
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "protocol_spec": "NEXUS-SSH v1 (Barker-4 sync + 2-ch FDM w1=1.45/w2=2.35 + Full-Duplex w3=3.15 + Hamming(7,4) FEC + CRC-8)",
+  "coupled_low_noise_summary": {
+    "n_seeds": 5,
+    "bits_per_trial": 32,
+    "mean_raw_ber": 0.0,
+    "mean_post_fec_ber": 0.0,
+    "std_post_fec_ber": 0.0,
+    "crc_pass_rate": 1.0,
+    "mean_full_duplex_rev_ber": 0.0,
+    "mean_goodput_bits_per_sim_s": 0.22857142857142856,
+    "mean_energy_per_payload_bit": 0.7386927524935172
+  },
+  "coupled_hard_noise_summary": {
+    "n_seeds": 5,
+    "bits_per_trial": 32,
+    "mean_raw_ber": 0.0,
+    "mean_post_fec_ber": 0.0,
+    "std_post_fec_ber": 0.0,
+    "crc_pass_rate": 1.0,
+    "mean_full_duplex_rev_ber": 0.0,
+    "mean_goodput_bits_per_sim_s": 0.22857142857142856,
+    "mean_energy_per_payload_bit": 0.7386927524935172
+  },
+  "null_control_eps0_summary": {
+    "n_seeds": 5,
+    "bits_per_trial": 32,
+    "mean_raw_ber": 0.5057142857142857,
+    "mean_post_fec_ber": 0.46875,
+    "std_post_fec_ber": 0.0739509972887452,
+    "crc_pass_rate": 0.0,
+    "mean_full_duplex_rev_ber": 0.5257142857142857,
+    "mean_goodput_bits_per_sim_s": 0.004308073647000572,
+    "mean_energy_per_payload_bit": 0.7524239810024616
+  },
+  "improved_over_phase2_goodput": true,
+  "improved_over_phase2_ber": true,
+  "null_zero_crc_valid": true,
+  "resonance_2d_peak_energy": 0.0010763443661813924,
+  "resonance_2d_eps0_max": 0.0
+}

@@ -38,6 +38,14 @@ GBT_ABAC_URLS = {
         BL_BASE + "single_coarse_guppi_59046_80989_DIAG_VOYAGER-1_0014.rawspec.0000.h5",
         "gbt_abac_off2_0014.h5",
     ),
+    "gbt_abacad_on3_0015": (
+        BL_BASE + "single_coarse_guppi_59046_81310_DIAG_VOYAGER-1_0015.rawspec.0000.h5",
+        "gbt_abacad_on3_0015.h5",
+    ),
+    "gbt_abacad_off3_0016": (
+        BL_BASE + "single_coarse_guppi_59046_81628_DIAG_VOYAGER-1_0016.rawspec.0000.h5",
+        "gbt_abacad_off3_0016.h5",
+    ),
     "gbt_hires_on1_0011": (
         BL_BASE + "single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0002.h5",
         "gbt_hires_on1_0011.h5",
@@ -106,6 +114,53 @@ NOAA_URLS = {
     "noaa_goes_xrays_7d": (
         "https://services.swpc.noaa.gov/json/goes/primary/xrays-7-day.json",
         "noaa_goes_xrays_7d.json",
+    ),
+    "noaa_rtsw_mag_1m": (
+        "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+        "noaa_rtsw_mag_1m.json",
+    ),
+    "noaa_rtsw_wind_1m": (
+        "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
+        "noaa_rtsw_wind_1m.json",
+    ),
+}
+
+PHASE3_EXTRA_URLS = {
+    "ligo_gw170817_h1": (
+        "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3/H-H1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+        "H-H1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+    ),
+    "ligo_gw170817_l1": (
+        "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3/L-L1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+        "L-L1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+    ),
+    "virgo_gw170817_v1": (
+        "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3/V-V1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+        "V-V1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+    ),
+    "ligo_gw190521_h1": (
+        "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/H-H1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+        "H-H1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+    ),
+    "ligo_gw190521_l1": (
+        "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/L-L1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+        "L-L1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+    ),
+    "virgo_gw190521_v1": (
+        "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/V-V1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+        "V-V1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+    ),
+    "mast_kepler_tabby_q16": (
+        "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0084/008462852/kplr008462852-2013098041711_llc.fits",
+        "kepler_tabby_kic8462852_q16.fits",
+    ),
+    "nasa_tess_exoplanets": (
+        "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+top+300+pl_name,hostname,disc_facility,pl_orbper,pl_rade,pl_bmasse,pl_eqt,st_teff,sy_dist+from+pscomppars+where+disc_facility+like+%27%25TESS%25%27+and+pl_rade+is+not+null&format=json",
+        "nasa_tess_exoplanets.json",
+    ),
+    "zenodo_dwingeloo_b0329": (
+        "https://zenodo.org/api/records/17068634/files/pulsar-timing-excel.xlsx/content",
+        "dwingeloo_pulsar_b0329_timing.xlsx",
     ),
 }
 
@@ -419,11 +474,32 @@ def probe_remote_catalogs() -> dict[str, Any]:
     return status
 
 
-def fetch_all_datasets(include_phase2: bool = True) -> dict[str, Any]:
+def fetch_phase3_datasets() -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    m = _load_manifest()
+    for key, (url, fname) in PHASE3_EXTRA_URLS.items():
+        dest = data_dir() / "raw" / fname
+        try:
+            stream_download(url, dest, key, max_single_file_mb=50.0)
+            out[key] = str(dest)
+        except Exception as exc:
+            entry = {
+                "reachable": False,
+                "url": url,
+                "error": str(exc),
+                "checked_utc": datetime.now(timezone.utc).isoformat(),
+            }
+            m["unreachable_sources"][key] = entry
+            out[key] = {"unreachable": True, "error": str(exc)}
+    _save_manifest(m)
+    return out
+
+
+def fetch_all_datasets(include_phase2: bool = True, include_phase3: bool = True) -> dict[str, Any]:
     res: dict[str, Any] = {}
     if include_phase2:
         gbt = fetch_gbt_abac_cadence()
-        res["gbt_abac_cadence"] = {k: str(v) for k, v in gbt.items()}
+        res["gbt_abacad_cadence"] = {k: str(v) for k, v in gbt.items()}
         gw17 = fetch_ligo_virgo_gw170814()
         res["ligo_virgo_gw170814"] = {k: str(v) for k, v in gw17.items()}
         noaa = fetch_noaa_solar_spaceweather()
@@ -431,6 +507,8 @@ def fetch_all_datasets(include_phase2: bool = True) -> dict[str, Any]:
         res["remote_catalog_probes"] = probe_remote_catalogs()
     else:
         res["voyager1_h5"] = str(fetch_voyager1_gbt())
+    if include_phase3:
+        res["phase3_multisource"] = fetch_phase3_datasets()
 
     ps_pq, tr_pq = fetch_nasa_exoplanets()
     h1, l1 = fetch_ligo_gw150914()

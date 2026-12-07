@@ -6,7 +6,7 @@
       "local_path": "data/raw/voyager1_gbt_2020.h5",
       "size_bytes": 49768391,
       "sha256": "a4f9d9da015b4d45054ef91a1d95dc27138e495d887f595970c13828a76c9412",
-      "downloaded_utc": "2026-12-07T14:21:48.471207+00:00",
+      "downloaded_utc": "2026-12-07T14:52:45.842310+00:00",
       "cached": true
     },
     "nasa_exoplanets_pscomppars": {
@@ -69,8 +69,8 @@
       "local_path": "data/raw/gbt_abac_off1_0012.h5",
       "size_bytes": 50191861,
       "sha256": "1856693bca2b180646cb44dbe4ddb9df9863445ac1d1ea1a36b64655e932861a",
-      "downloaded_utc": "2026-12-07T14:22:09.044699+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:52:45.894626+00:00",
+      "cached": true
     },
     "gbt_abac_on2_0013": {
       "key": "gbt_abac_on2_0013",
@@ -78,8 +78,8 @@
       "local_path": "data/raw/gbt_abac_on2_0013.h5",
       "size_bytes": 50676185,
       "sha256": "43497e7bedcf9fcea5cccf58136065915a767e5528599b63efce4aadd43edaa7",
-      "downloaded_utc": "2026-12-07T14:22:50.689727+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:52:45.954469+00:00",
+      "cached": true
     },
     "gbt_abac_off2_0014": {
       "key": "gbt_abac_off2_0014",
@@ -87,8 +87,8 @@
       "local_path": "data/raw/gbt_abac_off2_0014.h5",
       "size_bytes": 51913001,
       "sha256": "ac48b0e9f74ad32781efddb19c05c49135a92aebdfdb15ba200268808fa6b0cd",
-      "downloaded_utc": "2026-12-07T14:23:05.198122+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:52:46.017594+00:00",
+      "cached": true
     },
     "gbt_hires_on1_0011": {
       "key": "gbt_hires_on1_0011",
@@ -96,8 +96,8 @@
       "local_path": "data/raw/gbt_hires_on1_0011.h5",
       "size_bytes": 798438,
       "sha256": "ec4bfccfd26d80ea9afa678baff3ba331941d8cfbe3ca3013a1b77986b9ef437",
-      "downloaded_utc": "2026-12-07T14:23:06.333205+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.059876+00:00",
+      "cached": true
     },
     "gbt_hires_off1_0012": {
       "key": "gbt_hires_off1_0012",
@@ -105,8 +105,8 @@
       "local_path": "data/raw/gbt_hires_off1_0012.h5",
       "size_bytes": 797747,
       "sha256": "87e94cbff999780938cc1faabc21919424b869be3bda0606db399a1123752b3b",
-      "downloaded_utc": "2026-12-07T14:23:07.468950+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.069917+00:00",
+      "cached": true
     },
     "ligo_gw170814_h1": {
       "key": "ligo_gw170814_h1",
@@ -114,8 +114,8 @@
       "local_path": "data/raw/H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
       "size_bytes": 1033247,
       "sha256": "3989e7996a78176d884ca730c972ad56d9608b33577b017ec4c418ffb11a6b55",
-      "downloaded_utc": "2026-12-07T14:23:09.057291+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.081273+00:00",
+      "cached": true
     },
     "ligo_gw170814_l1": {
       "key": "ligo_gw170814_l1",
@@ -123,8 +123,8 @@
       "local_path": "data/raw/L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
       "size_bytes": 1038199,
       "sha256": "73d689127cc299922c1e5be6737a278a5899a90130cfa1f5983b6918f43ee839",
-      "downloaded_utc": "2026-12-07T14:23:10.930617+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.093039+00:00",
+      "cached": true
     },
     "virgo_gw170814_v1": {
       "key": "virgo_gw170814_v1",
@@ -132,8 +132,8 @@
       "local_path": "data/raw/V-V1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
       "size_bytes": 1037252,
       "sha256": "0c17306f8e5f0003c59588b47f533f35b70c8edd200d1f29750b9c4c407846d2",
-      "downloaded_utc": "2026-12-07T14:23:15.027225+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.103136+00:00",
+      "cached": true
     },
     "noaa_f107_solar_flux": {
       "key": "noaa_f107_solar_flux",
@@ -141,8 +141,8 @@
       "local_path": "data/raw/noaa_f107_cm_flux.json",
       "size_bytes": 22838,
       "sha256": "948fded3734110563cb10a453781d8720a260fabda3153413a267a55d03f0e58",
-      "downloaded_utc": "2026-12-07T14:23:15.445082+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.114704+00:00",
+      "cached": true
     },
     "noaa_planetary_kp": {
       "key": "noaa_planetary_kp",
@@ -150,8 +150,8 @@
       "local_path": "data/raw/noaa_planetary_k_index.json",
       "size_bytes": 4630,
       "sha256": "9733cb784ef956978b83a45f6ca22722c07426be5c0ef96207301478b4069227",
-      "downloaded_utc": "2026-12-07T14:23:15.809218+00:00",
-      "cached": false
+      "downloaded_utc": "2026-12-07T14:53:07.125572+00:00",
+      "cached": true
     },
     "noaa_goes_xrays_7d": {
       "key": "noaa_goes_xrays_7d",
@@ -159,7 +159,106 @@
       "local_path": "data/raw/noaa_goes_xrays_7d.json",
       "size_bytes": 4554102,
       "sha256": "23f76a19522d53d8bf54b974701f50952d9dd03711453eadd65cca917351ef81",
-      "downloaded_utc": "2026-12-07T14:23:17.314557+00:00",
+      "downloaded_utc": "2026-12-07T14:53:07.141239+00:00",
+      "cached": true
+    },
+    "gbt_abacad_on3_0015": {
+      "key": "gbt_abacad_on3_0015",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_81310_DIAG_VOYAGER-1_0015.rawspec.0000.h5",
+      "local_path": "data/raw/gbt_abacad_on3_0015.h5",
+      "size_bytes": 49483521,
+      "sha256": "e8c009f829a117d875e179a49e36b19e540e50f4a803bee4d68638b0f98dd469",
+      "downloaded_utc": "2026-12-07T14:52:56.727576+00:00",
+      "cached": false
+    },
+    "gbt_abacad_off3_0016": {
+      "key": "gbt_abacad_off3_0016",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_81628_DIAG_VOYAGER-1_0016.rawspec.0000.h5",
+      "local_path": "data/raw/gbt_abacad_off3_0016.h5",
+      "size_bytes": 49866964,
+      "sha256": "361039b1a7d036c93cc6b3532ea3b45914d7666916fb55463bedaca8f6a85031",
+      "downloaded_utc": "2026-12-07T14:53:07.047924+00:00",
+      "cached": false
+    },
+    "noaa_rtsw_mag_1m": {
+      "key": "noaa_rtsw_mag_1m",
+      "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+      "local_path": "data/raw/noaa_rtsw_mag_1m.json",
+      "size_bytes": 1580574,
+      "sha256": "91324d88cd988a76199554434bec594a7d168178365939a54a45f52ed730ea83",
+      "downloaded_utc": "2026-12-07T14:53:08.145296+00:00",
+      "cached": false
+    },
+    "noaa_rtsw_wind_1m": {
+      "key": "noaa_rtsw_wind_1m",
+      "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
+      "local_path": "data/raw/noaa_rtsw_wind_1m.json",
+      "size_bytes": 2279866,
+      "sha256": "e2ce12d9470dadce5898fe6841e16b2d6b8f8574454a4349f0db377ae2fe16f2",
+      "downloaded_utc": "2026-12-07T14:53:09.252516+00:00",
+      "cached": false
+    },
+    "ligo_gw170817_h1": {
+      "key": "ligo_gw170817_h1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3/H-H1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+      "local_path": "data/raw/H-H1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+      "size_bytes": 1033434,
+      "sha256": "bd7599fb4b271f7d099786c099c9f83937aa4fecdbd7a6a61fe5a746343114d7",
+      "downloaded_utc": "2026-12-07T14:53:19.995338+00:00",
+      "cached": false
+    },
+    "ligo_gw170817_l1": {
+      "key": "ligo_gw170817_l1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3/L-L1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+      "local_path": "data/raw/L-L1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+      "size_bytes": 1036666,
+      "sha256": "8d4d7ece1e4e7c7c636dc30fbf947448516eeda47a0cee96573ac548aeeae669",
+      "downloaded_utc": "2026-12-07T14:53:22.064077+00:00",
+      "cached": false
+    },
+    "virgo_gw170817_v1": {
+      "key": "virgo_gw170817_v1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3/V-V1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+      "local_path": "data/raw/V-V1_GWOSC_4KHZ_R1-1187008867-32.hdf5",
+      "size_bytes": 1035781,
+      "sha256": "58a2ea01206d1003e6596ca5bbd0fe7214963811f80a8f1e56559f47fa45077c",
+      "downloaded_utc": "2026-12-07T14:53:24.244669+00:00",
+      "cached": false
+    },
+    "ligo_gw190521_h1": {
+      "key": "ligo_gw190521_h1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/H-H1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+      "local_path": "data/raw/H-H1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+      "size_bytes": 1035101,
+      "sha256": "d95c61a7787db1b78c52cfcb4e4572f51c0ceebad4b708a11c02d0dbb188157b",
+      "downloaded_utc": "2026-12-07T14:53:26.316552+00:00",
+      "cached": false
+    },
+    "ligo_gw190521_l1": {
+      "key": "ligo_gw190521_l1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/L-L1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+      "local_path": "data/raw/L-L1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+      "size_bytes": 1039492,
+      "sha256": "3a20b2c6d686f53161bc6e4f48ec7c7c9bfcf6bdcb3898df3487e8d24aaad65f",
+      "downloaded_utc": "2026-12-07T14:53:32.762448+00:00",
+      "cached": false
+    },
+    "virgo_gw190521_v1": {
+      "key": "virgo_gw190521_v1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/V-V1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+      "local_path": "data/raw/V-V1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+      "size_bytes": 1040283,
+      "sha256": "10496d3a96e97456a985b8575ade2f40e154f61bd7f318930d16bc4f14d9d74b",
+      "downloaded_utc": "2026-12-07T14:53:35.234533+00:00",
+      "cached": false
+    },
+    "mast_kepler_tabby_q16": {
+      "key": "mast_kepler_tabby_q16",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0084/008462852/kplr008462852-2013098041711_llc.fits",
+      "local_path": "data/raw/kepler_tabby_kic8462852_q16.fits",
+      "size_bytes": 449280,
+      "sha256": "e3e9a9b247b0f01ec73f448e5d890905078777755c93063e78ed3ae47581c289",
+      "downloaded_utc": "2026-12-07T14:53:36.467864+00:00",
       "cached": false
     }
   },
@@ -168,19 +267,25 @@
       "reachable": false,
       "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+main_id+FROM+basic",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
-      "checked_utc": "2026-12-07T14:23:18.275854+00:00"
+      "checked_utc": "2026-12-07T14:53:10.424216+00:00"
     },
     "gaia_dr3_tap": {
       "reachable": false,
       "url": "https://gea.esac.esa.int/tap-server/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+source_id+FROM+gaiadr3.gaia_source",
       "error": "HTTP Error 503: 503",
-      "checked_utc": "2026-12-07T14:23:19.674100+00:00"
+      "checked_utc": "2026-12-07T14:53:11.732692+00:00"
     },
     "vizier_chime_frb": {
       "reachable": false,
       "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+*+FROM+%22J/ApJS/257/59/table2%22",
       "error": "<urlopen error timed out>",
-      "checked_utc": "2026-12-07T14:23:25.923244+00:00"
+      "checked_utc": "2026-12-07T14:53:17.974100+00:00"
+    },
+    "nasa_tess_exoplanets": {
+      "reachable": false,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+top+300+pl_name,hostname,disc_facility,pl_orbper,pl_rade,pl_bmasse,pl_eqt,st_teff,sy_dist+from+pscomppars+where+disc_facility+like+%27%25TESS%25%27+and+pl_rade+is+not+null&format=json",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_utc": "2026-12-07T14:55:36.269272+00:00"
     }
   }
 }

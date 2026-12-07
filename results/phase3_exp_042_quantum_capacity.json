@@ -1,0 +1,65 @@
+{
+  "experiment": "EXP-042",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "dephasing_quantum_capacity_curve": [
+    {
+      "gamma": 0.0,
+      "phase_flip_p": 0.0,
+      "quantum_capacity_qubits": 1.0,
+      "visibility": 1.0000000000000002
+    },
+    {
+      "gamma": 0.25,
+      "phase_flip_p": 0.11059960846429756,
+      "quantum_capacity_qubits": 0.49827808662505824,
+      "visibility": 0.778800783071405
+    },
+    {
+      "gamma": 0.5,
+      "phase_flip_p": 0.1967346701436833,
+      "quantum_capacity_qubits": 0.2846508332892783,
+      "visibility": 0.6065306597126334
+    },
+    {
+      "gamma": 1.0,
+      "phase_flip_p": 0.31606027941427883,
+      "quantum_capacity_qubits": 0.09995440847646475,
+      "visibility": 0.3678794411714423
+    },
+    {
+      "gamma": 2.0,
+      "phase_flip_p": 0.43233235838169365,
+      "quantum_capacity_qubits": 0.01325256996034363,
+      "visibility": 0.13533528323661273
+    },
+    {
+      "gamma": 4.0,
+      "phase_flip_p": 0.4908421805556329,
+      "quantum_capacity_qubits": 0.00024199866614993404,
+      "visibility": 0.018315638888734168
+    }
+  ],
+  "gjw_mutual_info_by_g": [
+    {
+      "g_coupling": -1.2,
+      "quantum_mutual_info_bits": 0.013818732087744312
+    },
+    {
+      "g_coupling": -0.6,
+      "quantum_mutual_info_bits": 0.024483728800398508
+    },
+    {
+      "g_coupling": 0.0,
+      "quantum_mutual_info_bits": 1.3322676295501878e-15
+    },
+    {
+      "g_coupling": 0.6,
+      "quantum_mutual_info_bits": 0.01812658868976813
+    },
+    {
+      "g_coupling": 1.2,
+      "quantum_mutual_info_bits": 0.022680083290529618
+    }
+  ],
+  "no_signaling_g0_verified": true
+}

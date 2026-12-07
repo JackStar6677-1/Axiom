@@ -1,0 +1,34 @@
+{
+  "experiment": "EXP-050",
+  "evidence_origin": "REAL_OBS_WITH_SYNTHETIC_INJECTION",
+  "reserved_control_scan": "gbt_abacad_off3_0016.h5",
+  "reserved_injection_scan": "gbt_abacad_on3_0015.h5",
+  "n_reserved_controls": 80,
+  "n_reserved_injected": 80,
+  "linear_dedrift_roc_auc": 0.7134375,
+  "cortex_unsup_roc_auc": 0.9465625,
+  "calibrated_triage_roc_auc": 0.7635937500000001,
+  "paired_calibrated_vs_linear": {
+    "delta_auc_point": 0.050156250000000124,
+    "delta_auc_ci95": [
+      -0.047299261470773166,
+      0.14859914434523805
+    ],
+    "paired_bootstrap_p_value": 0.378,
+    "observed_false_alarms": 80,
+    "observing_exposure_hours": 0.08112716003555548,
+    "poisson_95pct_upper_bound_fa_per_hr": 1187.6421291499246
+  },
+  "paired_unsup_vs_linear": {
+    "delta_auc_point": 0.23312500000000003,
+    "delta_auc_ci95": [
+      0.14484936414872635,
+      0.324134142442157
+    ],
+    "paired_bootstrap_p_value": 0.000999000999000999,
+    "observed_false_alarms": 80,
+    "observing_exposure_hours": 0.08112716003555548,
+    "poisson_95pct_upper_bound_fa_per_hr": 1187.6421291499246
+  },
+  "honest_poisson_note": "Observed 80 FPs over 4.9 min of OFF-3 single-scan exposure yields a Poisson 95% upper bound of 1187.6 FA/hr \u2014 explicitly rejecting any claim of a true zero false-alarm rate from short exposures."
+}

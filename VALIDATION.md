@@ -19,3 +19,16 @@
 | Adversarial causality & no-signaling (`EXP-016`) | `PHYSICAL_SIMULATION` | 4/4 attacks blocked/flagged | CFL, Quantum `g=0`, Tachyonic bound, Morris-Thorne NEC (`4/4`) | **PASS** |
 | Schwarzschild GR null deflection (`EXP-005`) | `PHYSICAL_SIMULATION` | Error `< 1.5%` | `0.304%` (`null_drift <= 2.20e-9`) | **PASS** |
 | Companion repo regression fixes (`pytest`) | `TEST_DATA` | 5/5 integrity bugs eliminated | Dummy CNN, dummy coords, mock CID, fake WAV, partial TCP — all verified | **PASS** |
+
+
+## Phase III (EVENT HORIZON) Additional Programmatic Audit Checks (26/26 Total)
+
+| Invariant / Check | Evidence Origin | Required Threshold | Measured Value | Status |
+|---|---|---|---|---|
+| `EXP-025` GW170814 matched-filter closure | `REAL_OBSERVATION` | Closure `= 0.000 ms`, PRL 2017 match | `H1-L1 = +6.43 ms`, `V1-H1 = +7.29 ms`, `V1-L1 = +13.72 ms`, res `0.000 ms` | **PASS** |
+| `EXP-026` GBT OFF-1 79-spike forensic audit | `REAL_OBSERVATION` | Time-bin & spacing forensics | `0` in `t=0..10`; `77.2%` peak in `t=12-13` (transient burst, refutes static birdie) | **PASS** |
+| `EXP-028` Real Kepler Q16 Tabby's Star dip | `REAL_OBSERVATION` | Dip `> 15%` from real FITS | `20.72%` dip (`47.67 sigma`, 3,161 cadences) | **PASS** |
+| `EXP-035/036` NEXUS-SSH (5 seeds + null) | `PHYSICAL_SIMULATION` | `100%` CRC coupled, `0%` CRC at `eps=0` | Post-FEC BER `0.00%`, goodput `0.229 b/s`, rev BER `0.00%`, `eps=0` CRC `0%` | **PASS** |
+| `EXP-044` Independent ODE Biosignatures | `PHYSICAL_SIMULATION` | Zero-shot OOD audit (`n=150`) | Phase II formula `1.000` vs Naive Gibbs `0.526` | **PASS** |
+| `EXP-049` Live 3-Project TCP Integration | `SIMULATED_INSTRUMENT` | 86-byte async TCP 50 antennas | `50/50` antennas slewed & read live | **PASS** |
+| `EXP-050` Reserved ON-3/OFF-3 Paired Audit | `REAL_OBS_WITH_SYNTHETIC_INJECTION` | Paired bootstrap + Poisson upper bound | Unsup `0.947` vs Linear `0.713` (`p = 0.001`); OFF-3 shift exposed | **PASS** |

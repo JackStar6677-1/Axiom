@@ -1,8 +1,8 @@
 {
   "data/manifest.json": {
-    "mtime": 1796649161.4845967,
-    "seen": 1796649311.0385742,
-    "ast_hash": "458c1791909db977eb394dede0ef2412",
+    "mtime": 1796655337.475339,
+    "seen": 1796656380.4843972,
+    "ast_hash": "e4e2b34d5cbd9727508bffc38dede841",
     "semantic_hash": ""
   },
   "data/raw/lofar_road_zenodo.json": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "pyproject.toml": {
-    "mtime": 1796649156.700479,
-    "seen": 1796649311.0385962,
-    "ast_hash": "632d84cba2b7805cb6d3d70610d6f755",
+    "mtime": 1796652943.6773188,
+    "seen": 1796654061.9747849,
+    "ast_hash": "a5bb24f8c808ead6a499edf50a4bc2ec",
     "semantic_hash": ""
   },
   "python/axiom/__init__.py": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "python/axiom/atlas.py": {
-    "mtime": 1796649156.730955,
-    "seen": 1796649311.0386007,
-    "ast_hash": "d7c2e0e437de744e15ae84e6341fe224",
+    "mtime": 1796655335.1500404,
+    "seen": 1796656380.4845037,
+    "ast_hash": "add8e1636e9ca4d5d0673eb893b8dd72",
     "semantic_hash": ""
   },
   "python/axiom/bios.py": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "python/axiom/cli.py": {
-    "mtime": 1796648989.242045,
-    "seen": 1796649311.0386066,
-    "ast_hash": "87ea829a00b0724071b483a32e75ce17",
+    "mtime": 1796656193.658345,
+    "seen": 1796656380.4845114,
+    "ast_hash": "78503f94bcd47edbc103b971e4b3acd4",
     "semantic_hash": ""
   },
   "python/axiom/continuum.py": {
@@ -204,45 +204,45 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796649250.2922463,
-    "seen": 1796649311.0386581,
-    "ast_hash": "df8850217ce6ce5839c6151b99593e05",
+    "mtime": 1796653982.014855,
+    "seen": 1796654061.9749207,
+    "ast_hash": "a387d562837eb5dbee6c33f541d8eea7",
     "semantic_hash": ""
   },
   "AXIOM_MASTER_PLAN.md": {
-    "mtime": 1796649250.3308866,
-    "seen": 1796649311.0386603,
-    "ast_hash": "961616d4b3b8a4a9405a0350d03c2046",
+    "mtime": 1796653981.9774125,
+    "seen": 1796654061.974923,
+    "ast_hash": "de543d38d4b086747d0d3789027563c4",
     "semantic_hash": ""
   },
   "DATASETS.md": {
-    "mtime": 1796649274.5170157,
-    "seen": 1796649311.0386624,
-    "ast_hash": "0d9cfa3dd86acfe2a74acb7758e23be8",
+    "mtime": 1796653981.9037018,
+    "seen": 1796654061.9749253,
+    "ast_hash": "bec602255bb1d2fa65e2aa710cad6ba9",
     "semantic_hash": ""
   },
   "EXPERIMENTS.md": {
-    "mtime": 1796649274.5403147,
-    "seen": 1796649311.038665,
-    "ast_hash": "9582a560a0a0f61051956d1d5f70a1c3",
+    "mtime": 1796653981.9279795,
+    "seen": 1796654061.974928,
+    "ast_hash": "efdb23db5c796ca34a115dea92679138",
     "semantic_hash": ""
   },
   "HYPOTHESES.md": {
-    "mtime": 1796649250.4225776,
-    "seen": 1796649311.0386667,
-    "ast_hash": "832b95c1bf2cda0d5e7eee82137b165d",
+    "mtime": 1796653981.95397,
+    "seen": 1796654061.9749303,
+    "ast_hash": "b353bfac43112d0f85fae29210be184e",
     "semantic_hash": ""
   },
   "PROGRESS.md": {
-    "mtime": 1796649274.5703132,
-    "seen": 1796649311.0386689,
-    "ast_hash": "df79f017ce557478e7aa63156240b28a",
+    "mtime": 1796656193.7795887,
+    "seen": 1796656380.4846106,
+    "ast_hash": "04435258a2ff413392035273a8ce290d",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796649274.614072,
-    "seen": 1796649311.0386705,
-    "ast_hash": "80ccee39fea0e4724054a424694f8728",
+    "mtime": 1796656292.464916,
+    "seen": 1796656380.4846115,
+    "ast_hash": "51d96203c94863f897fb8c9436e4c1c4",
     "semantic_hash": ""
   },
   "SCIENTIFIC_FOUNDATIONS.md": {
@@ -252,9 +252,9 @@
     "semantic_hash": ""
   },
   "VALIDATION.md": {
-    "mtime": 1796649274.5930653,
-    "seen": 1796649311.0386746,
-    "ast_hash": "5d925a8815485e3ba649bfe0fa46e8cb",
+    "mtime": 1796656193.8942533,
+    "seen": 1796656380.484614,
+    "ast_hash": "672fb28a7724450f51b61fe3e61f4a3e",
     "semantic_hash": ""
   },
   "results/figures/exp_001_voyager_blind_seti.png": {
@@ -285,6 +285,1254 @@
     "mtime": 1796649179.897148,
     "seen": 1796649311.0386863,
     "ast_hash": "2c5529ac8d72edb9a06a6d66bcb72dda",
+    "semantic_hash": ""
+  },
+  "data/discovery_checkpoints/discovery_state.json": {
+    "mtime": 1796653648.941131,
+    "seen": 1796654061.9745822,
+    "ast_hash": "f7da48e358125d9191c031391e7ec159",
+    "semantic_hash": ""
+  },
+  "data/discovery_checkpoints/job_queue.json": {
+    "mtime": 1796655617.1122768,
+    "seen": 1796656380.4843955,
+    "ast_hash": "cb9e23edcc23f12a64281207a1dbaf21",
+    "semantic_hash": ""
+  },
+  "data/raw/noaa_f107_cm_flux.json": {
+    "mtime": 1796653395.441197,
+    "seen": 1796654061.9746156,
+    "ast_hash": "73cd3993efa2375f70d7357011bf2ee4",
+    "semantic_hash": ""
+  },
+  "data/raw/noaa_goes_xrays_7d.json": {
+    "mtime": 1796653397.3115356,
+    "seen": 1796654061.9746184,
+    "ast_hash": "18394a7ff1d255cbde39a454fc48de86",
+    "semantic_hash": ""
+  },
+  "data/raw/noaa_planetary_k_index.json": {
+    "mtime": 1796653395.807656,
+    "seen": 1796654061.9746206,
+    "ast_hash": "9f8540dbe92d412e3e4b1693ab8fa0a8",
+    "semantic_hash": ""
+  },
+  "ecosystem/ecosystem_manifest.json": {
+    "mtime": 1796653158.2293496,
+    "seen": 1796654061.9746227,
+    "ast_hash": "7899654f5b33114da684e6d522b9e6d8",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/AX-RF-000001.sonification.json": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.974625,
+    "ast_hash": "9601968f6270f56316aaf3c7814a79be",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/crossmatches.json": {
+    "mtime": 1796653623.9912672,
+    "seen": 1796654061.9746275,
+    "ast_hash": "f6906062b3fc19de2275c97776315bda",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/evidence.json": {
+    "mtime": 1796653623.9912672,
+    "seen": 1796654061.9746299,
+    "ast_hash": "8c34d88a9af3a9aa901f2ae5ba7a24ec",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/hypotheses.json": {
+    "mtime": 1796653623.9912672,
+    "seen": 1796654061.9746323,
+    "ast_hash": "da6d493143649170fefb710b1dfff93f",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/provenance.json": {
+    "mtime": 1796653623.9912672,
+    "seen": 1796654061.9746344,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/raw_reference.json": {
+    "mtime": 1796653623.9912672,
+    "seen": 1796654061.9746368,
+    "ast_hash": "9910b21f7f5de8d7dfdc80c331901c1c",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/reproduce.py": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.9746392,
+    "ast_hash": "85ea968583be99fd5a5d4282ae39c286",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/validation.json": {
+    "mtime": 1796653623.9912672,
+    "seen": 1796654061.974641,
+    "ast_hash": "34304079ec40ba14cb7ae6c928159227",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/AX-RF-000002.sonification.json": {
+    "mtime": 1796653624.500873,
+    "seen": 1796654061.9746437,
+    "ast_hash": "b14f403ff8b4256e4af871c594b6f2a5",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/crossmatches.json": {
+    "mtime": 1796653624.251338,
+    "seen": 1796654061.9746459,
+    "ast_hash": "8e7726a178e10ecd869c90eb20487475",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/evidence.json": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.9746478,
+    "ast_hash": "d754d7fdd7126b5d9bd456c221b10506",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/hypotheses.json": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.97465,
+    "ast_hash": "579d761ba8bade6834e27b32d24b706c",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/provenance.json": {
+    "mtime": 1796653624.251338,
+    "seen": 1796654061.9746518,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/raw_reference.json": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.974654,
+    "ast_hash": "731595c1100a75ed1ff05f45067a70a5",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/reproduce.py": {
+    "mtime": 1796653624.500873,
+    "seen": 1796654061.9746563,
+    "ast_hash": "094c6b2b03f7ecf65f5409390aefe860",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/validation.json": {
+    "mtime": 1796653624.251338,
+    "seen": 1796654061.9746585,
+    "ast_hash": "36eb9f06852cf1388c241a2e82e411d3",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/AX-RF-000003.sonification.json": {
+    "mtime": 1796653624.750903,
+    "seen": 1796654061.9746606,
+    "ast_hash": "77ac30cdee6675444e000ebdecc7b697",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/crossmatches.json": {
+    "mtime": 1796653624.5080495,
+    "seen": 1796654061.9746633,
+    "ast_hash": "f395146e9ffa8ce1eeda447dd3eaeb48",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/evidence.json": {
+    "mtime": 1796653624.5077202,
+    "seen": 1796654061.9746652,
+    "ast_hash": "64b3496a39fb96bed1f3290299847292",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/hypotheses.json": {
+    "mtime": 1796653624.5080495,
+    "seen": 1796654061.9746675,
+    "ast_hash": "996bea970eb925efac9b2a1add32fd7b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/provenance.json": {
+    "mtime": 1796653624.5080495,
+    "seen": 1796654061.97467,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/raw_reference.json": {
+    "mtime": 1796653624.5080495,
+    "seen": 1796654061.9746718,
+    "ast_hash": "7df23304f97b1261ed1f2a579f2f043a",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/reproduce.py": {
+    "mtime": 1796653624.7545285,
+    "seen": 1796654061.974674,
+    "ast_hash": "43e541f1e604bd3d159409f400da5477",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/validation.json": {
+    "mtime": 1796653624.5080495,
+    "seen": 1796654061.974676,
+    "ast_hash": "61c098dc24bf36d6ddc24eb3afc421fa",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/AX-RF-000004.sonification.json": {
+    "mtime": 1796653625.0063143,
+    "seen": 1796654061.974678,
+    "ast_hash": "5e3ef672f776ad448d8ae299cb10c098",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/crossmatches.json": {
+    "mtime": 1796653624.761152,
+    "seen": 1796654061.9746804,
+    "ast_hash": "d297a2801f6cdca542f9ee917a37ef4b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/evidence.json": {
+    "mtime": 1796653624.756822,
+    "seen": 1796654061.9746828,
+    "ast_hash": "9db3644ef082751ffaae20f72d070539",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/hypotheses.json": {
+    "mtime": 1796653624.756822,
+    "seen": 1796654061.974685,
+    "ast_hash": "6eb9ce2a1b9c242297f0ea43c4401eee",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/provenance.json": {
+    "mtime": 1796653624.761152,
+    "seen": 1796654061.9746869,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/raw_reference.json": {
+    "mtime": 1796653624.761152,
+    "seen": 1796654061.974689,
+    "ast_hash": "6dd7edccb322f0ac5e3b265955f2c288",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/reproduce.py": {
+    "mtime": 1796653625.0063143,
+    "seen": 1796654061.9746916,
+    "ast_hash": "12e758e364ba6436bad61af8021f998b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/validation.json": {
+    "mtime": 1796653624.761152,
+    "seen": 1796654061.9746935,
+    "ast_hash": "7ea2dba7f8e77bb2cd20976ccb394590",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/AX-RF-000005.sonification.json": {
+    "mtime": 1796653625.261073,
+    "seen": 1796654061.9746978,
+    "ast_hash": "a487034f1c97a80787bf5b90b109c850",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/crossmatches.json": {
+    "mtime": 1796653625.0111432,
+    "seen": 1796654061.9747,
+    "ast_hash": "b655317f522e7b471d9dbbc32f3e7547",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/evidence.json": {
+    "mtime": 1796653625.0111432,
+    "seen": 1796654061.9747021,
+    "ast_hash": "39b97623707b31e0e9323f3d244fa461",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/hypotheses.json": {
+    "mtime": 1796653625.0111432,
+    "seen": 1796654061.9747043,
+    "ast_hash": "a02bf2d399b82447383b4ae7dc838289",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/provenance.json": {
+    "mtime": 1796653625.0111432,
+    "seen": 1796654061.9747064,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/raw_reference.json": {
+    "mtime": 1796653625.0111432,
+    "seen": 1796654061.9747086,
+    "ast_hash": "7ada8e6860cf809a3c5570dcf315e9f0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/reproduce.py": {
+    "mtime": 1796653625.261073,
+    "seen": 1796654061.9747102,
+    "ast_hash": "abe123b758dbcac6626c8d5e9702a149",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/validation.json": {
+    "mtime": 1796653625.0111432,
+    "seen": 1796654061.9747126,
+    "ast_hash": "be4c2eb6f35a39e6bd5707abcd61afe7",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/AX-RF-000006.sonification.json": {
+    "mtime": 1796653625.531485,
+    "seen": 1796654061.9747145,
+    "ast_hash": "0767417b1df82f19a21e9c0821d6a278",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/crossmatches.json": {
+    "mtime": 1796653625.263698,
+    "seen": 1796654061.9747167,
+    "ast_hash": "839bebd2e2f181ac1bd45458c9d7c49b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/evidence.json": {
+    "mtime": 1796653625.263698,
+    "seen": 1796654061.974719,
+    "ast_hash": "ea1991680cb4a943f0672b06b627de8b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/hypotheses.json": {
+    "mtime": 1796653625.263698,
+    "seen": 1796654061.974721,
+    "ast_hash": "3dd846669e8033a935958ec37f053e4e",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/provenance.json": {
+    "mtime": 1796653625.263698,
+    "seen": 1796654061.974723,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/raw_reference.json": {
+    "mtime": 1796653625.263698,
+    "seen": 1796654061.9747255,
+    "ast_hash": "e683cb5258944f9c0a418e7765ec30bf",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/reproduce.py": {
+    "mtime": 1796653625.531485,
+    "seen": 1796654061.9747276,
+    "ast_hash": "d82f4b6304719747cb0ba980fc61afb6",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/validation.json": {
+    "mtime": 1796653625.263698,
+    "seen": 1796654061.97473,
+    "ast_hash": "906e0cf17dfcd2cccb6a057319dca373",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/AX-RF-000007.sonification.json": {
+    "mtime": 1796653625.8230152,
+    "seen": 1796654061.974732,
+    "ast_hash": "e62e85dbc7da0d33cd1546bc807e6e49",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/crossmatches.json": {
+    "mtime": 1796653625.5410233,
+    "seen": 1796654061.974734,
+    "ast_hash": "7ee2c51523d2ae4ea9bd174a8ed03468",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/evidence.json": {
+    "mtime": 1796653625.531485,
+    "seen": 1796654061.9747367,
+    "ast_hash": "4fc119a79c87e784f237791d9e8943bc",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/hypotheses.json": {
+    "mtime": 1796653625.531485,
+    "seen": 1796654061.9747386,
+    "ast_hash": "d3c83c0ee4a5c9dabe9137510d560955",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/provenance.json": {
+    "mtime": 1796653625.5393095,
+    "seen": 1796654061.9747407,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/raw_reference.json": {
+    "mtime": 1796653625.538527,
+    "seen": 1796654061.9747431,
+    "ast_hash": "324c209d8295667ec28179313e3acc16",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/reproduce.py": {
+    "mtime": 1796653625.8230152,
+    "seen": 1796654061.974745,
+    "ast_hash": "2702ebbc2ba8616446b5e7e5e0361ef2",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/validation.json": {
+    "mtime": 1796653625.5405118,
+    "seen": 1796654061.9747472,
+    "ast_hash": "e369213de786165b37a5da771c3d178d",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/AX-RF-000008.sonification.json": {
+    "mtime": 1796653626.0814533,
+    "seen": 1796654061.9747493,
+    "ast_hash": "c84cb8a2e63af7a4d6f9d2b95137ae97",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/crossmatches.json": {
+    "mtime": 1796653625.831286,
+    "seen": 1796654061.9747515,
+    "ast_hash": "009aa39193d74b452d145155c323deeb",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/evidence.json": {
+    "mtime": 1796653625.831286,
+    "seen": 1796654061.9747539,
+    "ast_hash": "2f5823498bc4d44f508a8a43ea8fa536",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/hypotheses.json": {
+    "mtime": 1796653625.831286,
+    "seen": 1796654061.9747558,
+    "ast_hash": "398b287fe976c0705a81c896906ff6db",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/provenance.json": {
+    "mtime": 1796653625.831286,
+    "seen": 1796654061.974758,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/raw_reference.json": {
+    "mtime": 1796653625.831286,
+    "seen": 1796654061.9747603,
+    "ast_hash": "76bd4ca06176d8193fb4d140bdee2bd4",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/reproduce.py": {
+    "mtime": 1796653626.0814533,
+    "seen": 1796654061.9747624,
+    "ast_hash": "8d721fcdd1bf64eb2a965b55d48b2bd8",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/validation.json": {
+    "mtime": 1796653625.831286,
+    "seen": 1796654061.9747646,
+    "ast_hash": "08a224a77ddd70368523d25e5c1112c8",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/AX-RF-000009.sonification.json": {
+    "mtime": 1796653626.3391285,
+    "seen": 1796654061.9747665,
+    "ast_hash": "219d406921b966f7144a8b287dc69a57",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/crossmatches.json": {
+    "mtime": 1796653626.0909255,
+    "seen": 1796654061.974769,
+    "ast_hash": "9a6d471542531b21b50fc2f1d7172d8c",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/evidence.json": {
+    "mtime": 1796653626.0814533,
+    "seen": 1796654061.9747713,
+    "ast_hash": "63a95c3b99e875c3af24d4fda501441a",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/hypotheses.json": {
+    "mtime": 1796653626.088588,
+    "seen": 1796654061.9747734,
+    "ast_hash": "03ca836375d187bf2245a49ce2043438",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/provenance.json": {
+    "mtime": 1796653626.0893748,
+    "seen": 1796654061.9747756,
+    "ast_hash": "8a987bc5d60f72600408a3d0ad1b3bc0",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/raw_reference.json": {
+    "mtime": 1796653626.088588,
+    "seen": 1796654061.974778,
+    "ast_hash": "473e081d75f5827922dafb09c950dd67",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/reproduce.py": {
+    "mtime": 1796653626.34015,
+    "seen": 1796654061.9747798,
+    "ast_hash": "efe02029c1dfad8d90851831c9e57e11",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/validation.json": {
+    "mtime": 1796653626.0893748,
+    "seen": 1796654061.9747822,
+    "ast_hash": "3947faa134e21c7d629ffb7d5fdb6600",
+    "semantic_hash": ""
+  },
+  "python/axiom/daemon.py": {
+    "mtime": 1796653228.5502515,
+    "seen": 1796654061.9748056,
+    "ast_hash": "e2a244db4ae661a55b934ae16965ad49",
+    "semantic_hash": ""
+  },
+  "python/axiom/discovery.py": {
+    "mtime": 1796653317.448842,
+    "seen": 1796654061.974808,
+    "ast_hash": "e12d1b12a0534f3469dc51941ca74696",
+    "semantic_hash": ""
+  },
+  "python/axiom/ecosystem/__init__.py": {
+    "mtime": 1796653158.1503296,
+    "seen": 1796654061.9748104,
+    "ast_hash": "3e885f4e043cfd9e7551394772064786",
+    "semantic_hash": ""
+  },
+  "python/axiom/ecosystem/astrocontrol_adapter.py": {
+    "mtime": 1796653158.2091718,
+    "seen": 1796654061.9748125,
+    "ast_hash": "1cb56cd43179cb5c6a95e04e99a77ef2",
+    "semantic_hash": ""
+  },
+  "python/axiom/ecosystem/contracts.py": {
+    "mtime": 1796653158.1686163,
+    "seen": 1796654061.9748144,
+    "ast_hash": "12cb6461258e0cc194e60ff65a8f1865",
+    "semantic_hash": ""
+  },
+  "python/axiom/ecosystem/omnisky_adapter.py": {
+    "mtime": 1796653158.1880362,
+    "seen": 1796654061.9748168,
+    "ast_hash": "db24132284b7bc6c0f54f5e303109916",
+    "semantic_hash": ""
+  },
+  "python/axiom/explain.py": {
+    "mtime": 1796653317.4155898,
+    "seen": 1796654061.9748187,
+    "ast_hash": "869fd5a1eab943cec68046d0357266ce",
+    "semantic_hash": ""
+  },
+  "python/axiom/observatory.py": {
+    "mtime": 1796655629.9468715,
+    "seen": 1796656380.4845304,
+    "ast_hash": "2da1111e6ea1678dfc84e61ad3da0a0d",
+    "semantic_hash": ""
+  },
+  "python/axiom/phase2_science.py": {
+    "mtime": 1796653607.5029805,
+    "seen": 1796654061.9748282,
+    "ast_hash": "ff2b50e2b64556a9408bbae43f427893",
+    "semantic_hash": ""
+  },
+  "python/axiom/sonification.py": {
+    "mtime": 1796654043.2417681,
+    "seen": 1796654061.9748333,
+    "ast_hash": "553ea5e15ca193a4bf7815ce0f6553cb",
+    "semantic_hash": ""
+  },
+  "results/phase1_integrity_audit.json": {
+    "mtime": 1796653610.7242122,
+    "seen": 1796654061.9748511,
+    "ast_hash": "08c8a6e039e4d051b403626d3be3fcb5",
+    "semantic_hash": ""
+  },
+  "results/phase2_campaign_summary.json": {
+    "mtime": 1796653649.5442047,
+    "seen": 1796654061.974853,
+    "ast_hash": "a99ce9c0a7be282ed8bc3ebf04eeb646",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_006_blind_sindy.json": {
+    "mtime": 1796653646.7165067,
+    "seen": 1796654061.9748552,
+    "ast_hash": "0636cf7868673bd451ee8e1aa8fec5be",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_007_bidirectional_channel.json": {
+    "mtime": 1796653648.2560122,
+    "seen": 1796654061.9748578,
+    "ast_hash": "b106bc7c885cfafcce92c2ca12050b9c",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_008_discovery_evolutionary.json": {
+    "mtime": 1796653648.941131,
+    "seen": 1796654061.9748597,
+    "ast_hash": "8b34eb7efbb70f0b0b7c65160313ca79",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_009_gw170814_3detector.json": {
+    "mtime": 1796653626.9709232,
+    "seen": 1796654061.974862,
+    "ast_hash": "e68f35ef86a957ac800e216ea185033c",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_010_018_019_020_real_gbt_abac.json": {
+    "mtime": 1796653626.6613886,
+    "seen": 1796654061.9748642,
+    "ast_hash": "8dc18a779dce8602fc4116f3b4eb12f8",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_011_multidim_transfer.json": {
+    "mtime": 1796653648.996061,
+    "seen": 1796654061.9748662,
+    "ast_hash": "1b0757a60103a5af4718a1edb6d88996",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_012_chemical_networks.json": {
+    "mtime": 1796653649.0112748,
+    "seen": 1796654061.9748683,
+    "ast_hash": "549a397e200f3c6eb152e501081bab4c",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_013_hard_abiotic_biosignatures.json": {
+    "mtime": 1796653645.6779552,
+    "seen": 1796654061.9748702,
+    "ast_hash": "686687e4034960767cbd64925c1c7eef",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_014_015_016_physics_audits.json": {
+    "mtime": 1796653649.4412217,
+    "seen": 1796654061.9748726,
+    "ast_hash": "79369f36ea66978d132c5ea61cd27839",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_017_published_reproductions.json": {
+    "mtime": 1796653649.4412217,
+    "seen": 1796654061.9748747,
+    "ast_hash": "6606f3613d00308d54c56b965022f4ff",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_021_astrocontrol_interferometry.json": {
+    "mtime": 1796653646.3930466,
+    "seen": 1796654061.9748769,
+    "ast_hash": "aab6af95c069fee138bfb4493ead5152",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_022_024_heldout_sensitivity.json": {
+    "mtime": 1796653641.6915748,
+    "seen": 1796654061.974879,
+    "ast_hash": "5c281db1c9480927dc1c0751032e0199",
+    "semantic_hash": ""
+  },
+  "results/phase2_exp_023_noaa_solar_correlation.json": {
+    "mtime": 1796653642.02358,
+    "seen": 1796654061.974881,
+    "ast_hash": "81758ba1f9b4126f935c4e2d56d44159",
+    "semantic_hash": ""
+  },
+  "scripts/generate_word_papers.py": {
+    "mtime": 1796653903.8980165,
+    "seen": 1796654061.9749012,
+    "ast_hash": "157f034af8e466d755251ff593e7d578",
+    "semantic_hash": ""
+  },
+  "scripts/run_phase2_campaign.py": {
+    "mtime": 1796653505.4836867,
+    "seen": 1796654061.9749062,
+    "ast_hash": "52996780974db852b747aa9c5fa11797",
+    "semantic_hash": ""
+  },
+  "tests/test_phase2_ecosystem_and_discovery.py": {
+    "mtime": 1796653655.404331,
+    "seen": 1796654061.9749155,
+    "ast_hash": "a92c942582e4e53b25e245cf7b01fc97",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/report.md": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.9749415,
+    "ast_hash": "b19db68e67a58cceb1227071f7b8c9fc",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/report.md": {
+    "mtime": 1796653624.500873,
+    "seen": 1796654061.9749436,
+    "ast_hash": "3b8db47afe3d5769c50da0ae0c5dc8ae",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/report.md": {
+    "mtime": 1796653624.755096,
+    "seen": 1796654061.9749458,
+    "ast_hash": "19d33910a5f319e3e8dbe97b083438dd",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/report.md": {
+    "mtime": 1796653625.0063143,
+    "seen": 1796654061.974948,
+    "ast_hash": "0f4eb2ab1572b89447fe1f1692edb30b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/report.md": {
+    "mtime": 1796653625.261073,
+    "seen": 1796654061.9749498,
+    "ast_hash": "d6af7806430ebf4382a8cc7419fdc79c",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/report.md": {
+    "mtime": 1796653625.531485,
+    "seen": 1796654061.974952,
+    "ast_hash": "3cbaa2b4dfa47bbdec0cba6ea0ee010e",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/report.md": {
+    "mtime": 1796653625.8230152,
+    "seen": 1796654061.974954,
+    "ast_hash": "cd4ffac79339c238282b2d3396255872",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/report.md": {
+    "mtime": 1796653626.0814533,
+    "seen": 1796654061.974956,
+    "ast_hash": "8d8bb34fb5af8dfcecd20ea969180adb",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/report.md": {
+    "mtime": 1796653626.3412623,
+    "seen": 1796654061.9749582,
+    "ast_hash": "9e47e6cc4f6a68944ed1696e1bed166d",
+    "semantic_hash": ""
+  },
+  "observatory/index.html": {
+    "mtime": 1796655630.0049598,
+    "seen": 1796656380.4846258,
+    "ast_hash": "15ffa04a1fd95a02afa91a0b48f7236e",
+    "semantic_hash": ""
+  },
+  "reports/CURIOUS_OBSERVATIONS.md": {
+    "mtime": 1796653790.6009436,
+    "seen": 1796654061.9749622,
+    "ast_hash": "d8cc04de8cf52ccec94c40b0683d2cdb",
+    "semantic_hash": ""
+  },
+  "reports/HYPOTHESIS_EVALUATION.md": {
+    "mtime": 1796653790.6245556,
+    "seen": 1796654061.9749641,
+    "ast_hash": "f84fe48efcb038bcac53e84d6eecc37e",
+    "semantic_hash": ""
+  },
+  "reports/NEGATIVE_RESULTS.md": {
+    "mtime": 1796653903.8233438,
+    "seen": 1796654061.9749663,
+    "ast_hash": "997ecc828d773c4067f81cc06686c1a7",
+    "semantic_hash": ""
+  },
+  "reports/NEXT_RESEARCH_TARGETS.md": {
+    "mtime": 1796653903.8724093,
+    "seen": 1796654061.9749684,
+    "ast_hash": "224d076a86c427de35e13c974daef97b",
+    "semantic_hash": ""
+  },
+  "reports/REAL_ANOMALIES_CATALOG.md": {
+    "mtime": 1796653790.5780704,
+    "seen": 1796654061.9749703,
+    "ast_hash": "05d91cecc5ff74caf103e7a0fc246607",
+    "semantic_hash": ""
+  },
+  "reports/REPRODUCIBILITY_REPORT.md": {
+    "mtime": 1796653903.8486967,
+    "seen": 1796654061.9749725,
+    "ast_hash": "51149d2f26183eb269be82fb1e93369b",
+    "semantic_hash": ""
+  },
+  "reports/SCIENTIFIC_DISCOVERY_REPORT.md": {
+    "mtime": 1796653790.5453255,
+    "seen": 1796654061.9749744,
+    "ast_hash": "a1205869a3689401b05b10536d6c3dd6",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/annotated.png": {
+    "mtime": 1796653624.1913466,
+    "seen": 1796654061.974979,
+    "ast_hash": "6009d2f8f3cc8ff2d1196cb3a4ff362c",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/waterfall.png": {
+    "mtime": 1796653624.1230483,
+    "seen": 1796654061.974981,
+    "ast_hash": "6009d2f8f3cc8ff2d1196cb3a4ff362c",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/annotated.png": {
+    "mtime": 1796653624.4251733,
+    "seen": 1796654061.9749832,
+    "ast_hash": "47fce4206e748586c7d25c625b11d115",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/waterfall.png": {
+    "mtime": 1796653624.3570216,
+    "seen": 1796654061.9749851,
+    "ast_hash": "47fce4206e748586c7d25c625b11d115",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/annotated.png": {
+    "mtime": 1796653624.6809208,
+    "seen": 1796654061.9749873,
+    "ast_hash": "f4629e9bff3100198c6830b90cc83c40",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/waterfall.png": {
+    "mtime": 1796653624.6113775,
+    "seen": 1796654061.9749894,
+    "ast_hash": "f4629e9bff3100198c6830b90cc83c40",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/annotated.png": {
+    "mtime": 1796653624.9402401,
+    "seen": 1796654061.9749916,
+    "ast_hash": "c1d6094956dc472ba92e8fef5d75548b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/waterfall.png": {
+    "mtime": 1796653624.8626091,
+    "seen": 1796654061.9749937,
+    "ast_hash": "c1d6094956dc472ba92e8fef5d75548b",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/annotated.png": {
+    "mtime": 1796653625.1913452,
+    "seen": 1796654061.9749956,
+    "ast_hash": "ad08c8752dfdda09af5661be3cf921ab",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/waterfall.png": {
+    "mtime": 1796653625.116313,
+    "seen": 1796654061.9749978,
+    "ast_hash": "ad08c8752dfdda09af5661be3cf921ab",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/annotated.png": {
+    "mtime": 1796653625.4611123,
+    "seen": 1796654061.975,
+    "ast_hash": "c05646d42eceb4cbc90bb2e69eb1c1fc",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/waterfall.png": {
+    "mtime": 1796653625.3732674,
+    "seen": 1796654061.9750018,
+    "ast_hash": "c05646d42eceb4cbc90bb2e69eb1c1fc",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/annotated.png": {
+    "mtime": 1796653625.7563818,
+    "seen": 1796654061.9750042,
+    "ast_hash": "58771e7acc90099f4f4062e7a2a6cdf9",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/waterfall.png": {
+    "mtime": 1796653625.688169,
+    "seen": 1796654061.975006,
+    "ast_hash": "58771e7acc90099f4f4062e7a2a6cdf9",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/annotated.png": {
+    "mtime": 1796653626.0113115,
+    "seen": 1796654061.9750082,
+    "ast_hash": "075f792d94267a96a0058df32a748fff",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/waterfall.png": {
+    "mtime": 1796653625.9411907,
+    "seen": 1796654061.9750104,
+    "ast_hash": "075f792d94267a96a0058df32a748fff",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/annotated.png": {
+    "mtime": 1796653626.2653663,
+    "seen": 1796654061.9750125,
+    "ast_hash": "f8ab46f1ad5d5b0572af060733618340",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/waterfall.png": {
+    "mtime": 1796653626.196394,
+    "seen": 1796654061.9750147,
+    "ast_hash": "f8ab46f1ad5d5b0572af060733618340",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_009_gw170814_3detector.png": {
+    "mtime": 1796653626.965397,
+    "seen": 1796654061.97503,
+    "ast_hash": "fc8835f5282e0e84a53b1f0a910560bc",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_010_real_gbt_abac_discovery.png": {
+    "mtime": 1796653626.6613886,
+    "seen": 1796654061.975032,
+    "ast_hash": "7764953c51c6199c30eeab8a38274f34",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_013_hard_abiotic_biosignatures.png": {
+    "mtime": 1796653645.6779552,
+    "seen": 1796654061.975034,
+    "ast_hash": "946e38f57c7110b3115a14c8b6d9ae2b",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_021_astrocontrol_uv_psf.png": {
+    "mtime": 1796653646.391389,
+    "seen": 1796654061.9750361,
+    "ast_hash": "5dc74f71cc8c584a9c5db6436a25c917",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_022_024_hard_snr_sensitivity.png": {
+    "mtime": 1796653639.5731037,
+    "seen": 1796654061.9750383,
+    "ast_hash": "4a1c39fd604fdd4630e7c1bdf1fdae4d",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_023_noaa_solar_correlation.png": {
+    "mtime": 1796653642.02358,
+    "seen": 1796654061.9750404,
+    "ast_hash": "2d61f1f867bf9cae783f2662b7b98dd4",
+    "semantic_hash": ""
+  },
+  "evidence/AX-GW-170814/gw170814_h1.wav": {
+    "mtime": 1796653626.783785,
+    "seen": 1796654061.9750426,
+    "ast_hash": "b3fabb394741e3ee70044648038e7b04",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000001/AX-RF-000001.wav": {
+    "mtime": 1796653624.2459998,
+    "seen": 1796654061.9750445,
+    "ast_hash": "6bbf1cfd10a976e10b2293091e0c7f88",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000002/AX-RF-000002.wav": {
+    "mtime": 1796653624.500873,
+    "seen": 1796654061.9750466,
+    "ast_hash": "05bfbd1b6d581855438bb0e1f2f4d9a1",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000003/AX-RF-000003.wav": {
+    "mtime": 1796653624.750903,
+    "seen": 1796654061.9750488,
+    "ast_hash": "684988bd109e5b55dff9c11f40eb450f",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000004/AX-RF-000004.wav": {
+    "mtime": 1796653625.0063143,
+    "seen": 1796654061.9750507,
+    "ast_hash": "81ea68e068ef8c46216202a86093c2bc",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000005/AX-RF-000005.wav": {
+    "mtime": 1796653625.261073,
+    "seen": 1796654061.9750528,
+    "ast_hash": "8582591de412405cce3a37d02f0497ef",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000006/AX-RF-000006.wav": {
+    "mtime": 1796653625.531485,
+    "seen": 1796654061.975057,
+    "ast_hash": "de5af7badf69d8fce0cf0f044fe55a47",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000007/AX-RF-000007.wav": {
+    "mtime": 1796653625.8230152,
+    "seen": 1796654061.975059,
+    "ast_hash": "259a3d33ac12664bed05640c0d6ed0fe",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000008/AX-RF-000008.wav": {
+    "mtime": 1796653626.0814533,
+    "seen": 1796654061.975061,
+    "ast_hash": "026ed759af15201282c1789e6d9e7b95",
+    "semantic_hash": ""
+  },
+  "evidence/AX-RF-000009/AX-RF-000009.wav": {
+    "mtime": 1796653626.338369,
+    "seen": 1796654061.975063,
+    "ast_hash": "a79c6301e037e9c6f1f9238ae760220e",
+    "semantic_hash": ""
+  },
+  "EXPORT_RESEARCH_PACKAGE.ps1": {
+    "mtime": 1796655801.5918894,
+    "seen": 1796656380.4843764,
+    "ast_hash": "5b79dc5031730d2ff0f4b2327df0ea79",
+    "semantic_hash": ""
+  },
+  "RESTART_OBSERVATORY.ps1": {
+    "mtime": 1796655801.4251845,
+    "seen": 1796656380.484382,
+    "ast_hash": "d4d4fc37e9fc5d1597eb68d9f3a1f2c8",
+    "semantic_hash": ""
+  },
+  "RESUME_RESEARCH.ps1": {
+    "mtime": 1796655801.6432257,
+    "seen": 1796656380.4843845,
+    "ast_hash": "8136ef09a63824eb96b369be56aa6c2e",
+    "semantic_hash": ""
+  },
+  "RUN_RESEARCH_CAMPAIGN.ps1": {
+    "mtime": 1796655801.5399654,
+    "seen": 1796656380.4843857,
+    "ast_hash": "b6d52f8bd9877fcdafb3faf873114a3c",
+    "semantic_hash": ""
+  },
+  "START_OBSERVATORY.ps1": {
+    "mtime": 1796655801.2928483,
+    "seen": 1796656380.4843874,
+    "ast_hash": "c92207fe53ea390464c3ae5d885b06a2",
+    "semantic_hash": ""
+  },
+  "STATUS_OBSERVATORY.ps1": {
+    "mtime": 1796655801.4814627,
+    "seen": 1796656380.4843886,
+    "ast_hash": "db0eda0b77a221127fa0d9a86ff606c0",
+    "semantic_hash": ""
+  },
+  "STOP_OBSERVATORY.ps1": {
+    "mtime": 1796655801.3414657,
+    "seen": 1796656380.4843898,
+    "ast_hash": "b2a965781ef581f05cd062c6edacf4f2",
+    "semantic_hash": ""
+  },
+  "python/axiom/auditory_lab.py": {
+    "mtime": 1796655562.97541,
+    "seen": 1796656380.4845052,
+    "ast_hash": "706e941267c71d37ab707ac5351f910d",
+    "semantic_hash": ""
+  },
+  "python/axiom/beyond.py": {
+    "mtime": 1796655319.7332363,
+    "seen": 1796656380.4845064,
+    "ast_hash": "e7224bccc782080ffefbc4f8d66453bb",
+    "semantic_hash": ""
+  },
+  "python/axiom/bios_v3.py": {
+    "mtime": 1796655452.0597963,
+    "seen": 1796656380.484509,
+    "ast_hash": "739e030ac34a05a89579c61e2350957b",
+    "semantic_hash": ""
+  },
+  "python/axiom/ecosystem/astrocontrol_server.py": {
+    "mtime": 1796655801.242899,
+    "seen": 1796656380.4845207,
+    "ast_hash": "ef02075f0fb099e9979a132e3068d797",
+    "semantic_hash": ""
+  },
+  "python/axiom/historical_lab.py": {
+    "mtime": 1796655319.6159632,
+    "seen": 1796656380.4845269,
+    "ast_hash": "32fd9a5c965de48925207a8f03bec286",
+    "semantic_hash": ""
+  },
+  "python/axiom/nexus_ssh.py": {
+    "mtime": 1796656054.4999266,
+    "seen": 1796656380.4845295,
+    "ast_hash": "540ce61b355d63c15642bcc5fefa6f36",
+    "semantic_hash": ""
+  },
+  "python/axiom/phase3_audit.py": {
+    "mtime": 1796655319.5797906,
+    "seen": 1796656380.484533,
+    "ast_hash": "2c438ee2726148c93bda4f13b1b7e4bb",
+    "semantic_hash": ""
+  },
+  "python/axiom/unknown_signals.py": {
+    "mtime": 1796655319.6975095,
+    "seen": 1796656380.4845376,
+    "ast_hash": "c40b0e9ac94349ee11ce9f561b0e58b0",
+    "semantic_hash": ""
+  },
+  "registry/phenomena_registry.json": {
+    "mtime": 1796655617.1122768,
+    "seen": 1796656380.4845386,
+    "ast_hash": "6a806328312e50dbbbae6e126d4558ed",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/catalog.json": {
+    "mtime": 1796655688.8211813,
+    "seen": 1796656380.48454,
+    "ast_hash": "9c439d6a5710d5b0f6e840011bdc0672",
+    "semantic_hash": ""
+  },
+  "results/phase3_campaign_summary.json": {
+    "mtime": 1796656073.2920015,
+    "seen": 1796656380.484567,
+    "ast_hash": "d31b178aafdeeedfabf3928390f7e519",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_025_gw170814_closure_fix.json": {
+    "mtime": 1796655557.5928664,
+    "seen": 1796656380.4845684,
+    "ast_hash": "168ea84e9b8e8d71feb7477c85816dbc",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_026_forensics_48_off1_spikes.json": {
+    "mtime": 1796655580.389095,
+    "seen": 1796656380.4845693,
+    "ast_hash": "c27e1c976641971d06572126d3036f64",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_028_historical_lab.json": {
+    "mtime": 1796655580.706489,
+    "seen": 1796656380.4845703,
+    "ast_hash": "bb189648ce9beee463f14541c4649238",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_029_030_033_unknown_signals.json": {
+    "mtime": 1796655583.7833784,
+    "seen": 1796656380.4845715,
+    "ast_hash": "c651d6a4a1b38e1327f743ac3828f023",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_031_cross_observatory_spaceweather.json": {
+    "mtime": 1796655584.5792403,
+    "seen": 1796656380.4845724,
+    "ast_hash": "3506562c9bb07beddf17af7be4445fe2",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_035_036_037_nexus_ssh.json": {
+    "mtime": 1796656073.2920015,
+    "seen": 1796656380.4845734,
+    "ast_hash": "c0978f8539b45c6218378afa31be8db8",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_038_partial_observability.json": {
+    "mtime": 1796655588.3095076,
+    "seen": 1796656380.4845746,
+    "ast_hash": "8b1031feadf8ce47df555d97a4260b47",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_042_quantum_capacity.json": {
+    "mtime": 1796655588.5470455,
+    "seen": 1796656380.4845755,
+    "ast_hash": "6c7e7a9c734bb1648fa567c362e74239",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_044_045_independent_bios.json": {
+    "mtime": 1796655596.9293194,
+    "seen": 1796656380.4845765,
+    "ast_hash": "f1a9ad2f563bf3bf7709873de356404d",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_049_live_3project_integration.json": {
+    "mtime": 1796655597.4823272,
+    "seen": 1796656380.4845774,
+    "ast_hash": "911504dde5e4e861e8a9d9a9389ab975",
+    "semantic_hash": ""
+  },
+  "results/phase3_exp_050_reserved_scan_paired_stats.json": {
+    "mtime": 1796655617.1122768,
+    "seen": 1796656380.4845786,
+    "ast_hash": "66c704c39335d19953a3d8e943afda6b",
+    "semantic_hash": ""
+  },
+  "scripts/export_phase3_desktop_library.py": {
+    "mtime": 1796656013.3835006,
+    "seen": 1796656380.4845893,
+    "ast_hash": "d3ffb13e530a980a4a996fb4754c9746",
+    "semantic_hash": ""
+  },
+  "scripts/run_phase3_campaign.py": {
+    "mtime": 1796655452.0941403,
+    "seen": 1796656380.4845946,
+    "ast_hash": "721db9c49f0d91767704cd77a9735c77",
+    "semantic_hash": ""
+  },
+  "tests/test_phase3_event_horizon.py": {
+    "mtime": 1796656193.6127162,
+    "seen": 1796656380.484601,
+    "ast_hash": "f2dd7b1e8d85107b5e940bbfba7b6c02",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/01_gbt_fondo_termico_off2_espectrograma.png": {
+    "mtime": 1796655678.4244041,
+    "seen": 1796656380.4846587,
+    "ast_hash": "bf99b8bb01c1e1fc86a531b0b6ebea29",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/02_magnetosfera_imf_bz_real_espectrograma.png": {
+    "mtime": 1796655679.5508535,
+    "seen": 1796656380.4846597,
+    "ast_hash": "d2281f227ef150af98867e0c4ed1bfba",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/03_estrella_de_tabby_kepler_q16_espectrograma.png": {
+    "mtime": 1796655680.802214,
+    "seen": 1796656380.4846606,
+    "ast_hash": "b1be320f930bc6c303c0c5b23a69a21f",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/03b_sol_rayos_x_goes18_espectrograma.png": {
+    "mtime": 1796655681.7165425,
+    "seen": 1796656380.484662,
+    "ast_hash": "fa87c9e305411c753884f5283a867d07",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/04a_ligo_gw150914_chirp_real_espectrograma.png": {
+    "mtime": 1796655682.205402,
+    "seen": 1796656380.4846628,
+    "ast_hash": "68f2f5a19c5a4753d62786b256e927a7",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/04b_ligo_gw170814_chirp_real_espectrograma.png": {
+    "mtime": 1796655682.6842484,
+    "seen": 1796656380.4846637,
+    "ast_hash": "8935966a985b9d35cee9c0262fcb9c3a",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/04c_ligo_gw170817_bns_real_espectrograma.png": {
+    "mtime": 1796655683.3678513,
+    "seen": 1796656380.484665,
+    "ast_hash": "804d0c4dba6e96881a249bd7189f9c20",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/05_voyager1_portadora_banda_x_real_espectrograma.png": {
+    "mtime": 1796655684.5109646,
+    "seen": 1796656380.4846659,
+    "ast_hash": "1445e98d5bfc8f327a689ed29614fa01",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/06_gbt_off1_pico_estacionario_rfi_espectrograma.png": {
+    "mtime": 1796655685.3937624,
+    "seen": 1796656380.4846668,
+    "ast_hash": "9ceed9e5ab9adbfd404daa92d565ec80",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/07_gbt_off1_alta_resolucion_temporal_espectrograma.png": {
+    "mtime": 1796655686.251052,
+    "seen": 1796656380.484668,
+    "ast_hash": "66f3cc9f3c4b5c30bdd516f4be92458b",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/09_reconstruccion_historica_wow_1977_6EQUJ5_espectrograma.png": {
+    "mtime": 1796655687.0863233,
+    "seen": 1796656380.484669,
+    "ast_hash": "504f30b9b185568ca616c82c5a709d04",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/10a_simulacion_nexus_portal_acoplado_espectrograma.png": {
+    "mtime": 1796655687.9464564,
+    "seen": 1796656380.4846697,
+    "ast_hash": "f78fc242b52827ea6562a4c2d17bd8cc",
+    "semantic_hash": ""
+  },
+  "results/auditory_lab/10b_simulacion_genesis_klein_gordon_espectrograma.png": {
+    "mtime": 1796655688.7908192,
+    "seen": 1796656380.4846706,
+    "ast_hash": "830acb2c02e467b12e13cdac7e1d92d2",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_025_gw170814_closure_fix.png": {
+    "mtime": 1796655557.5875998,
+    "seen": 1796656380.484686,
+    "ast_hash": "b0570ba2d2ac42fc4411b6ebfec42902",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_026_off1_48_spikes_forensics.png": {
+    "mtime": 1796655580.3859637,
+    "seen": 1796656380.484687,
+    "ast_hash": "9848ba40fbde257050292650e86c07e7",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_028_tabbys_star_real_kepler.png": {
+    "mtime": 1796655580.589219,
+    "seen": 1796656380.4846878,
+    "ast_hash": "a4f98e905e3d2b31963e3c0c19aa2787",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_031_cross_observatory_spaceweather.png": {
+    "mtime": 1796655584.569537,
+    "seen": 1796656380.484689,
+    "ast_hash": "988196cffe6b6a31bcf904e986514639",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_035_037_nexus_ssh_protocol.png": {
+    "mtime": 1796656073.2896526,
+    "seen": 1796656380.48469,
+    "ast_hash": "54fd868b55fa4a3b18a6d2529d92fb2b",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_044_045_independent_ode_bios.png": {
+    "mtime": 1796655596.928309,
+    "seen": 1796656380.484691,
+    "ast_hash": "db61ef51a4ed172702581e2f93586681",
     "semantic_hash": ""
   }
 }

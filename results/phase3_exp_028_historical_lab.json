@@ -1,0 +1,62 @@
+{
+  "experiment": "EXP-028",
+  "real_tabbys_star_kepler_q16": {
+    "case": "Tabby's Star (KIC 8462852 / Boyajian's Star)",
+    "evidence_origin": "REAL_OBSERVATION",
+    "source": "NASA MAST Kepler Quarter 16 Long-Cadence FITS",
+    "object_header": "KIC 8462852",
+    "n_valid_cadences": 3161,
+    "time_span_days": 85.84071081195725,
+    "quiet_photometric_scatter_pct": 0.4347247445148102,
+    "max_dip_depth_pct": 20.72374359949287,
+    "max_dip_bkjd": 1519.5225639362543,
+    "max_dip_significance_sigma": 47.67095469254305,
+    "n_cadences_gt_1_5pct_dip": 138,
+    "ingress_to_egress_asymmetry": 1.0317730766483761,
+    "literature_explanation": "Asymmetric optical dimming consistent with uneven circumstellar dust clouds / exocometary swarms (Boyajian et al. 2016, MNRAS 457, 3988; chromatic dimming later favored optically thin dust over opaque megastructures)."
+  },
+  "real_gw_events_multi_messenger": {
+    "GW170817_BNS": {
+      "evidence_origin": "REAL_OBSERVATION",
+      "chirp_mass_template_msun": 1.188,
+      "h1_peak_snr_window": 11.442329771668678,
+      "l1_peak_snr_window": 14.006497356793318,
+      "gps_merger_published": 1187008882.4
+    },
+    "GW190521_IMBH": {
+      "evidence_origin": "REAL_OBSERVATION",
+      "chirp_mass_template_msun": 65.0,
+      "h1_peak_snr_window": 6.5790761584857025,
+      "l1_peak_snr_window": 9.266610235282489,
+      "gps_merger_published": 1242442967.4
+    }
+  },
+  "historical_reconstructions": {
+    "wow_signal_1977": {
+      "evidence_origin": "HISTORICAL_RECONSTRUCTION",
+      "code": "6EQUJ5",
+      "freq_mhz": 1420.4556,
+      "beam_gaussian_fit_r2": 0.9819205919707158,
+      "peak_snr_encoded": 30.5,
+      "verdict": "Consistent with a point-like 72s sky-beam transit; non-recurrent across decades -> UNRESOLVED historical anomaly.",
+      "reference": "Ehman (1998); Kraus (1979)"
+    },
+    "blc1_proxima_2019": {
+      "evidence_origin": "HISTORICAL_RECONSTRUCTION",
+      "freq_mhz": 982.002,
+      "intermod_comb_cv": 0.0,
+      "flagged_as_intermodulation_rfi": true,
+      "verdict": "Reproduces Sheikh et al. (2021) conclusion: lookalike comb spacing identifies terrestrial intermodulation RFI.",
+      "reference": "Sheikh et al. (2021), Nature Astronomy 5, 1153"
+    },
+    "frb121102_vs_peryton": {
+      "evidence_origin": "HISTORICAL_RECONSTRUCTION",
+      "frb_recovered_dm_pc_cm3": 557.0000000000003,
+      "frb_nu_minus2_r2": 1.0,
+      "peryton_apparent_dm": 89.44676915731061,
+      "peryton_nu_minus2_r2": 0.954213274301481,
+      "correctly_separates_astrophysical_frb_from_peryton": true,
+      "reference": "Petroff et al. (2015), MNRAS 451, 3933; Spitler et al. (2016), Nature 531, 202"
+    }
+  }
+}

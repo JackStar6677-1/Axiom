@@ -167,6 +167,160 @@
         "output_file": "results/phase2_exp_014_015_016_physics_audits.json"
       },
       "completed_utc": "2026-12-07T14:27:29.442028+00:00"
+    },
+    "8c11cf457a93": {
+      "job_id": "8c11cf457a93",
+      "name": "exp_025_gw170814_closure_fix",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:16.771434+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_025_gw170814_closure_fix.json"
+      },
+      "completed_utc": "2026-12-07T14:59:17.593185+00:00"
+    },
+    "9850e1c150ef": {
+      "job_id": "9850e1c150ef",
+      "name": "exp_026_forensics_48_off1_spikes",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:17.593566+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_026_forensics_48_off1_spikes.json"
+      },
+      "completed_utc": "2026-12-07T14:59:40.390222+00:00"
+    },
+    "aef18155b7c8": {
+      "job_id": "aef18155b7c8",
+      "name": "exp_028_historical_lab",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:40.391487+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_028_historical_lab.json"
+      },
+      "completed_utc": "2026-12-07T14:59:40.707200+00:00"
+    },
+    "c68a47fa67e9": {
+      "job_id": "c68a47fa67e9",
+      "name": "exp_029_030_033_unknown_signals",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:40.708039+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_029_030_033_unknown_signals.json"
+      },
+      "completed_utc": "2026-12-07T14:59:43.784362+00:00"
+    },
+    "0ede00437e96": {
+      "job_id": "0ede00437e96",
+      "name": "exp_031_cross_observatory_spaceweather",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:43.784773+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_031_cross_observatory_spaceweather.json"
+      },
+      "completed_utc": "2026-12-07T14:59:44.580068+00:00"
+    },
+    "0c1a5a8345c5": {
+      "job_id": "0c1a5a8345c5",
+      "name": "exp_035_036_037_nexus_ssh",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:44.580525+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_035_036_037_nexus_ssh.json"
+      },
+      "completed_utc": "2026-12-07T14:59:48.308086+00:00"
+    },
+    "d72c5494eb88": {
+      "job_id": "d72c5494eb88",
+      "name": "exp_038_partial_observability",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:48.308798+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_038_partial_observability.json"
+      },
+      "completed_utc": "2026-12-07T14:59:48.309904+00:00"
+    },
+    "82680306e8e5": {
+      "job_id": "82680306e8e5",
+      "name": "exp_042_quantum_capacity",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:48.310296+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_042_quantum_capacity.json"
+      },
+      "completed_utc": "2026-12-07T14:59:48.547754+00:00"
+    },
+    "197766f44f10": {
+      "job_id": "197766f44f10",
+      "name": "exp_044_045_independent_bios",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:48.548331+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_044_045_independent_bios.json"
+      },
+      "completed_utc": "2026-12-07T14:59:56.929589+00:00"
+    },
+    "a4ce1a0bcace": {
+      "job_id": "a4ce1a0bcace",
+      "name": "exp_049_live_3project_integration",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:56.930216+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_049_live_3project_integration.json"
+      },
+      "completed_utc": "2026-12-07T14:59:57.484067+00:00"
+    },
+    "c42a48f3b132": {
+      "job_id": "c42a48f3b132",
+      "name": "exp_050_reserved_scan_paired_stats",
+      "params": {
+        "phase": 3
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:59:57.484596+00:00",
+      "result_summary": {
+        "output_file": "results/phase3_exp_050_reserved_scan_paired_stats.json"
+      },
+      "completed_utc": "2026-12-07T15:00:17.117331+00:00"
     }
   },
   "history": [
@@ -229,6 +383,61 @@
       "job_id": "f6d6dfc31f85",
       "status": "COMPLETED",
       "utc": "2026-12-07T14:27:29.442040+00:00"
+    },
+    {
+      "job_id": "8c11cf457a93",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:17.593198+00:00"
+    },
+    {
+      "job_id": "9850e1c150ef",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:40.390280+00:00"
+    },
+    {
+      "job_id": "aef18155b7c8",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:40.707222+00:00"
+    },
+    {
+      "job_id": "c68a47fa67e9",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:43.784372+00:00"
+    },
+    {
+      "job_id": "0ede00437e96",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:44.580082+00:00"
+    },
+    {
+      "job_id": "0c1a5a8345c5",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:48.308103+00:00"
+    },
+    {
+      "job_id": "d72c5494eb88",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:48.309913+00:00"
+    },
+    {
+      "job_id": "82680306e8e5",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:48.547766+00:00"
+    },
+    {
+      "job_id": "197766f44f10",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:56.929604+00:00"
+    },
+    {
+      "job_id": "a4ce1a0bcace",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:59:57.484091+00:00"
+    },
+    {
+      "job_id": "c42a48f3b132",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T15:00:17.117343+00:00"
     }
   ],
   "offline_mode": false

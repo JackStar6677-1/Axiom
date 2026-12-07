@@ -1,0 +1,24 @@
+{
+  "experiment": "EXP-049",
+  "evidence_origin": "SIMULATED_INSTRUMENT",
+  "omnisky_event_id": "JSO-55568EC192F8",
+  "astrocontrol_event_id": "JSO-074501635EB8",
+  "pointing": {
+    "ra_deg": 258.1686541666667,
+    "dec_deg": 12.403779999999998,
+    "frame": "ICRS",
+    "obstime_utc": "2020-07-16T03:00:00.000Z",
+    "azimuth_deg": 338.53194775975743,
+    "elevation_deg": 52.28654619923279,
+    "above_horizon": true,
+    "min_elevation_deg": 15.0
+  },
+  "live_tcp_86byte_roundtrip": {
+    "tcp_port_tested": 57632,
+    "slew_commands_received": 1,
+    "telemetry_antennas_returned": 50,
+    "slewed_az_deg": 338.53194775975743,
+    "slewed_el_deg": 52.28654619923279
+  },
+  "end_to_end_verified": true
+}

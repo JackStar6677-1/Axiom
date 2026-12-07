@@ -27,6 +27,18 @@ def build_observatory_snapshot() -> dict[str, Any]:
     phase2_path = results_dir / "phase2_campaign_summary.json"
     phase2 = json.loads(phase2_path.read_text(encoding="utf-8")) if phase2_path.exists() else {}
 
+    phase3_path = results_dir / "phase3_campaign_summary.json"
+    phase3 = json.loads(phase3_path.read_text(encoding="utf-8")) if phase3_path.exists() else {}
+
+    reg_path = root / "registry" / "phenomena_registry.json"
+    registry = json.loads(reg_path.read_text(encoding="utf-8")) if reg_path.exists() else {"entries": []}
+
+    aud_path = results_dir / "auditory_lab" / "catalog.json"
+    auditory = json.loads(aud_path.read_text(encoding="utf-8")) if aud_path.exists() else {"items": []}
+
+    e5_path = results_dir / "exp_005_quantum_and_continuum.json"
+    exp5 = json.loads(e5_path.read_text(encoding="utf-8")) if e5_path.exists() else {}
+
     eco_path = root / "ecosystem" / "ecosystem_manifest.json"
     ecosystem = json.loads(eco_path.read_text(encoding="utf-8")) if eco_path.exists() else {}
 
@@ -64,6 +76,10 @@ def build_observatory_snapshot() -> dict[str, Any]:
         "candidates": candidates,
         "figures": figures,
         "jobs": jobs,
+        "registry": registry,
+        "auditory_lab": auditory,
+        "exp5_quantum_continuum": exp5,
+        "phase3_summary": phase3,
         "phase2_summary": {
             "gbt_abac": phase2.get("exp_010_018_019_020_real_gbt_abac"),
             "gw170814": phase2.get("exp_009_gw170814_3detector"),
