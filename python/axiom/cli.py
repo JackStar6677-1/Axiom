@@ -7,7 +7,6 @@ import json
 import subprocess
 import sys
 
-from axiom.atlas import fetch_all_datasets, manifest_path
 from axiom.bridge import find_axiom_cli, find_repo_root
 
 
@@ -21,7 +20,7 @@ def cmd_status() -> int:
         print(f"Rust Engine Binary:       MISSING ({exc})")
         return 1
 
-    mp = manifest_path()
+    mp = root / "data" / "manifest.json"
     if mp.exists():
         m = json.loads(mp.read_text(encoding="utf-8"))
         print(f"Tracked Datasets:         {len(m.get('datasets', {}))}")
@@ -33,6 +32,8 @@ def cmd_status() -> int:
 
 
 def cmd_fetch_data() -> int:
+    from axiom.atlas import fetch_all_datasets
+
     res = fetch_all_datasets()
     print(json.dumps(res, indent=2))
     return 0

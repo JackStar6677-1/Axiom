@@ -2,9 +2,13 @@
 
 from __future__ import annotations
 
+import pytest
+
 from axiom.continuum import run_continuum_suite
 from axiom.genesis import verify_genesis_physics
 from axiom.nexus import run_portal_phase_diagram_and_bridge
+
+pytestmark = pytest.mark.requires_rust
 
 
 def test_genesis_klein_gordon_invariants() -> None:

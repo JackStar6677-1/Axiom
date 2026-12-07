@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import numpy as np
+import pytest
 
 from axiom.bios import (
     ELEM_MATRIX,
@@ -40,6 +41,7 @@ def test_gray_scott_self_organization() -> None:
     assert res["gray_scott_spatial_entropy_bits"] > res["pure_diffusion_spatial_entropy_bits"]
 
 
+@pytest.mark.requires_rust
 def test_cortex_unsupervised_ensemble_separates_unseen_signal() -> None:
     rng = np.random.default_rng(42)
     ext = AgnosticFeatureExtractor()

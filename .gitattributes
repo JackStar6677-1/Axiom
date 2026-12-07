@@ -1,0 +1,17 @@
+# GitHub Linguist classification so repository language stats reflect actual Python + Rust source code
+graphify-out/** linguist-generated=true linguist-vendored=true
+results/** linguist-generated=true
+evidence/** linguist-generated=true
+data/** linguist-vendored=true
+reports/** linguist-documentation=true
+docs/assets/*.svg linguist-generated=true
+
+# Normalize line endings across Windows & POSIX
+*.sh text eol=lf
+Makefile text eol=lf
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

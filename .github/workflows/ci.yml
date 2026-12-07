@@ -1,0 +1,109 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-rust-and-python:
+    name: Verify (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo registry & build artifacts
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+
+      - name: Run Rust unit tests (7/7) & build release binary
+        working-directory: rust
+        shell: bash
+        run: |
+          cargo test --release
+          cargo build --release
+
+      - name: Set up uv & Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install Python environment
+        shell: bash
+        run: uv sync --frozen
+
+      - name: Run full pytest suite strictly with Rust binary (26/26)
+        shell: bash
+        env:
+          AXIOM_REQUIRE_RUST: "1"
+        run: uv run pytest -v
+
+      - name: Verify graceful skip behavior when Rust binary is absent (20 passed, 6 skipped)
+        shell: bash
+        env:
+          AXIOM_CLI_BIN: "/nonexistent/axiom-cli"
+        run: uv run pytest -q
+
+      - name: Run scientific & mathematical invariant audit (26/26)
+        shell: bash
+        run: uv run axiom audit
+
+      - name: Verify AXIOM CLI status & POSIX shell scripts
+        shell: bash
+        run: |
+          uv run axiom status
+          bash -n scripts/start_observatory.sh scripts/stop_observatory.sh scripts/status_observatory.sh
+
+      - name: Upload compiled axiom-cli artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: axiom-cli-${{ matrix.os }}
+          path: |
+            rust/target/release/axiom-cli
+            rust/target/release/axiom-cli.exe
+          if-no-files-found: error
+
+  repo-hygiene:
+    name: Repository & Asset Hygiene
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate SVG assets & SHA-256 manifest JSON
+        run: |
+          python3 - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          for svg in sorted(Path("docs/assets").glob("*.svg")):
+              root = ET.parse(svg).getroot()
+              bad = [el.tag for el in root.iter() if any(b in el.tag.lower() for b in ("script", "foreignobject", "iframe"))]
+              assert not bad, f"Forbidden tags in {svg}: {bad}"
+              print(f"[OK] {svg} viewBox={root.attrib.get('viewBox')}")
+
+          manifest = json.loads(Path("data/manifest.json").read_text(encoding="utf-8"))
+          datasets = manifest.get("datasets", {})
+          assert len(datasets) >= 25, f"Unexpected dataset count: {len(datasets)}"
+          for name, entry in datasets.items():
+              assert len(entry.get("sha256", "")) == 64, f"Invalid SHA-256 for {name}"
+          print(f"[OK] data/manifest.json verified ({len(datasets)} datasets)")
+          PY

@@ -3,31 +3,78 @@
 from __future__ import annotations
 
 import json
+import os
+import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
-import numpy as np
+if TYPE_CHECKING:
+    import numpy as np
 
 
 def find_repo_root() -> Path:
+    env_home = os.environ.get("AXIOM_HOME")
+    if env_home:
+        p = Path(env_home).expanduser().resolve()
+        if p.exists():
+            return p
+    # When running inside a PyInstaller bundle, prefer CWD if it looks like an AXIOM repo,
+    # otherwise fall back to the bundled read-only payload directory (_MEIPASS).
+    if getattr(sys, "frozen", False):
+        cwd = Path.cwd()
+        if (cwd / "results").exists() or (cwd / "observatory").exists():
+            return cwd
+        meipass = getattr(sys, "_MEIPASS", None)
+        if meipass:
+            return Path(meipass)
+        return Path(sys.executable).resolve().parent
     return Path(__file__).resolve().parents[2]
 
 
 def find_axiom_cli() -> Path:
+    env_bin = os.environ.get("AXIOM_CLI_BIN")
+    if env_bin:
+        p = Path(env_bin).expanduser()
+        if p.exists():
+            return p
+        raise FileNotFoundError(
+            f"AXIOM_CLI_BIN points to missing binary: {p}. Unset AXIOM_CLI_BIN or build rust/target/release/axiom-cli."
+        )
+
     root = find_repo_root()
-    candidates = [
-        root / "rust" / "target" / "release" / "axiom-cli.exe",
-        root / "rust" / "target" / "release" / "axiom-cli",
-        root / "rust" / "target" / "debug" / "axiom-cli.exe",
-        root / "rust" / "target" / "debug" / "axiom-cli",
-    ]
+    candidates: list[Path] = []
+    if getattr(sys, "frozen", False):
+        exe_dir = Path(sys.executable).resolve().parent
+        candidates.extend([exe_dir / "axiom-cli.exe", exe_dir / "axiom-cli"])
+        meipass = getattr(sys, "_MEIPASS", None)
+        if meipass:
+            mp = Path(meipass)
+            candidates.extend([mp / "bin" / "axiom-cli.exe", mp / "bin" / "axiom-cli", mp / "axiom-cli.exe", mp / "axiom-cli"])
+
+    candidates.extend(
+        [
+            root / "rust" / "target" / "release" / "axiom-cli.exe",
+            root / "rust" / "target" / "release" / "axiom-cli",
+            root / "bin" / "axiom-cli.exe",
+            root / "bin" / "axiom-cli",
+            root / "rust" / "target" / "debug" / "axiom-cli.exe",
+            root / "rust" / "target" / "debug" / "axiom-cli",
+        ]
+    )
     for c in candidates:
         if c.exists():
             return c
+
+    on_path = shutil.which("axiom-cli")
+    if on_path:
+        return Path(on_path)
+
     raise FileNotFoundError(
-        "Compiled Rust binary axiom-cli not found. Run `cargo build --release` inside `rust/`."
+        "Compiled Rust binary `axiom-cli` not found. Build it with `cd rust && cargo build --release`, "
+        "download a prebuilt binary from GitHub Releases into `bin/`, or set `AXIOM_CLI_BIN`."
     )
 
 
@@ -51,6 +98,8 @@ def run_dedrift(
     top_k: int = 10,
     min_chan_sep: int = 16,
 ) -> dict[str, Any]:
+    import numpy as np
+
     arr = np.ascontiguousarray(waterfall, dtype="<f4")
     if arr.ndim != 2:
         raise ValueError(f"Expected 2D waterfall (n_time, n_freq), got shape {arr.shape}")
@@ -89,6 +138,8 @@ def run_dedrift(
 
 
 def run_psd(signal: np.ndarray, sample_rate: float, fft_size: int = 1024) -> dict[str, Any]:
+    import numpy as np
+
     arr = np.ascontiguousarray(signal, dtype="<f8").ravel()
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)

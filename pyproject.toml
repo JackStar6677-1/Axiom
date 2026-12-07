@@ -24,6 +24,11 @@ dependencies = [
     "PyWavelets>=1.7",
 ]
 
+[project.optional-dependencies]
+packaging = [
+    "pyinstaller>=6.10",
+]
+
 [project.scripts]
 axiom = "axiom.cli:main"
 
@@ -33,3 +38,6 @@ packages = ["python/axiom"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["python"]
+markers = [
+    "requires_rust: tests that invoke the compiled Rust axiom-cli binary",
+]

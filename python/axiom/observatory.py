@@ -10,7 +10,6 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-from axiom.atlas import manifest_path
 from axiom.bridge import find_repo_root
 from axiom.daemon import collect_hardware_telemetry
 
@@ -20,7 +19,7 @@ def build_observatory_snapshot() -> dict[str, Any]:
     root = find_repo_root()
     results_dir = root / "results"
     ev_dir = root / "evidence"
-    mp = manifest_path()
+    mp = root / "data" / "manifest.json"
 
     manifest = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {"datasets": {}, "unreachable_sources": {}}
 

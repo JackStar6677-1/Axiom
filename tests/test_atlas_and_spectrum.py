@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import numpy as np
+import pytest
 
 from axiom.atlas import compute_sha256, find_repo_root
 from axiom.bridge import run_dedrift, run_iq_check, run_psd
@@ -20,6 +21,7 @@ def test_gbt_bandpass_removes_dc_spike_and_edges() -> None:
     assert np.max(cond) < 2.0
 
 
+@pytest.mark.requires_rust
 def test_blind_injector_and_rust_dedrift() -> None:
     rng = np.random.default_rng(7)
     bg = rng.normal(1.0, 0.05, size=(16, 256)).astype(np.float32)
@@ -31,6 +33,7 @@ def test_blind_injector_and_rust_dedrift() -> None:
     assert res["max_snr"] > 15.0
 
 
+@pytest.mark.requires_rust
 def test_rust_psd_and_iq_sdr_check() -> None:
     fs = 4096.0
     t = np.arange(4096) / fs

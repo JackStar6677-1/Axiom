@@ -4,26 +4,27 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Version-v0.3.0%20EVENT%20HORIZON-0ea5e9?style=for-the-badge)](PROGRESS.md)
-[![Rust Engine](https://img.shields.io/badge/Rust-axiom__core%20(7%2F7%20Tests)-ea580c?style=for-the-badge&logo=rust&logoColor=white)](rust/Cargo.toml)
-[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B%20(26%2F26%20Pytest)-3776ab?style=for-the-badge&logo=python&logoColor=white)](pyproject.toml)
-[![Scientific Audit](https://img.shields.io/badge/Invariants-26%2F26%20Verified-10b981?style=for-the-badge)](VALIDATION.md)
-[![Real Data](https://img.shields.io/badge/Public%20Data-324.26%20MB%20(29%20SHA--256)-6366f1?style=for-the-badge)](data/manifest.json)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](LICENSE)
-
-<h3>
-  <em>Autonomous Scientific Discovery, Real Anomaly Forensics, Auditory Lab &amp; Computational Physics Framework</em>
-</h3>
+[![CI](https://github.com/JackStar6677-1/Axiom/actions/workflows/ci.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/actions/workflows/ci.yml)
+[![Release Binaries](https://github.com/JackStar6677-1/Axiom/actions/workflows/release.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/releases)
+[![Version](https://img.shields.io/badge/version-v0.3.0%20EVENT%20HORIZON-0ea5e9?style=flat-square)](PROGRESS.md)
+[![Rust](https://img.shields.io/badge/Rust-axiom__core%20(7%2F7)-ea580c?style=flat-square&logo=rust&logoColor=white)](rust/Cargo.toml)
+[![Python](https://img.shields.io/badge/Python-3.12%2B%20(26%2F26)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Invariants](https://img.shields.io/badge/invariants-26%2F26%20verified-10b981?style=flat-square)](VALIDATION.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569?style=flat-square)](LICENSE)
 
 <p>
-  <a href="#-scientific-telemetry--benchmarks">Benchmarks</a> •
-  <a href="#-top-verified-findings">Key Findings</a> •
-  <a href="#-visual-evidence-real-experimental-plots">Visual Evidence</a> •
-  <a href="#-honest-negative--refuted-results">Negative Results</a> •
-  <a href="#-system-architecture">Architecture</a> •
-  <a href="#-axiom-auditory-lab--live-observatory">Auditory Lab</a> •
-  <a href="#-quickstart--reproducibility">Quickstart</a> •
-  <a href="#-epistemic-governance">Epistemic Rules</a>
+  <strong>Autonomous Scientific Discovery, Real Anomaly Forensics, Auditory Lab &amp; Computational Physics Framework</strong>
+</p>
+
+<p>
+  <a href="#scientific-telemetry-and-benchmarks">Benchmarks</a> ·
+  <a href="#top-verified-findings">Key Findings</a> ·
+  <a href="#visual-evidence-measured-experimental-plots">Visual Evidence</a> ·
+  <a href="#honest-negative-and-refuted-results">Negative Results</a> ·
+  <a href="#system-architecture">Architecture</a> ·
+  <a href="#axiom-auditory-lab-and-live-observatory">Auditory Lab</a> ·
+  <a href="#quickstart-linux-macos-and-windows">Quickstart</a> ·
+  <a href="#prebuilt-binaries-and-windows-exe-builder">Binaries &amp; EXE</a>
 </p>
 
 </div>
@@ -32,54 +33,53 @@
 
 ## Overview
 
-**PROJECT AXIOM** (*JackStar Observatory — Event Horizon*) is a hybrid **Rust + Python** scientific research platform designed to investigate real astronomical, gravitational-wave, photometric, and space-weather archives alongside strictly separated computational physics simulations.
+**PROJECT AXIOM** (*JackStar Observatory — Event Horizon*) is a hybrid **Rust + Python** research framework built to investigate real radio-astronomy, gravitational-wave, photometric, and space-weather archives alongside strictly separated computational physics simulations.
 
-Built under an uncompromising anti-hardcoding and epistemic discipline:
+> **Guiding Principle:** *Do not break the laws of reality. Discover the laws we have yet to understand.*  
+> **Verification Standard:** *Real data as foundation. Mathematics as language. Simulation as laboratory. Reproducible evidence as criterion of truth.*
 
-> **Core Scientific Premise:** *Do not break the laws of reality. Discover the laws we have yet to understand.*  
-> **Methodological Rule:** *Real data as foundation. Mathematics as language. Simulation as laboratory. Artificial intelligence as discovery tool. Reproducible evidence as criterion of truth.*
-
-- **Zero fabricated detections:** AXIOM reports **0 confirmed extraterrestrial technosignatures** across `5.66M` real Green Bank Telescope channels, keeps `08_Origen_Desconocido/` strictly empty of synthetic sounds, and logs unreachable external APIs honestly without substituting fake records.
-- **Self-correcting science:** Phase III audited and overturned premature Phase II conclusions — fixing `GW170814` arrival-lag closure (`-7.08 ms` → `0.0000 ms`), refuting a continuous birdie label on `OFF-1` via bin-by-bin burst forensics, and exposing real cross-pointing background shift (`80/80` FPs) to reject uncalibrated `"0.00 FA/hr"` claims.
+- **Independent CI verification:** Every push runs **GitHub Actions CI** on clean `ubuntu-latest` and `windows-latest` runners, compiling `axiom-cli` from scratch and executing `cargo test --release` (7/7), `AXIOM_REQUIRE_RUST=1 uv run pytest -v` (26/26), and `uv run axiom audit` (26/26 invariants).
+- **Zero fabricated detections:** AXIOM reports **0 confirmed extraterrestrial technosignatures** across `5.66M` real Green Bank Telescope channels, leaves `08_Origen_Desconocido/` empty of synthetic audio, and records unreachable external APIs in `data/manifest.json` without substitution.
+- **Documented self-correction:** Phase III audited and overturned premature Phase II conclusions — resolving `GW170814` arrival-lag closure (`-7.08 ms` → `0.0000 ms`), refuting a continuous birdie label on `OFF-1` via time-bin burst forensics, and exposing real cross-pointing background shift (`80/80` FPs) to reject uncalibrated `"0.00 FA/hr"` claims.
 
 ---
 
-## 📊 Scientific Telemetry & Benchmarks
+## Scientific Telemetry and Benchmarks
 
 ![PROJECT AXIOM Verified Scientific Metrics Dashboard](docs/assets/axiom-metrics.svg)
 
 | Dimension | Measured Value | Provenance / Verification |
 | --- | --- | --- |
-| **Real Public Data Ingested** | **`324.26 MB`** (`29` SHA-256 datasets) | [data/manifest.json](data/manifest.json) (`4` unreachable APIs logged honestly) |
+| **Real Public Data Ingested** | **`324.26 MB`** (`29` SHA-256 datasets) | [data/manifest.json](data/manifest.json) (`4` unreachable APIs logged) |
 | **Radio Astronomy Exposure** | **`5,662,320` fine GBT X-band channels** | `6-scan ABACAD` (`0011`–`0016`, `29.2 min`) + `2` high-time-res `.0002` scans |
 | **Space Optical Photometry** | **`2,060.18 hours`** (`85.84 days`, `3,161` cadences) | Real NASA MAST Kepler Q16 FITS (`KIC 8462852` / Tabby's Star) |
 | **Gravitational-Wave Events** | **`4` real GWOSC mergers** (`11` HDF5 streams) | `GW150914`, `GW170814`, `GW170817`, `GW190521` (`352` detector-s) |
 | **Space Weather & Exoplanets** | **`168 h` GOES-18/Kp + `51.3 h` RTSW + `501` planets** | NOAA SWPC live feeds + NASA Exoplanet Archive TAP (`400` transit spectra) |
-| **Automated Verification** | **`7/7` Rust + `26/26` Pytest + `26/26` Invariants** | `cargo test --release`, `uv run pytest -v`, `uv run axiom audit` |
+| **Automated CI Verification** | **`7/7` Rust + `26/26` Pytest + `26/26` Invariants** | Verified on clean Ubuntu & Windows GitHub Actions runners |
 | **AXIOM Auditory Lab** | **`13` signals · `136` audio files (`65 WAV` + `71 MP3`)** | 5 processing variants + spectrograms + `GUIA_DE_ESCUCHA.docx` + WebAudio UI |
-| **Knowledge Graph (Graphify)** | **`1,063` nodes · `2,155` edges · `95` communities** | [graphify-out/GRAPH_REPORT.md](graphify-out/GRAPH_REPORT.md) |
+| **Code & Knowledge Graph** | **`1,063` nodes · `2,155` edges · `95` communities** | [graphify-out/GRAPH_REPORT.md](graphify-out/GRAPH_REPORT.md) |
 
 ---
 
-## 🔬 Top Verified Findings
+## Top Verified Findings
 
-Ordered strictly by **strength of evidence, reproducibility, and scientific follow-up value** (never sensationalism):
+Ordered strictly by **strength of evidence, reproducibility, and follow-up value**:
 
 | Rank | Experiment | Evidence Origin | Verified Result | Scientific Significance |
 | :---: | :---: | :---: | :--- | :--- |
 | **1** | **`EXP-025`** | `REAL_OBSERVATION` | **`GW170814` exact triangle closure (`0.0000 ms`)** via PSD-weighted complex inspiral matched filter ($M_c = 27.0\,M_\odot$): `H1-L1 = +6.43 ms`, `V1-H1 = +7.29 ms`, `V1-L1 = +13.72 ms` (`L1 SNR 9.58`, `H1 6.67`, `V1 3.92`). | Resolved Phase II's `-7.08 ms` xcorr residual and matched Abbott et al. (*PRL* 119, 141101, 2017: `~8, 6, 14 ms`). |
-| **2** | **`EXP-026`** | `REAL_OBSERVATION` | **Forensic refutation of GBT `OFF-1` (`0012`) spikes:** 6-scan ABACAD counts `ON1=10, OFF1=79, ON2=10, OFF2=0, ON3=10, OFF3=0`; `0` spikes in first `200 s`, **`77.2%` peaking in a ~65 s transient burst (`t=12–13`)**, `0/79` recurring across the other 5 scans (`CV = 1.00`). | Overturned Phase II's premature continuous receiver-birdie label; consistent with transient satellite sidelobe or momentary gain transient requiring baseband/polarization inspection. |
-| **3** | **`EXP-028`** | `REAL_OBSERVATION` | **Blind recovery of Tabby's Star (`KIC 8462852`)** real Kepler Q16 FITS dip: **`20.72%` depth (`47.67σ`)** at `BKJD 1519.52` (`138` cadences `> 1.5%`, asymmetry `1.03`), plus `GW170817` (`H1 11.44`, `L1 14.01`) and `GW190521` (`H1 6.58`, `L1 9.27`). | Independently validates optical + multi-messenger pipelines on real NASA MAST and GWOSC datasets alongside explicitly labeled historical reconstructions (`Wow!`, `BLC1`, `FRB 121102` vs `Peryton`). |
+| **2** | **`EXP-026`** | `REAL_OBSERVATION` | **Forensic refutation of GBT `OFF-1` (`0012`) spikes:** 6-scan ABACAD counts `ON1=10, OFF1=79, ON2=10, OFF2=0, ON3=10, OFF3=0`; `0` spikes in first `200 s`, **`77.2%` peaking in a ~65 s transient burst (`t=12–13`)**, `0/79` recurring across the other 5 scans (`CV = 1.00`). | Overturned Phase II's premature continuous receiver-birdie label; consistent with transient satellite sidelobe or momentary gain transient requiring raw baseband/polarization inspection. |
+| **3** | **`EXP-028`** | `REAL_OBSERVATION` | **Blind recovery of Tabby's Star (`KIC 8462852`)** real Kepler Q16 FITS dip: **`20.72%` depth (`47.67σ`)** at `BKJD 1519.52` (`138` cadences `> 1.5%`, asymmetry `1.03`), plus `GW170817` (`H1 11.44`, `L1 14.01`) and `GW190521` (`H1 6.58`, `L1 9.27`). | Independently validates optical and multi-messenger pipelines on real NASA MAST and GWOSC datasets alongside explicitly labeled historical reconstructions (`Wow!`, `BLC1`, `FRB 121102` vs `Peryton`). |
 | **4** | **`EXP-050`** | `REAL_OBS + INJECTION` | **Reserved `ON-3`/`OFF-3` paired bootstrap:** Unsupervised `AXIOM Cortex` (`AUC = 0.947`) significantly beats `Linear Dedrift` (`0.713`, `ΔAUC = +0.233`, **`p = 0.001`**); fixed `OFF-2` threshold triggers `80/80` FPs on `OFF-3` (Poisson 95% upper bound `1,187.6 FA/hr`). | Demonstrates both statistically significant ML gain and real cross-pointing background shift, refuting claims of true zero false-alarm rates from short exposures. |
-| **5** | **`EXP-035..037`** | `PHYSICAL_SIMULATION` | **`NEXUS-SSH` multi-seed digital protocol** (Resonant QPSK + Full-Duplex local echo cancellation + Hamming(7,4) + CRC-8 across 5 seeds × 32 random bits): **`0.00%` BER, `100%` CRC, `0.2286 bits/sim-s`** coupled vs **`46.88%` post-FEC BER & `0.0%` CRC** at $\varepsilon = 0$. | Advances Phase II's channel (`0.190 b/s`, `12.5% BER`) with zero leakage under adversarial null control ($\varepsilon = 0$). |
+| **5** | **`EXP-035..037`** | `PHYSICAL_SIMULATION` | **`NEXUS-SSH` multi-seed digital protocol** (Resonant QPSK + Full-Duplex local echo cancellation + Hamming(7,4) + CRC-8 across 5 seeds × 32 random bits): **`0.00%` BER, `100%` CRC, `0.2286 bits/sim-s`** coupled vs **`46.88%` post-FEC BER & `0.0%` CRC** at $\varepsilon = 0$. | Improves on Phase II's channel (`0.190 b/s`, `12.5% BER`) with zero leakage under adversarial null control ($\varepsilon = 0$). |
 | **6** | **`EXP-044/045`** | `PHYSICAL_SIMULATION` | **Zero-shot biosignatures on `n = 150` independent photochemical ODE worlds** (`12%` retrieval noise): Context-aware formula **`ROC-AUC = 1.000`** vs Naive Gibbs `0.526`, Earth-O₂ `0.415`, Hot-H₂ `0.537`, Cryo-Anaerobe `0.796`. | Proves out-of-distribution generalization against abiotic UV photolysis and volcanic false positives on an independent forward simulator (Tier 2). |
 | **7** | **`EXP-042`** | `PHYSICAL_SIMULATION` | **Lindblad quantum capacity & GJW no-signaling:** Capacity decays monotonically `1.000 → 0.00024 qubits` ($\gamma = 0 \to 4$); GJW mutual information at $g = 0$ is **`1.33 × 10⁻¹⁵ bits`**. | Enforces exact CPTP positivity, trace conservation, and strict relativistic no-signaling bounds. |
 
 ---
 
-## 🖼️ Visual Evidence (Real Experimental Plots)
+## Visual Evidence (Measured Experimental Plots)
 
-All figures below are generated directly from measured experimental runs in `results/figures/` (zero illustrative mockups):
+All figures below are direct outputs from measured runs stored under `results/figures/`:
 
 <table>
   <tr>
@@ -105,7 +105,7 @@ All figures below are generated directly from measured experimental runs in `res
 </table>
 
 <details>
-<summary><b>View additional measured figures (Space Weather <code>EXP-031</code> &amp; Independent ODE Biosignatures <code>EXP-044/045</code>)</b></summary>
+<summary><b>Additional measured plots (Space Weather <code>EXP-031</code> &amp; Independent ODE Biosignatures <code>EXP-044/045</code>)</b></summary>
 <br/>
 <table>
   <tr>
@@ -123,35 +123,31 @@ All figures below are generated directly from measured experimental runs in `res
 
 ---
 
-## 🧪 Honest Negative & Refuted Results
-
-In scientific instrumentation, negative and refuted findings are often more valuable than positive ones:
+## Honest Negative and Refuted Results
 
 - **Zero unresolved extraterrestrial signals (`EXP-010`, `EXP-026`):** Across `5.66M` fine X-band GBT channels, Voyager 1 (`AX-RF-000001`) was blindly confirmed in `ON1`/`ON2`/`ON3` while zero non-human technosignature candidates remained.
-- **Lagged Space Weather Null (`EXP-031`):** Across `56` aligned 3-hour buckets (`17` lags from `0–48 h`), peak correlation between real `GOES-18` X-rays and geomagnetic `Kp` was `r = 0.310` (`p_local = 0.142`, **`p_bonferroni = 1.000`**), reflecting the physical necessity of southward IMF $B_z$ and CME speed rather than X-ray flux alone.
-- **Fixed-Threshold Domain Shift (`EXP-050`):** Transferring a 95% threshold calibrated on `OFF-2` directly onto reserved `OFF-3` fired `80/80` false alarms, proving that real radio backgrounds shift between pointings and adaptive per-scan calibration is mandatory.
-- **RFI Discrimination (`EXP-028`):** Reconstructed `BLC1` intermodulation comb (`CV = 0.0`) and terrestrial `Peryton` ($R^2 = 0.954$ to $\nu^{-2}$) were cleanly separated from astrophysical `FRB 121102` ($R^2 = 1.000$, $\text{DM} = 557\,\text{pc cm}^{-3}$).
+- **Lagged space-weather null (`EXP-031`):** Across `56` aligned 3-hour buckets (`17` lags from `0–48 h`), peak correlation between real `GOES-18` X-rays and geomagnetic `Kp` was `r = 0.310` (`p_local = 0.142`, **`p_bonferroni = 1.000`**), reflecting the physical requirement of southward IMF $B_z$ and CME speed rather than X-ray flux alone.
+- **Fixed-threshold domain shift (`EXP-050`):** Transferring a 95% threshold calibrated on `OFF-2` directly onto reserved `OFF-3` fired `80/80` false alarms, proving that real radio backgrounds shift across pointings and per-scan adaptive calibration is required.
+- **RFI discrimination (`EXP-028`):** Reconstructed `BLC1` intermodulation comb (`CV = 0.0`) and terrestrial `Peryton` ($R^2 = 0.954$ to $\nu^{-2}$) were cleanly separated from astrophysical `FRB 121102` ($R^2 = 1.000$, $\text{DM} = 557\,\text{pc cm}^{-3}$).
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ![PROJECT AXIOM Hybrid Rust + Python Architecture](docs/assets/axiom-architecture.svg)
-
-### Core Modules
 
 | Layer | Module | Responsibility |
 | :--- | :--- | :--- |
 | **Rust Core** (`rust/src/`) | `spectrum.rs`, `genesis.rs`, `nexus.rs`, `continuum.rs` | Rayon parallel Doppler de-drifting, FFT/PSD, I/Q check, 4th-order Yoshida symplectic Klein-Gordon PDE, coupled 2-sector field bridge, RK4 Schwarzschild geodesics & Morris-Thorne NEC violation auditing. |
 | **Observational Forensics** | `atlas.py`, `phase3_audit.py`, `historical_lab.py`, `unknown_signals.py` | SHA-256 dataset ingestion, `GW170814` matched-filter closure, 6-scan GBT ABACAD forensics, Kepler Q16 photometry, Hilbert/Cepstrum/LZ76/DWT OOD detection, NOAA SWPC lagged space-weather analysis. |
 | **Physics & Astrobiology** | `nexus_ssh.py`, `quantum.py`, `bios_v3.py`, `beyond.py`, `discovery.py` | Resonant QPSK + Hamming(7,4) + CRC-8 full-duplex portal protocol, Lindblad capacity & GJW no-signaling, independent photochemical ODE worlds, Fisher observability horizons, blind SINDy recovery, 7-role Scientific Committee. |
-| **Observatory & Audio** | `observatory.py`, `auditory_lab.py`, `ecosystem/astrocontrol_server.py` | Local web observatory (`http://127.0.0.1:8765`), WebAudio scientific player (0.25x–2x speed, biquad filters, live FFT), 11-folder WAV+MP3 generator, live 50-antenna 86-byte TCP bridge (`127.0.0.1:9000`), audited `omnisky-miner` adapter. |
+| **Observatory & Audio** | `observatory.py`, `auditory_lab.py`, `desktop_entry.py`, `ecosystem/astrocontrol_server.py` | Local web observatory (`http://127.0.0.1:8765`), WebAudio scientific player (0.25×–2× speed, biquad filters, live FFT), 11-folder WAV+MP3 generator, live 50-antenna 86-byte TCP bridge (`127.0.0.1:9000`), audited `omnisky-miner` adapter. |
 
 ---
 
-## 🎧 AXIOM Auditory Lab & Live Observatory
+## AXIOM Auditory Lab and Live Observatory
 
-**AXIOM Auditory Lab** (`python/axiom/auditory_lab.py`) transforms real scientific measurements — never decorative audio effects — into audibly inspectable multi-variant recordings (**direct, 0.5× slowed, 2× sped, bandpass filtered, and spectral-denoised**) in lossless **WAV** and **MP3**, paired with real spectrograms, metadata cards, `GUIA_DE_ESCUCHA.docx`, and `AXIOM_TOP_SIGNALS.m3u`:
+`python/axiom/auditory_lab.py` converts real scientific signals — never decorative audio effects — into audibly inspectable multi-variant recordings (**direct, 0.5× slowed, 2× sped, bandpass filtered, and spectral-denoised**) in lossless **WAV** and **MP3**, paired with spectrograms, metadata cards, `GUIA_DE_ESCUCHA.docx`, and `AXIOM_TOP_SIGNALS.m3u`:
 
 | Epistemic Category | Count | Contents |
 | :--- | :---: | :--- |
@@ -163,9 +159,9 @@ In scientific instrumentation, negative and refuted findings are often more valu
 
 ---
 
-## ⚖️ Epistemic Governance
+## Epistemic Governance
 
-Every candidate, registry entry (`registry/phenomena_registry.json`), and report enforces **two-dimensional provenance** (`EvidenceOrigin` × `InvestigationStatus`) across three strict tiers:
+Every candidate, registry entry (`registry/phenomena_registry.json`), and report enforces **two-dimensional provenance** (`EvidenceOrigin` × `InvestigationStatus`) across three tiers:
 
 - **Tier 1 (`REAL_OBSERVATION`)** — Empirical measurements on public archives (Breakthrough Listen GBT, LIGO/Virgo GWOSC, NASA MAST Kepler, NASA Exoplanet Archive, NOAA SWPC).
 - **Tier 2 (`PHYSICAL_SIMULATION` / `SIMULATED_INSTRUMENT`)** — Reproducible PDE, Lindblad quantum, photochemical ODE, or virtual-array simulations (`AstroControlSim`) obeying strict conservation laws and null controls ($\varepsilon = 0$, $g = 0$). Never tagged as `REAL_OBSERVATION`.
@@ -173,84 +169,100 @@ Every candidate, registry entry (`registry/phenomena_registry.json`), and report
 
 ---
 
-## 🚀 Quickstart & Reproducibility
+## Quickstart (Linux, macOS, and Windows)
 
 ### Prerequisites
 - **Python 3.12+** with [`uv`](https://docs.astral.sh/uv/)
-- **Rust toolchain (`cargo`)** (stable)
-- Optional: `ffmpeg` on `PATH` for MP3 export in `AXIOM Auditory Lab`
+- **Rust toolchain (`cargo`)** to build `axiom-cli` locally — **or** download a prebuilt `axiom-cli` binary from [GitHub Releases](https://github.com/JackStar6677-1/Axiom/releases) into `bin/` (or set `AXIOM_CLI_BIN=/path/to/axiom-cli`).
+  > **Running pytest without Rust:** If `axiom-cli` is absent locally, the 6 Rust-bridge tests are automatically skipped (`20 passed, 6 skipped`) with an explicit message rather than crashing. Set `AXIOM_REQUIRE_RUST=1` (as GitHub Actions CI does) to enforce strict `26/26` execution.
 
-### Installation & Full Verification
+### Linux / macOS (`Makefile` + POSIX scripts)
+
+```bash
+git clone https://github.com/JackStar6677-1/Axiom.git
+cd Axiom
+
+make setup       # uv sync
+make build       # Compile rust/target/release/axiom-cli
+make test        # Run 7/7 Rust tests + strict 26/26 pytest (AXIOM_REQUIRE_RUST=1)
+make audit       # Verify all 26/26 scientific & mathematical invariants
+
+make start       # Start AstroControl TCP (:9000) & Observatory Web (http://127.0.0.1:8765)
+make status      # Inspect running services, Rust binary & SHA-256 dataset manifest
+make stop        # Stop background processes cleanly
+```
+
+### Windows (PowerShell)
 
 ```powershell
-# 1. Clone and install Python dependencies
 git clone https://github.com/JackStar6677-1/Axiom.git
 cd Axiom
 uv sync
 
-# 2. Build & test the pure-Rust physics/signal engine
+# Build & verify Rust engine + Python suite + 26 invariants
 $env:CARGO_BUILD_JOBS = "4"
 Push-Location rust ; cargo test --release ; cargo build --release ; Pop-Location
-
-# 3. Run full Python test suite (26/26) & scientific invariant audit (26/26)
-uv run pytest -v
+$env:AXIOM_REQUIRE_RUST = "1" ; uv run pytest -v
 uv run axiom audit
-```
 
-### Unified Operational Scripts (Windows PowerShell)
-
-All local services are user-controlled with **zero persistent OS startup services**:
-
-```powershell
-.\START_OBSERVATORY.ps1        # Start AstroControl TCP (:9000) + AXIOM Observatory Web (http://127.0.0.1:8765)
-.\STATUS_OBSERVATORY.ps1       # Inspect live ports, Rust binary, and SHA-256 dataset manifest
-.\RESTART_OBSERVATORY.ps1      # Cleanly restart all local services
-.\STOP_OBSERVATORY.ps1         # Stop all observatory background processes cleanly
-
-.\RUN_RESEARCH_CAMPAIGN.ps1    # Re-run Phase III campaign (EXP-025..050) + Auditory Lab generation
-.\EXPORT_RESEARCH_PACKAGE.ps1  # Build organized ~/Desktop/AXIOM/ library, DOCX papers & review ZIP
-.\RESUME_RESEARCH.ps1          # Print latest campaign status, audit health, and next steps
-```
-
-### Cross-Platform CLI (Linux / macOS / Windows)
-
-```bash
-uv run axiom status           # Check binary, environment, and tracked datasets
-uv run axiom fetch-data       # Download real public scientific datasets with SHA-256 verification
-uv run axiom run-experiments  # Run Phase I empirical & computational suite (EXP-001..005)
-uv run axiom run-phase2       # Run Phase II campaign (EXP-006..024)
-uv run python scripts/run_phase3_campaign.py  # Run Phase III EVENT HORIZON (EXP-025..050)
-uv run axiom observatory      # Launch local data-backed web UI on http://127.0.0.1:8765
+# Controllable local Observatory stack (zero persistent OS startup services)
+.\START_OBSERVATORY.ps1
+.\STATUS_OBSERVATORY.ps1
+.\STOP_OBSERVATORY.ps1
 ```
 
 ---
 
-## 📁 Repository Layout
+## Prebuilt Binaries and Windows `.exe` Builder
+
+GitHub Actions (`.github/workflows/release.yml`) automatically builds and publishes verifiable binaries with `SHA256SUMS.txt` on every `v*` tag under [GitHub Releases](https://github.com/JackStar6677-1/Axiom/releases):
+
+- **`AXIOM-Observatory.exe`** — Standalone Windows executable packaging the local Observatory Web UI, 50-antenna `AstroControlSim` TCP bridge, scientific invariant auditor (`audit`), and embedded native Rust `axiom-cli.exe` (no Python or Rust installation required).
+- **`axiom-cli-windows-x86_64.exe`** — Native pure-Rust computational CLI for Windows.
+- **`axiom-cli-linux-x86_64`** — Native pure-Rust computational CLI for Linux (`x86_64`).
+
+### Build the Windows `.exe` Locally
+
+```powershell
+.\scripts\build_exe.ps1
+# Produces dist\AXIOM-Observatory.exe, dist\axiom-cli-windows-x86_64.exe, and dist\SHA256SUMS.txt
+
+# Usage of standalone executable:
+.\dist\AXIOM-Observatory.exe              # Launch AstroControl (:9000) + Observatory (:8765) & open browser
+.\dist\AXIOM-Observatory.exe status       # Verify embedded Rust binary & tracked datasets
+.\dist\AXIOM-Observatory.exe audit        # Run all 26/26 scientific & mathematical invariant checks
+```
+
+---
+
+## Repository Layout
 
 ```text
 Axiom/
+├── .github/workflows/        # GitHub Actions CI (Ubuntu + Windows) & Release Binary/EXE builder
 ├── rust/                     # Pure-Rust high-performance engine (axiom_core + axiom-cli)
-├── python/axiom/             # 15+ scientific modules, Auditory Lab, Observatory & Ecosystem bridges
-├── tests/                    # 26 automated regression, physics-invariant & protocol tests
-├── scripts/                  # Campaign orchestrators, DOCX paper & Desktop package builders
+├── python/axiom/             # Scientific modules, Auditory Lab, Observatory & desktop EXE entry
+├── tests/                    # 26 regression, invariant & protocol tests (skip-safe without cargo)
+├── scripts/                  # Campaign runners, POSIX scripts (*.sh) & Windows EXE builder
 ├── observatory/              # Interactive 8-tab Observatory web UI + WebAudio scientific player
 ├── registry/                 # Persistent Phenomena & Anomaly Registry (phenomena_registry.json)
-├── results/                  # Measured JSON campaign artifacts & publication plots (EXP-001..050)
+├── results/                  # Measured JSON campaign outputs & experimental plots (EXP-001..050)
 ├── evidence/                 # Per-candidate forensic bundles (AX-RF-000001..000009)
 ├── reports/                  # Markdown technical audits & methodology reports
-├── docs/assets/              # Custom vector SVG banner, telemetry dashboard & architecture diagram
-├── graphify-out/             # Code & knowledge graph (1,063 nodes · 2,155 edges · 95 communities)
+├── docs/assets/              # Vector SVG banner, telemetry dashboard & architecture diagram
+├── graphify-out/             # Code & knowledge graph report (1,063 nodes · 2,155 edges)
 ├── data/manifest.json        # SHA-256 provenance manifest for 29 real public datasets
-└── *_OBSERVATORY.ps1         # 7 unified, controllable Windows operational launchers
+├── Makefile                  # Cross-platform build, test, audit & observatory targets
+└── *_OBSERVATORY.ps1         # Controllable Windows PowerShell operational launchers
 ```
 
-> **Note on large raw data:** Multi-megabyte scientific binaries (`.h5`, `.hdf5`, `.fits`, `.wav`, `.mp3`) are intentionally excluded from Git via `.gitignore` and reproduced deterministically via `uv run axiom fetch-data` and `data/manifest.json`.
+> **Storage note:** Large raw observational binaries (`.h5`, `.hdf5`, `.fits`, `.wav`, `.mp3`) are excluded via `.gitignore` and reproduced deterministically via `uv run axiom fetch-data` against `data/manifest.json`. The tracked Git repository stays compact (~22 MB working tree; largest file `4.55 MB`), so Git LFS is not required.
 
 ---
 
-## 📖 Citation & License
+## Citation and License
 
-This project is released under the [MIT License](LICENSE). All research drafts and Word reports generated by AXIOM are explicitly marked as **non-peer-reviewed computational research drafts**.
+Released under the [MIT License](LICENSE). Research reports generated by AXIOM are explicitly marked as **non-peer-reviewed computational research drafts**.
 
 ```bibtex
 @software{jackstar_project_axiom_2026,
