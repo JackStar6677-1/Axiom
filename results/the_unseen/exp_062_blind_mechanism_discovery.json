@@ -1,0 +1,167 @@
+{
+  "experiment": "EXP-062",
+  "title": "Blind Discovery of Hidden Physical Mechanisms & Model Degeneracy Evaluation",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_COMPUTATIONAL_PHYSICS",
+  "n_unseen_systems": 4,
+  "mean_support_f1": 1.0,
+  "null_false_coupling_rate": 0.0,
+  "systems": [
+    {
+      "system_id": "SYS-1_CUBIC_QUADRATIC_COUPLING",
+      "true_terms": {
+        "xA": -1.44,
+        "vA": -0.15,
+        "xA^3": -0.35,
+        "xB^2": 0.45
+      },
+      "discovered_terms_full_obs": {
+        "xA": -1.4416,
+        "vA": -0.1498,
+        "xA^3": -0.3498,
+        "xB^2": 0.4499
+      },
+      "exact_support_f1": 1.0,
+      "r2_full_2sector": 0.99961,
+      "r2_sector_a_only": 0.8126,
+      "delta_bic_requiring_hidden_sector": 36816.3,
+      "has_true_hidden_coupling": true,
+      "hidden_sector_required_by_bic": true,
+      "partial_obs_degeneracy_note": "Without observing xB, residual structure detects missing external forcing (Delta BIC >> 100), but cannot uniquely separate parametric vs additive driving without perturbation probes.",
+      "competing_coupling_hypotheses": {
+        "linear_xB_only": {
+          "r2": 0.7926,
+          "bic": 18970.5
+        },
+        "quadratic_xB2": {
+          "r2": 0.99961,
+          "bic": -18450.4
+        },
+        "velocity_vB": {
+          "r2": 0.79241,
+          "bic": 18975.9
+        },
+        "parametric_xA_xB": {
+          "r2": 0.79265,
+          "bic": 18968.9
+        }
+      }
+    },
+    {
+      "system_id": "SYS-2_DERIVATIVE_VELOCITY_COUPLING",
+      "true_terms": {
+        "xA": -1.21,
+        "vA": -0.45,
+        "vB": 0.35
+      },
+      "discovered_terms_full_obs": {
+        "xA": -1.2098,
+        "vA": -0.4501,
+        "vB": 0.3501
+      },
+      "exact_support_f1": 1.0,
+      "r2_full_2sector": 0.9972,
+      "r2_sector_a_only": 0.99491,
+      "delta_bic_requiring_hidden_sector": 3545.2,
+      "has_true_hidden_coupling": true,
+      "hidden_sector_required_by_bic": false,
+      "partial_obs_degeneracy_note": "Without observing xB, residual structure detects missing external forcing (Delta BIC >> 100), but cannot uniquely separate parametric vs additive driving without perturbation probes.",
+      "competing_coupling_hypotheses": {
+        "linear_xB_only": {
+          "r2": 0.99578,
+          "bic": -15788.3
+        },
+        "quadratic_xB2": {
+          "r2": 0.99577,
+          "bic": -15763.7
+        },
+        "velocity_vB": {
+          "r2": 0.9972,
+          "bic": -18225.3
+        },
+        "parametric_xA_xB": {
+          "r2": 0.99577,
+          "bic": -15764.0
+        }
+      }
+    },
+    {
+      "system_id": "SYS-3_PARAMETRIC_MATHIEU_COUPLING",
+      "true_terms": {
+        "xA": -1.0,
+        "vA": -0.22,
+        "xA^3": -0.2,
+        "xA*xB": -0.42
+      },
+      "discovered_terms_full_obs": {
+        "xA": -0.9997,
+        "vA": -0.22,
+        "xA^3": -0.2001,
+        "xA*xB": -0.4201
+      },
+      "exact_support_f1": 1.0,
+      "r2_full_2sector": 0.97407,
+      "r2_sector_a_only": 0.53002,
+      "delta_bic_requiring_hidden_sector": 17250.9,
+      "has_true_hidden_coupling": true,
+      "hidden_sector_required_by_bic": true,
+      "partial_obs_degeneracy_note": "Without observing xB, residual structure detects missing external forcing (Delta BIC >> 100), but cannot uniquely separate parametric vs additive driving without perturbation probes.",
+      "competing_coupling_hypotheses": {
+        "linear_xB_only": {
+          "r2": 0.53039,
+          "bic": -1250.0
+        },
+        "quadratic_xB2": {
+          "r2": 0.53063,
+          "bic": -1253.0
+        },
+        "velocity_vB": {
+          "r2": 0.53065,
+          "bic": -1253.3
+        },
+        "parametric_xA_xB": {
+          "r2": 0.97407,
+          "bic": -18513.6
+        }
+      }
+    },
+    {
+      "system_id": "SYS-4_UNCOUPLED_NULL_CONTROL",
+      "true_terms": {
+        "xA": -1.69,
+        "vA": -0.18,
+        "xA^3": -0.25
+      },
+      "discovered_terms_full_obs": {
+        "xA": -1.6911,
+        "vA": -0.1799,
+        "xA^3": -0.2448
+      },
+      "exact_support_f1": 1.0,
+      "r2_full_2sector": 0.79579,
+      "r2_sector_a_only": 0.79579,
+      "delta_bic_requiring_hidden_sector": 0.0,
+      "has_true_hidden_coupling": false,
+      "hidden_sector_required_by_bic": false,
+      "partial_obs_degeneracy_note": "Null system cleanly explained by Sector A alone; Delta BIC confirms no hidden coupling needed.",
+      "competing_coupling_hypotheses": {
+        "linear_xB_only": {
+          "r2": 0.79579,
+          "bic": -18514.7
+        },
+        "quadratic_xB2": {
+          "r2": 0.79579,
+          "bic": -18514.7
+        },
+        "velocity_vB": {
+          "r2": 0.79579,
+          "bic": -18514.7
+        },
+        "parametric_xA_xB": {
+          "r2": 0.79579,
+          "bic": -18514.7
+        }
+      }
+    }
+  ]
+}

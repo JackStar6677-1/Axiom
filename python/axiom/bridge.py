@@ -11,6 +11,15 @@ import tempfile
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from axiom.contracts_strict import (
+    validate_continuum_output,
+    validate_dedrift_output,
+    validate_genesis_output,
+    validate_iq_output,
+    validate_nexus_output,
+    validate_psd_output,
+)
+
 if TYPE_CHECKING:
     import numpy as np
 
@@ -134,7 +143,7 @@ def run_dedrift(
                 str(out_path),
             ]
         )
-        return json.loads(out_path.read_text(encoding="utf-8"))
+        return validate_dedrift_output(json.loads(out_path.read_text(encoding="utf-8")))
 
 
 def run_psd(signal: np.ndarray, sample_rate: float, fft_size: int = 1024) -> dict[str, Any]:
@@ -159,7 +168,7 @@ def run_psd(signal: np.ndarray, sample_rate: float, fft_size: int = 1024) -> dic
                 str(out_path),
             ]
         )
-        return json.loads(out_path.read_text(encoding="utf-8"))
+        return validate_psd_output(json.loads(out_path.read_text(encoding="utf-8")))
 
 
 def run_iq_check(
@@ -188,7 +197,7 @@ def run_iq_check(
                 str(out_path),
             ]
         )
-        return json.loads(out_path.read_text(encoding="utf-8"))
+        return validate_iq_output(json.loads(out_path.read_text(encoding="utf-8")))
 
 
 def run_genesis(config: dict[str, Any]) -> dict[str, Any]:
@@ -198,7 +207,7 @@ def run_genesis(config: dict[str, Any]) -> dict[str, Any]:
         out_path = tmp_dir / "out.json"
         cfg_path.write_text(json.dumps(config), encoding="utf-8")
         _run_cli(["genesis-run", "--config-json", str(cfg_path), "--out-json", str(out_path)])
-        return json.loads(out_path.read_text(encoding="utf-8"))
+        return validate_genesis_output(json.loads(out_path.read_text(encoding="utf-8")))
 
 
 def run_nexus(config: dict[str, Any]) -> dict[str, Any]:
@@ -208,7 +217,7 @@ def run_nexus(config: dict[str, Any]) -> dict[str, Any]:
         out_path = tmp_dir / "out.json"
         cfg_path.write_text(json.dumps(config), encoding="utf-8")
         _run_cli(["nexus-run", "--config-json", str(cfg_path), "--out-json", str(out_path)])
-        return json.loads(out_path.read_text(encoding="utf-8"))
+        return validate_nexus_output(json.loads(out_path.read_text(encoding="utf-8")))
 
 
 def run_continuum(config: dict[str, Any]) -> dict[str, Any]:
@@ -218,4 +227,4 @@ def run_continuum(config: dict[str, Any]) -> dict[str, Any]:
         out_path = tmp_dir / "out.json"
         cfg_path.write_text(json.dumps(config), encoding="utf-8")
         _run_cli(["continuum-audit", "--config-json", str(cfg_path), "--out-json", str(out_path)])
-        return json.loads(out_path.read_text(encoding="utf-8"))
+        return validate_continuum_output(json.loads(out_path.read_text(encoding="utf-8")))

@@ -1,0 +1,122 @@
+{
+  "experiment": "EXP-060",
+  "title": "Missed Signals Lab (Real GBT Noise + Synthetic Non-Linear Injections) & HEASARC Multi-Wavelength Cross-Match",
+  "evidence_origin": "OBSERVATIONAL_REAL_AND_SYNTHETIC_INJECTION",
+  "missed_signals_lab": {
+    "evidence_origin": "REAL_WITH_SYNTHETIC_INJECTION",
+    "real_background_source": "data/raw/gbt_abac_off1_0012.h5 (conditioned real GBT noise)",
+    "heldout_null_trials": 10,
+    "null_background_fpr": 0.0,
+    "linear_null_hits": 0,
+    "linear_dedrift_mean_recall": 0.1333,
+    "axiom_multiscale_mean_recall": 0.4333,
+    "per_morphology": [
+      {
+        "morphology": "nonlinear_quadratic_chirp",
+        "n_trials": 5,
+        "linear_dedrift_recall": 0.0,
+        "axiom_multiscale_recall": 0.0,
+        "recall_gain": 0.0
+      },
+      {
+        "morphology": "frequency_hopping_fhss_8hop",
+        "n_trials": 5,
+        "linear_dedrift_recall": 0.0,
+        "axiom_multiscale_recall": 0.6,
+        "recall_gain": 0.6
+      },
+      {
+        "morphology": "ultra_short_broadband_pulse",
+        "n_trials": 5,
+        "linear_dedrift_recall": 0.0,
+        "axiom_multiscale_recall": 1.0,
+        "recall_gain": 1.0
+      },
+      {
+        "morphology": "faint_12line_harmonic_comb",
+        "n_trials": 5,
+        "linear_dedrift_recall": 0.8,
+        "axiom_multiscale_recall": 0.0,
+        "recall_gain": -0.8
+      },
+      {
+        "morphology": "sinusoidal_fm_orbital_wobble",
+        "n_trials": 5,
+        "linear_dedrift_recall": 0.0,
+        "axiom_multiscale_recall": 0.0,
+        "recall_gain": 0.0
+      },
+      {
+        "morphology": "cyclostationary_modulated_noise",
+        "n_trials": 5,
+        "linear_dedrift_recall": 0.0,
+        "axiom_multiscale_recall": 1.0,
+        "recall_gain": 1.0
+      }
+    ]
+  },
+  "heasarc_multiwavelength_crossmatch": {
+    "evidence_origin": "OBSERVATIONAL_REAL",
+    "catalogs_queried": [
+      "NVSS (1.4 GHz radio)",
+      "GB6 (4.85 GHz radio)",
+      "ATNF Pulsar Catalog"
+    ],
+    "results": [
+      {
+        "target": "TRAPPIST-1",
+        "ra_deg": 346.6223,
+        "dec_deg": -5.0414,
+        "cone_radius_arcmin": 15.0,
+        "nvss_matches": 9,
+        "gb6_matches": 0,
+        "atnfpulsar_matches": 0
+      },
+      {
+        "target": "Proxima_Cen",
+        "ra_deg": 217.4289,
+        "dec_deg": -62.6795,
+        "cone_radius_arcmin": 15.0,
+        "nvss_matches": 0,
+        "gb6_matches": 0,
+        "atnfpulsar_matches": 0
+      },
+      {
+        "target": "PSR_J0332+5434",
+        "ra_deg": 53.2475,
+        "dec_deg": 54.5787,
+        "cone_radius_arcmin": 15.0,
+        "nvss_matches": 17,
+        "gb6_matches": 1,
+        "atnfpulsar_matches": 1
+      },
+      {
+        "target": "Tabby_Star_KIC8462852",
+        "ra_deg": 301.5644,
+        "dec_deg": 44.4568,
+        "cone_radius_arcmin": 15.0,
+        "nvss_matches": 10,
+        "gb6_matches": 2,
+        "atnfpulsar_matches": 0
+      },
+      {
+        "target": "LTT_1445_A",
+        "ra_deg": 45.4641,
+        "dec_deg": -16.5933,
+        "cone_radius_arcmin": 15.0,
+        "nvss_matches": 13,
+        "gb6_matches": 0,
+        "atnfpulsar_matches": 0
+      },
+      {
+        "target": "CTRL_TIC_322617660",
+        "ra_deg": 206.1783,
+        "dec_deg": -63.7971,
+        "cone_radius_arcmin": 15.0,
+        "nvss_matches": 0,
+        "gb6_matches": 0,
+        "atnfpulsar_matches": 0
+      }
+    ]
+  }
+}

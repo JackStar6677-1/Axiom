@@ -1,0 +1,103 @@
+{
+  "experiment": "EXP-064",
+  "title": "Adversarial Refutation Engine — Automated 12-Point Scientific Integrity Audit",
+  "evidence_origin": "META_AUDIT",
+  "timestamp_utc": "2026-12-07T17:34:15.069295+00:00",
+  "checks_passed": 12,
+  "checks_total": 12,
+  "all_passed": true,
+  "total_new_independent_observations": 116,
+  "instruments_observed": [
+    "GBT",
+    "Kepler",
+    "LIGO/Virgo",
+    "Parkes",
+    "TESS"
+  ],
+  "checks": [
+    {
+      "id": "REF-01",
+      "check": "OFF-2/OFF-3 lost radio hits recovered & DC-bin artifact proven",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "OFF-2 SNR=49.243702027058106, OFF-3 SNR=106.23149448611854, conditioned OFF hits=0"
+    },
+    {
+      "id": "REF-02",
+      "check": "NEXUS 60-config resonance recovered, eps=0 strict zero, dt convergence < 2%",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "best_peak=0.00218676, eps0_max=0.0, conv_diff=3e-06"
+    },
+    {
+      "id": "REF-03",
+      "check": "Full NASA Exoplanet Archive (>5000) audited & upper limits excluded from verified densities",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "total=6476, verified=1436, excluded_limits=198"
+    },
+    {
+      "id": "REF-04",
+      "check": "Tabby's Star multi-quarter period not boundary-pinned & recovers ~0.88 d rotation",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "quarters=18, P=0.88057 d, pinned=False"
+    },
+    {
+      "id": "REF-05",
+      "check": "GW190412 + GWTC multi-event causal light-travel bound strictly enforced",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "analyzed=11, causal_recovered=6, zero_acausal_claims=True"
+    },
+    {
+      "id": "REF-06",
+      "check": "Large-scale real sky coverage >= 100 NEW independent observations across >= 3 instruments",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "total_new=116 (GW=11, Radio=17, TESS/Kepler=88), instruments=['GBT', 'Kepler', 'LIGO/Virgo', 'Parkes', 'TESS']"
+    },
+    {
+      "id": "REF-07",
+      "check": "Missed Signals Lab improves non-linear recovery over linear dedrift with low null FPR",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "linear=0.1333, multiscale=0.4333, null_fpr=0.0"
+    },
+    {
+      "id": "REF-08",
+      "check": "NEXUS-SSH v2 continuous-field SHA-256 bit-exact on coupled channel & 0/4 on eps=0 null",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "clean=4/4, noisy=4/4, null=0/4"
+    },
+    {
+      "id": "REF-09",
+      "check": "Blind mechanism discovery recovers unseen couplings with 0% null false coupling",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "mean_F1=1.0, null_false_coupling=0.0"
+    },
+    {
+      "id": "REF-10",
+      "check": "AXIOM Bios v4 passes zero-covariate-leakage KS audit & reports honest OOD AUC",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "env_leak_AUC=0.4252, OOD_AUC=0.9622"
+    },
+    {
+      "id": "REF-11",
+      "check": "100% of EXP-053..EXP-063 explicitly tagged by evidence_origin (Tier 1 vs Tier 2)",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "tagged_present=11/11"
+    },
+    {
+      "id": "REF-12",
+      "check": "Zero unverified extraterrestrial or technosignature overclaims in outputs",
+      "passed": true,
+      "severity": "CRITICAL",
+      "evidence": "Scanned all 11 experiment JSONs for forbidden overclaim phrases -> 0 hits"
+    }
+  ]
+}

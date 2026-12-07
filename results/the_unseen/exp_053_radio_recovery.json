@@ -1,0 +1,1081 @@
+{
+  "experiment": "EXP-053",
+  "title": "Forensic Recovery of Hidden Radio Candidates (OFF-2 SNR 49.24, OFF-3 SNR 106.23, ON-2 Voyager Sideband)",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "bug_recovered": "scripts/run_deep_unknown_campaign.py queried `top_hits` instead of Rust's `hits` and omitted `condition_gbt_bandpass()` DC masking.",
+  "off2_recovered_top_hit": {
+    "freq_mhz": 8419.921875,
+    "chan_idx": 471860,
+    "drift_hz_s": 0.0,
+    "snr": 49.243702027058106,
+    "spectral_kurtosis": 0.009105095750548282,
+    "channel_entropy": 0.9985266483245698,
+    "global_chan": 524288,
+    "dc_offset_chans": 0,
+    "is_exact_dc_bin_artifact": true
+  },
+  "off3_recovered_top_hit": {
+    "freq_mhz": 8419.921875,
+    "chan_idx": 471860,
+    "drift_hz_s": 0.0,
+    "snr": 106.23149448611854,
+    "spectral_kurtosis": 0.0011260428783359236,
+    "channel_entropy": 0.9998204159451153,
+    "global_chan": 524288,
+    "dc_offset_chans": 0,
+    "is_exact_dc_bin_artifact": true
+  },
+  "on2_recovered_voyager_telemetry_sideband": {
+    "freq_mhz": 8419.56515237689,
+    "chan_idx": 599536,
+    "drift_hz_s": -0.40000000000000013,
+    "snr": 44.44326260627413,
+    "spectral_kurtosis": 0.022218743834497224,
+    "channel_entropy": 0.9966544559834473,
+    "global_chan": 651964,
+    "dc_offset_chans": 127676,
+    "is_exact_dc_bin_artifact": false
+  },
+  "off2_classification": {
+    "evidence_origin": "OBSERVATIONAL_REAL",
+    "nature": "INSTRUMENTAL",
+    "status": "EXPLAINED",
+    "reason": "Exact FFT DC center bin global_chan=524288 (N/2=524288, dc_offset=0), freq=8419.921875 MHz, drift=0.000 Hz/s, SK=0.01. Disappears completely (0 hits >=10 sigma) when DC mask is applied."
+  },
+  "off3_classification": {
+    "evidence_origin": "OBSERVATIONAL_REAL",
+    "nature": "INSTRUMENTAL",
+    "status": "EXPLAINED",
+    "reason": "Exact FFT DC center bin global_chan=524288 (N/2=524288, dc_offset=0), SNR=106.23 plus 2 diagonal drift ghosts through the same DC bin (dc_offset=-133 and +75). Disappears completely (0 hits >=10 sigma) after DC masking."
+  },
+  "unmasked_recovery_all_6scans": {
+    "ON1_0011": {
+      "ra_deg": 258.16867,
+      "dec_deg": 12.40378,
+      "max_snr": 568.4581745550247,
+      "n_hits_ge_10": 10,
+      "hits": [
+        {
+          "freq_mhz": 8419.542730785906,
+          "chan_idx": 607561,
+          "drift_hz_s": -0.34999999999999987,
+          "snr": 568.4581745550247,
+          "spectral_kurtosis": 4.643309071142627,
+          "channel_entropy": 0.6810926168009781,
+          "global_chan": 659989,
+          "dc_offset_chans": 135701,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.921875,
+          "chan_idx": 471860,
+          "drift_hz_s": 0.0,
+          "snr": 265.91258647489434,
+          "spectral_kurtosis": 0.00021337869086656506,
+          "channel_entropy": 0.9999659783686227,
+          "global_chan": 524288,
+          "dc_offset_chans": 0,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.542834162712,
+          "chan_idx": 607524,
+          "drift_hz_s": -0.75,
+          "snr": 112.17190289046874,
+          "spectral_kurtosis": 0.007530177659035652,
+          "channel_entropy": 0.9988326494475301,
+          "global_chan": 659952,
+          "dc_offset_chans": 135664,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.54264137894,
+          "chan_idx": 607593,
+          "drift_hz_s": 0.10000000000000009,
+          "snr": 73.31935825384902,
+          "spectral_kurtosis": 2.785358380347923,
+          "channel_entropy": 0.7584084709242455,
+          "global_chan": 660021,
+          "dc_offset_chans": 135733,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.54237036407,
+          "chan_idx": 607690,
+          "drift_hz_s": 0.9500000000000002,
+          "snr": 69.82842771274039,
+          "spectral_kurtosis": 0.00657250019117197,
+          "channel_entropy": 0.9989342698270823,
+          "global_chan": 660118,
+          "dc_offset_chans": 135830,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.543012976646,
+          "chan_idx": 607460,
+          "drift_hz_s": -1.4,
+          "snr": 68.63539519715215,
+          "spectral_kurtosis": 0.004983760746003944,
+          "channel_entropy": 0.9992109707648816,
+          "global_chan": 659888,
+          "dc_offset_chans": 135600,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542507268488,
+          "chan_idx": 607641,
+          "drift_hz_s": 0.4500000000000002,
+          "snr": 68.54340758913533,
+          "spectral_kurtosis": 0.013242929710383218,
+          "channel_entropy": 0.9978590389404529,
+          "global_chan": 660069,
+          "dc_offset_chans": 135781,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542261399329,
+          "chan_idx": 607729,
+          "drift_hz_s": 1.3499999999999996,
+          "snr": 68.33079855365028,
+          "spectral_kurtosis": 0.006541754729391617,
+          "channel_entropy": 0.9989768376586948,
+          "global_chan": 660157,
+          "dc_offset_chans": 135869,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.520071707666,
+          "chan_idx": 615671,
+          "drift_hz_s": -0.34999999999999987,
+          "snr": 46.29145307614239,
+          "spectral_kurtosis": 0.12789741263403495,
+          "channel_entropy": 0.9836490104351406,
+          "global_chan": 668099,
+          "dc_offset_chans": 143811,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.54292356968,
+          "chan_idx": 607492,
+          "drift_hz_s": -1.1,
+          "snr": 46.06957570429095,
+          "spectral_kurtosis": 0.011486432834021471,
+          "channel_entropy": 0.9981764150538192,
+          "global_chan": 659920,
+          "dc_offset_chans": 135632,
+          "is_exact_dc_bin_artifact": false
+        }
+      ]
+    },
+    "OFF1_0012": {
+      "ra_deg": 258.16868,
+      "dec_deg": 13.40378,
+      "max_snr": 9.043110664611643,
+      "n_hits_ge_10": 0,
+      "hits": [
+        {
+          "freq_mhz": 8420.284202322364,
+          "chan_idx": 342178,
+          "drift_hz_s": 0.0,
+          "snr": 9.043110664611643,
+          "spectral_kurtosis": 0.007582346711328262,
+          "channel_entropy": 0.9988289893107932,
+          "global_chan": 394606,
+          "dc_offset_chans": -129682,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.427331537008,
+          "chan_idx": 648864,
+          "drift_hz_s": 0.0,
+          "snr": 8.930576567139111,
+          "spectral_kurtosis": 0.007733754457629101,
+          "channel_entropy": 0.9987775906781563,
+          "global_chan": 701292,
+          "dc_offset_chans": 177004,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.871150679886,
+          "chan_idx": 132101,
+          "drift_hz_s": 0.0,
+          "snr": 8.91379696811686,
+          "spectral_kurtosis": 0.00609315565400137,
+          "channel_entropy": 0.9990175604157332,
+          "global_chan": 184529,
+          "dc_offset_chans": -339759,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.499753974378,
+          "chan_idx": 622943,
+          "drift_hz_s": 0.0,
+          "snr": 8.87093191210324,
+          "spectral_kurtosis": 0.013086091595855616,
+          "channel_entropy": 0.9978371395727299,
+          "global_chan": 675371,
+          "dc_offset_chans": 151083,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.562799856067,
+          "chan_idx": 600378,
+          "drift_hz_s": 0.0,
+          "snr": 8.483690553773421,
+          "spectral_kurtosis": 0.010313899755505082,
+          "channel_entropy": 0.9983940438807771,
+          "global_chan": 652806,
+          "dc_offset_chans": 128518,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.825064182281,
+          "chan_idx": 148596,
+          "drift_hz_s": 0.0,
+          "snr": 8.368932399691737,
+          "spectral_kurtosis": 0.004635566987572881,
+          "channel_entropy": 0.9992613957387857,
+          "global_chan": 201024,
+          "dc_offset_chans": -323264,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.921875,
+          "chan_idx": 471860,
+          "drift_hz_s": 0.0,
+          "snr": 8.351421529076646,
+          "spectral_kurtosis": 0.23756519632328132,
+          "channel_entropy": 0.9594664689975358,
+          "global_chan": 524288,
+          "dc_offset_chans": 0,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.742127880454,
+          "chan_idx": 536194,
+          "drift_hz_s": 0.0,
+          "snr": 8.310862228570524,
+          "spectral_kurtosis": 0.004290414078279643,
+          "channel_entropy": 0.999319963497893,
+          "global_chan": 588622,
+          "dc_offset_chans": 64334,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.43214570731,
+          "chan_idx": 289227,
+          "drift_hz_s": 0.0,
+          "snr": 8.291694771423769,
+          "spectral_kurtosis": 0.00586751572926576,
+          "channel_entropy": 0.999072744344734,
+          "global_chan": 341655,
+          "dc_offset_chans": -182633,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.840333215892,
+          "chan_idx": 143131,
+          "drift_hz_s": 0.0,
+          "snr": 8.27114511892453,
+          "spectral_kurtosis": 0.004431429479151782,
+          "channel_entropy": 0.9992811469448527,
+          "global_chan": 195559,
+          "dc_offset_chans": -328729,
+          "is_exact_dc_bin_artifact": false
+        }
+      ]
+    },
+    "ON2_0013": {
+      "ra_deg": 258.16867,
+      "dec_deg": 12.40379,
+      "max_snr": 313.30187806061923,
+      "n_hits_ge_10": 10,
+      "hits": [
+        {
+          "freq_mhz": 8419.542496092618,
+          "chan_idx": 607645,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 313.30187806061923,
+          "spectral_kurtosis": 0.6177599741052622,
+          "channel_entropy": 0.9391818204202891,
+          "global_chan": 660073,
+          "dc_offset_chans": 135785,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.921875,
+          "chan_idx": 471860,
+          "drift_hz_s": 0.0,
+          "snr": 49.90413951243846,
+          "spectral_kurtosis": 0.009813791740131127,
+          "channel_entropy": 0.9984294202258701,
+          "global_chan": 524288,
+          "dc_offset_chans": 0,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.56515237689,
+          "chan_idx": 599536,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 44.44326260627413,
+          "spectral_kurtosis": 0.022218743834497224,
+          "channel_entropy": 0.9966544559834473,
+          "global_chan": 651964,
+          "dc_offset_chans": 127676,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542322866619,
+          "chan_idx": 607707,
+          "drift_hz_s": 1.5,
+          "snr": 42.560412979150954,
+          "spectral_kurtosis": 0.017028798338161236,
+          "channel_entropy": 0.9974238049006242,
+          "global_chan": 660135,
+          "dc_offset_chans": 135847,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542596675456,
+          "chan_idx": 607609,
+          "drift_hz_s": -1.5,
+          "snr": 40.85047990125183,
+          "spectral_kurtosis": 0.013567399785251543,
+          "channel_entropy": 0.9978274208346766,
+          "global_chan": 660037,
+          "dc_offset_chans": 135749,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.520158320665,
+          "chan_idx": 615640,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 36.63162963887547,
+          "spectral_kurtosis": 0.031959156332266876,
+          "channel_entropy": 0.9954053794676884,
+          "global_chan": 668068,
+          "dc_offset_chans": 143780,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.519837014377,
+          "chan_idx": 615755,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 35.462500190032536,
+          "spectral_kurtosis": 0.016594392164143334,
+          "channel_entropy": 0.9974125998489082,
+          "global_chan": 668183,
+          "dc_offset_chans": 143895,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.564831070602,
+          "chan_idx": 599651,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 33.37339952258605,
+          "spectral_kurtosis": 0.02639309592319696,
+          "channel_entropy": 0.9959298309334049,
+          "global_chan": 652079,
+          "dc_offset_chans": 127791,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542068615556,
+          "chan_idx": 607798,
+          "drift_hz_s": 1.4,
+          "snr": 32.885178639433505,
+          "spectral_kurtosis": 0.010699307000128607,
+          "channel_entropy": 0.9983335583662896,
+          "global_chan": 660226,
+          "dc_offset_chans": 135938,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542733579874,
+          "chan_idx": 607560,
+          "drift_hz_s": -1.4,
+          "snr": 31.918970214249878,
+          "spectral_kurtosis": 0.013391419788437586,
+          "channel_entropy": 0.9978747939765225,
+          "global_chan": 659988,
+          "dc_offset_chans": 135700,
+          "is_exact_dc_bin_artifact": false
+        }
+      ]
+    },
+    "OFF2_0014": {
+      "ra_deg": 259.19255,
+      "dec_deg": 12.40377,
+      "max_snr": 49.243702027058106,
+      "n_hits_ge_10": 1,
+      "hits": [
+        {
+          "freq_mhz": 8419.921875,
+          "chan_idx": 471860,
+          "drift_hz_s": 0.0,
+          "snr": 49.243702027058106,
+          "spectral_kurtosis": 0.009105095750548282,
+          "channel_entropy": 0.9985266483245698,
+          "global_chan": 524288,
+          "dc_offset_chans": 0,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8420.809705741704,
+          "chan_idx": 154093,
+          "drift_hz_s": 0.0,
+          "snr": 9.438719467893952,
+          "spectral_kurtosis": 0.01197730638911576,
+          "channel_entropy": 0.9980936433396731,
+          "global_chan": 206521,
+          "dc_offset_chans": -317767,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.041554607451,
+          "chan_idx": 429025,
+          "drift_hz_s": 0.0,
+          "snr": 9.374628043100099,
+          "spectral_kurtosis": 0.0034913335744277685,
+          "channel_entropy": 0.9994556122934449,
+          "global_chan": 481453,
+          "dc_offset_chans": -42835,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.1711274907,
+          "chan_idx": 740563,
+          "drift_hz_s": 0.0,
+          "snr": 9.281632350936958,
+          "spectral_kurtosis": 0.004931167833265378,
+          "channel_entropy": 0.9992093780713537,
+          "global_chan": 792991,
+          "dc_offset_chans": 268703,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.657342299819,
+          "chan_idx": 208626,
+          "drift_hz_s": 0.0,
+          "snr": 8.963940867220952,
+          "spectral_kurtosis": 0.006127142036161715,
+          "channel_entropy": 0.9990480538348555,
+          "global_chan": 261054,
+          "dc_offset_chans": -263234,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.680040493608,
+          "chan_idx": 200502,
+          "drift_hz_s": 0.0,
+          "snr": 8.509676856879286,
+          "spectral_kurtosis": 0.010902241323393694,
+          "channel_entropy": 0.9982739188482591,
+          "global_chan": 252930,
+          "dc_offset_chans": -271358,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.653095468879,
+          "chan_idx": 210146,
+          "drift_hz_s": 0.0,
+          "snr": 8.502506322185045,
+          "spectral_kurtosis": 0.007490749872024367,
+          "channel_entropy": 0.9987846112264862,
+          "global_chan": 262574,
+          "dc_offset_chans": -261714,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8418.879948556423,
+          "chan_idx": 844780,
+          "drift_hz_s": 0.0,
+          "snr": 8.481095243657775,
+          "spectral_kurtosis": 0.015489749553746608,
+          "channel_entropy": 0.9975004998983513,
+          "global_chan": 897208,
+          "dc_offset_chans": 372920,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.191705226898,
+          "chan_idx": 375284,
+          "drift_hz_s": 0.0,
+          "snr": 8.42546519587901,
+          "spectral_kurtosis": 0.004422437850379079,
+          "channel_entropy": 0.9992877635135534,
+          "global_chan": 427712,
+          "dc_offset_chans": -96576,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.466290786862,
+          "chan_idx": 277006,
+          "drift_hz_s": 0.0,
+          "snr": 8.387966822304394,
+          "spectral_kurtosis": 0.0075554382096728965,
+          "channel_entropy": 0.9988285082644479,
+          "global_chan": 329434,
+          "dc_offset_chans": -194854,
+          "is_exact_dc_bin_artifact": false
+        }
+      ]
+    },
+    "ON3_0015": {
+      "ra_deg": 258.16865,
+      "dec_deg": 12.40378,
+      "max_snr": 477.2043577189609,
+      "n_hits_ge_10": 10,
+      "hits": [
+        {
+          "freq_mhz": 8419.542239047587,
+          "chan_idx": 607737,
+          "drift_hz_s": -0.4500000000000002,
+          "snr": 477.2043577189609,
+          "spectral_kurtosis": 0.810402853745049,
+          "channel_entropy": 0.924573957894122,
+          "global_chan": 660165,
+          "dc_offset_chans": 135877,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.921875,
+          "chan_idx": 471860,
+          "drift_hz_s": 0.0,
+          "snr": 108.34992794249396,
+          "spectral_kurtosis": 0.0007033921650084689,
+          "channel_entropy": 0.999887979340009,
+          "global_chan": 524288,
+          "dc_offset_chans": 0,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.542146846652,
+          "chan_idx": 607770,
+          "drift_hz_s": -0.10000000000000009,
+          "snr": 79.78496955415623,
+          "spectral_kurtosis": 3.4380248085208027,
+          "channel_entropy": 0.7507805988536215,
+          "global_chan": 660198,
+          "dc_offset_chans": 135910,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.541954062879,
+          "chan_idx": 607839,
+          "drift_hz_s": 0.5999999999999996,
+          "snr": 64.10006442518353,
+          "spectral_kurtosis": 0.008026493646460523,
+          "channel_entropy": 0.9987294859387541,
+          "global_chan": 660267,
+          "dc_offset_chans": 135979,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542336836457,
+          "chan_idx": 607702,
+          "drift_hz_s": -0.8,
+          "snr": 63.61661328663949,
+          "spectral_kurtosis": 0.00791522157307966,
+          "channel_entropy": 0.998781722641844,
+          "global_chan": 660130,
+          "dc_offset_chans": 135842,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.541845098138,
+          "chan_idx": 607878,
+          "drift_hz_s": 1.0,
+          "snr": 63.39004359066647,
+          "spectral_kurtosis": 0.005657521192380876,
+          "channel_entropy": 0.9990947713938997,
+          "global_chan": 660306,
+          "dc_offset_chans": 136018,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.54205185175,
+          "chan_idx": 607804,
+          "drift_hz_s": 0.25,
+          "snr": 62.808862130886425,
+          "spectral_kurtosis": 0.009927285544838313,
+          "channel_entropy": 0.998408643181729,
+          "global_chan": 660232,
+          "dc_offset_chans": 135944,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.542515650392,
+          "chan_idx": 607638,
+          "drift_hz_s": -1.45,
+          "snr": 62.62590623492032,
+          "spectral_kurtosis": 0.019040323309386705,
+          "channel_entropy": 0.9969836871513085,
+          "global_chan": 660066,
+          "dc_offset_chans": 135778,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.541750103235,
+          "chan_idx": 607912,
+          "drift_hz_s": 1.3499999999999996,
+          "snr": 61.68007460088385,
+          "spectral_kurtosis": 0.01106782669403099,
+          "channel_entropy": 0.9982885326710124,
+          "global_chan": 660340,
+          "dc_offset_chans": 136052,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.56489533186,
+          "chan_idx": 599628,
+          "drift_hz_s": -0.4500000000000002,
+          "snr": 49.77010576397558,
+          "spectral_kurtosis": 0.012908164416113902,
+          "channel_entropy": 0.9979398957578018,
+          "global_chan": 652056,
+          "dc_offset_chans": 127768,
+          "is_exact_dc_bin_artifact": false
+        }
+      ]
+    },
+    "OFF3_0016": {
+      "ra_deg": 258.16866,
+      "dec_deg": 11.40377,
+      "max_snr": 106.23149448611854,
+      "n_hits_ge_10": 3,
+      "hits": [
+        {
+          "freq_mhz": 8419.921875,
+          "chan_idx": 471860,
+          "drift_hz_s": 0.0,
+          "snr": 106.23149448611854,
+          "spectral_kurtosis": 0.0011260428783359236,
+          "channel_entropy": 0.9998204159451153,
+          "global_chan": 524288,
+          "dc_offset_chans": 0,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.922246597707,
+          "chan_idx": 471727,
+          "drift_hz_s": -1.45,
+          "snr": 10.483238136671053,
+          "spectral_kurtosis": 0.010221364728420479,
+          "channel_entropy": 0.9983567445678347,
+          "global_chan": 524155,
+          "dc_offset_chans": -133,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.92166545242,
+          "chan_idx": 471935,
+          "drift_hz_s": 1.15,
+          "snr": 10.447940836661832,
+          "spectral_kurtosis": 0.0231855329969535,
+          "channel_entropy": 0.9962632307733874,
+          "global_chan": 524363,
+          "dc_offset_chans": 75,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.922028668225,
+          "chan_idx": 471805,
+          "drift_hz_s": -0.65,
+          "snr": 9.91221021590837,
+          "spectral_kurtosis": 0.014117834874380526,
+          "channel_entropy": 0.9977950668741883,
+          "global_chan": 524233,
+          "dc_offset_chans": -55,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.922134838998,
+          "chan_idx": 471767,
+          "drift_hz_s": -1.3,
+          "snr": 9.843754082865031,
+          "spectral_kurtosis": 0.020109432214698898,
+          "channel_entropy": 0.9968911984511037,
+          "global_chan": 524195,
+          "dc_offset_chans": -93,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.92153134197,
+          "chan_idx": 471983,
+          "drift_hz_s": 1.4499999999999997,
+          "snr": 9.597490291932493,
+          "spectral_kurtosis": 0.013825508338274176,
+          "channel_entropy": 0.9977631023858407,
+          "global_chan": 524411,
+          "dc_offset_chans": 123,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.921780005097,
+          "chan_idx": 471894,
+          "drift_hz_s": 1.2999999999999998,
+          "snr": 9.367249811863196,
+          "spectral_kurtosis": 0.018390130563262434,
+          "channel_entropy": 0.9971159108459221,
+          "global_chan": 524322,
+          "dc_offset_chans": 34,
+          "is_exact_dc_bin_artifact": true
+        },
+        {
+          "freq_mhz": 8419.740596786141,
+          "chan_idx": 536742,
+          "drift_hz_s": 0.0,
+          "snr": 8.948812015726086,
+          "spectral_kurtosis": 0.0034926722280157027,
+          "channel_entropy": 0.9994372910070156,
+          "global_chan": 589170,
+          "dc_offset_chans": 64882,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8419.169875793159,
+          "chan_idx": 741011,
+          "drift_hz_s": 0.0,
+          "snr": 8.896557506370026,
+          "spectral_kurtosis": 0.004603993317690414,
+          "channel_entropy": 0.9992600365203367,
+          "global_chan": 793439,
+          "dc_offset_chans": 269151,
+          "is_exact_dc_bin_artifact": false
+        },
+        {
+          "freq_mhz": 8420.635918155313,
+          "chan_idx": 216294,
+          "drift_hz_s": 0.0,
+          "snr": 8.436346104322025,
+          "spectral_kurtosis": 0.005816802555290283,
+          "channel_entropy": 0.999069746714991,
+          "global_chan": 268722,
+          "dc_offset_chans": -255566,
+          "is_exact_dc_bin_artifact": false
+        }
+      ]
+    }
+  },
+  "conditioned_clean_all_6scans": {
+    "ON1_0011": {
+      "ra_deg": 258.16867,
+      "dec_deg": 12.40378,
+      "max_snr": 567.0622896531252,
+      "n_hits_ge_10": 10,
+      "hits": [
+        {
+          "freq_mhz": 8419.542730785906,
+          "chan_idx": 607561,
+          "drift_hz_s": -0.34999999999999987,
+          "snr": 567.0622896531252,
+          "spectral_kurtosis": 4.643308954417569,
+          "channel_entropy": 0.6810926235119844,
+          "global_chan": 659989
+        },
+        {
+          "freq_mhz": 8419.542834162712,
+          "chan_idx": 607524,
+          "drift_hz_s": -0.75,
+          "snr": 110.5637809938923,
+          "spectral_kurtosis": 0.007530178330307713,
+          "channel_entropy": 0.9988326493510582,
+          "global_chan": 659952
+        },
+        {
+          "freq_mhz": 8419.54264137894,
+          "chan_idx": 607593,
+          "drift_hz_s": 0.10000000000000009,
+          "snr": 71.79117695886548,
+          "spectral_kurtosis": 2.785358347873806,
+          "channel_entropy": 0.758408471627807,
+          "global_chan": 660021
+        },
+        {
+          "freq_mhz": 8419.54237036407,
+          "chan_idx": 607690,
+          "drift_hz_s": 0.9500000000000002,
+          "snr": 68.76610958473101,
+          "spectral_kurtosis": 0.006572501716306937,
+          "channel_entropy": 0.9989342695901603,
+          "global_chan": 660118
+        },
+        {
+          "freq_mhz": 8419.542261399329,
+          "chan_idx": 607729,
+          "drift_hz_s": 1.3499999999999996,
+          "snr": 67.41469749375702,
+          "spectral_kurtosis": 0.006541756220163197,
+          "channel_entropy": 0.9989768374268322,
+          "global_chan": 660157
+        }
+      ]
+    },
+    "OFF1_0012": {
+      "ra_deg": 258.16868,
+      "dec_deg": 13.40378,
+      "max_snr": 9.406655211985111,
+      "n_hits_ge_10": 0,
+      "hits": [
+        {
+          "freq_mhz": 8419.427331537008,
+          "chan_idx": 648864,
+          "drift_hz_s": 0.0,
+          "snr": 9.406655211985111,
+          "spectral_kurtosis": 0.007733755915138015,
+          "channel_entropy": 0.9987775904406851,
+          "global_chan": 701292
+        },
+        {
+          "freq_mhz": 8419.499753974378,
+          "chan_idx": 622943,
+          "drift_hz_s": 0.0,
+          "snr": 8.495754604181727,
+          "spectral_kurtosis": 0.013086091159442221,
+          "channel_entropy": 0.9978371396337814,
+          "global_chan": 675371
+        },
+        {
+          "freq_mhz": 8419.48983259499,
+          "chan_idx": 626494,
+          "drift_hz_s": -0.050000000000000044,
+          "snr": 8.377130189142253,
+          "spectral_kurtosis": 0.020342228503178402,
+          "channel_entropy": 0.9970046948502985,
+          "global_chan": 678922
+        },
+        {
+          "freq_mhz": 8419.034871272743,
+          "chan_idx": 789331,
+          "drift_hz_s": 0.0,
+          "snr": 7.906860738646783,
+          "spectral_kurtosis": 0.006312759930620482,
+          "channel_entropy": 0.9989562974409022,
+          "global_chan": 841759
+        },
+        {
+          "freq_mhz": 8420.871150679886,
+          "chan_idx": 132101,
+          "drift_hz_s": 0.0,
+          "snr": 7.865979868233614,
+          "spectral_kurtosis": 0.00609315578308703,
+          "channel_entropy": 0.9990175604033547,
+          "global_chan": 184529
+        }
+      ]
+    },
+    "ON2_0013": {
+      "ra_deg": 258.16867,
+      "dec_deg": 12.40379,
+      "max_snr": 312.0352961413677,
+      "n_hits_ge_10": 10,
+      "hits": [
+        {
+          "freq_mhz": 8419.542496092618,
+          "chan_idx": 607645,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 312.0352961413677,
+          "spectral_kurtosis": 0.6177600134491906,
+          "channel_entropy": 0.9391818174742458,
+          "global_chan": 660073
+        },
+        {
+          "freq_mhz": 8419.542322866619,
+          "chan_idx": 607707,
+          "drift_hz_s": 1.5,
+          "snr": 41.437334834173754,
+          "spectral_kurtosis": 0.017028796540103443,
+          "channel_entropy": 0.9974238051370313,
+          "global_chan": 660135
+        },
+        {
+          "freq_mhz": 8419.542596675456,
+          "chan_idx": 607609,
+          "drift_hz_s": -1.5,
+          "snr": 39.513850988294415,
+          "spectral_kurtosis": 0.013567400052700466,
+          "channel_entropy": 0.9978274207858836,
+          "global_chan": 660037
+        },
+        {
+          "freq_mhz": 8419.56515237689,
+          "chan_idx": 599536,
+          "drift_hz_s": -0.40000000000000013,
+          "snr": 39.10007452309458,
+          "spectral_kurtosis": 0.022218742467036173,
+          "channel_entropy": 0.9966544561838808,
+          "global_chan": 651964
+        },
+        {
+          "freq_mhz": 8419.542068615556,
+          "chan_idx": 607798,
+          "drift_hz_s": 1.4,
+          "snr": 31.843765446056885,
+          "spectral_kurtosis": 0.010699308945085143,
+          "channel_entropy": 0.9983335580780222,
+          "global_chan": 660226
+        }
+      ]
+    },
+    "OFF2_0014": {
+      "ra_deg": 259.19255,
+      "dec_deg": 12.40377,
+      "max_snr": 9.167047960015118,
+      "n_hits_ge_10": 0,
+      "hits": [
+        {
+          "freq_mhz": 8420.041554607451,
+          "chan_idx": 429025,
+          "drift_hz_s": 0.0,
+          "snr": 9.167047960015118,
+          "spectral_kurtosis": 0.0034913319921726564,
+          "channel_entropy": 0.999455612540282,
+          "global_chan": 481453
+        },
+        {
+          "freq_mhz": 8418.879948556423,
+          "chan_idx": 844780,
+          "drift_hz_s": 0.0,
+          "snr": 8.838476850313526,
+          "spectral_kurtosis": 0.01548974773276018,
+          "channel_entropy": 0.9975005001865308,
+          "global_chan": 897208
+        },
+        {
+          "freq_mhz": 8420.809705741704,
+          "chan_idx": 154093,
+          "drift_hz_s": 0.0,
+          "snr": 8.307524645252691,
+          "spectral_kurtosis": 0.011977306316584786,
+          "channel_entropy": 0.9980936433320282,
+          "global_chan": 206521
+        },
+        {
+          "freq_mhz": 8419.1711274907,
+          "chan_idx": 740563,
+          "drift_hz_s": 0.0,
+          "snr": 8.05861960463661,
+          "spectral_kurtosis": 0.004931167273536167,
+          "channel_entropy": 0.9992093781570385,
+          "global_chan": 792991
+        },
+        {
+          "freq_mhz": 8420.657342299819,
+          "chan_idx": 208626,
+          "drift_hz_s": 0.0,
+          "snr": 7.855750419531751,
+          "spectral_kurtosis": 0.006127141047916407,
+          "channel_entropy": 0.9990480539912934,
+          "global_chan": 261054
+        }
+      ]
+    },
+    "ON3_0015": {
+      "ra_deg": 258.16865,
+      "dec_deg": 12.40378,
+      "max_snr": 477.4160423301005,
+      "n_hits_ge_10": 10,
+      "hits": [
+        {
+          "freq_mhz": 8419.542239047587,
+          "chan_idx": 607737,
+          "drift_hz_s": -0.4500000000000002,
+          "snr": 477.4160423301005,
+          "spectral_kurtosis": 0.8104028149036597,
+          "channel_entropy": 0.9245739607918226,
+          "global_chan": 660165
+        },
+        {
+          "freq_mhz": 8419.542146846652,
+          "chan_idx": 607770,
+          "drift_hz_s": -0.10000000000000009,
+          "snr": 78.48646691201029,
+          "spectral_kurtosis": 3.4380246641796206,
+          "channel_entropy": 0.7507806069861199,
+          "global_chan": 660198
+        },
+        {
+          "freq_mhz": 8419.541954062879,
+          "chan_idx": 607839,
+          "drift_hz_s": 0.5999999999999996,
+          "snr": 62.70083826256655,
+          "spectral_kurtosis": 0.0080264919176854,
+          "channel_entropy": 0.9987294862051737,
+          "global_chan": 660267
+        },
+        {
+          "freq_mhz": 8419.541845098138,
+          "chan_idx": 607878,
+          "drift_hz_s": 1.0,
+          "snr": 62.26078453504421,
+          "spectral_kurtosis": 0.005657520009599374,
+          "channel_entropy": 0.9990947715871676,
+          "global_chan": 660306
+        },
+        {
+          "freq_mhz": 8419.542336836457,
+          "chan_idx": 607702,
+          "drift_hz_s": -0.8,
+          "snr": 61.98215635570264,
+          "spectral_kurtosis": 0.007915223187783852,
+          "channel_entropy": 0.9987817224193024,
+          "global_chan": 660130
+        }
+      ]
+    },
+    "OFF3_0016": {
+      "ra_deg": 258.16866,
+      "dec_deg": 11.40377,
+      "max_snr": 9.104632365680484,
+      "n_hits_ge_10": 0,
+      "hits": [
+        {
+          "freq_mhz": 8418.84176619351,
+          "chan_idx": 858446,
+          "drift_hz_s": 0.0,
+          "snr": 9.104632365680484,
+          "spectral_kurtosis": 0.006197380493851116,
+          "channel_entropy": 0.9990361167762387,
+          "global_chan": 910874
+        },
+        {
+          "freq_mhz": 8419.90203782916,
+          "chan_idx": 478960,
+          "drift_hz_s": 0.0,
+          "snr": 8.210949907873358,
+          "spectral_kurtosis": 0.005029203093747311,
+          "channel_entropy": 0.9992085283738646,
+          "global_chan": 531388
+        },
+        {
+          "freq_mhz": 8419.169875793159,
+          "chan_idx": 741011,
+          "drift_hz_s": 0.0,
+          "snr": 7.920968337491599,
+          "spectral_kurtosis": 0.004603994024556682,
+          "channel_entropy": 0.9992600364118792,
+          "global_chan": 793439
+        },
+        {
+          "freq_mhz": 8418.640153482556,
+          "chan_idx": 930606,
+          "drift_hz_s": 0.0,
+          "snr": 7.777153367134905,
+          "spectral_kurtosis": 0.005411964472936385,
+          "channel_entropy": 0.9991383278030151,
+          "global_chan": 983034
+        },
+        {
+          "freq_mhz": 8419.740596786141,
+          "chan_idx": 536742,
+          "drift_hz_s": 0.0,
+          "snr": 7.67826550917795,
+          "spectral_kurtosis": 0.0034926726910871953,
+          "channel_entropy": 0.9994372909381408,
+          "global_chan": 589170
+        }
+      ]
+    }
+  }
+}

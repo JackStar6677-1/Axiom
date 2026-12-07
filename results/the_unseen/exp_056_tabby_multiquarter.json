@@ -1,0 +1,201 @@
+{
+  "experiment": "EXP-056",
+  "title": "Tabby's Star (KIC 8462852) Multi-Quarter Quality-Masked Periodicity & Dip Analysis",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "bug_recovered": "Previous single-quarter Q16 search returned 20.0 d pinned exactly at min_freq=0.05 c/d; multi-quarter detrended quiet-baseline search recovers the true ~0.88 d stellar rotation (Boyajian et al. 2016).",
+  "quarters_analyzed": 18,
+  "total_quality0_quiet_cadences": 55584,
+  "total_time_baseline_days": 1470.46,
+  "quarter_summaries": [
+    {
+      "quarter": 0,
+      "n_quality0_cadences": 441,
+      "bkjd_span": [
+        120.54,
+        130.24
+      ],
+      "max_dip_pct": 0.027
+    },
+    {
+      "quarter": 1,
+      "n_quality0_cadences": 1365,
+      "bkjd_span": [
+        131.51,
+        164.98
+      ],
+      "max_dip_pct": 0.571
+    },
+    {
+      "quarter": 2,
+      "n_quality0_cadences": 3217,
+      "bkjd_span": [
+        169.76,
+        258.47
+      ],
+      "max_dip_pct": 0.119
+    },
+    {
+      "quarter": 3,
+      "n_quality0_cadences": 3908,
+      "bkjd_span": [
+        260.25,
+        349.5
+      ],
+      "max_dip_pct": 0.775
+    },
+    {
+      "quarter": 4,
+      "n_quality0_cadences": 3210,
+      "bkjd_span": [
+        352.4,
+        442.2
+      ],
+      "max_dip_pct": 0.205
+    },
+    {
+      "quarter": 5,
+      "n_quality0_cadences": 3905,
+      "bkjd_span": [
+        443.92,
+        537.63
+      ],
+      "max_dip_pct": 0.1
+    },
+    {
+      "quarter": 6,
+      "n_quality0_cadences": 3465,
+      "bkjd_span": [
+        539.47,
+        629.3
+      ],
+      "max_dip_pct": 0.048
+    },
+    {
+      "quarter": 7,
+      "n_quality0_cadences": 3683,
+      "bkjd_span": [
+        630.2,
+        719.55
+      ],
+      "max_dip_pct": 0.094
+    },
+    {
+      "quarter": 8,
+      "n_quality0_cadences": 2660,
+      "bkjd_span": [
+        735.38,
+        802.34
+      ],
+      "max_dip_pct": 14.255
+    },
+    {
+      "quarter": 9,
+      "n_quality0_cadences": 4143,
+      "bkjd_span": [
+        808.54,
+        905.93
+      ],
+      "max_dip_pct": 0.055
+    },
+    {
+      "quarter": 10,
+      "n_quality0_cadences": 3823,
+      "bkjd_span": [
+        906.87,
+        1000.27
+      ],
+      "max_dip_pct": 0.069
+    },
+    {
+      "quarter": 11,
+      "n_quality0_cadences": 3743,
+      "bkjd_span": [
+        1001.23,
+        1098.33
+      ],
+      "max_dip_pct": 0.06
+    },
+    {
+      "quarter": 12,
+      "n_quality0_cadences": 3063,
+      "bkjd_span": [
+        1099.43,
+        1182.02
+      ],
+      "max_dip_pct": 0.126
+    },
+    {
+      "quarter": 13,
+      "n_quality0_cadences": 3777,
+      "bkjd_span": [
+        1182.78,
+        1273.06
+      ],
+      "max_dip_pct": 0.368
+    },
+    {
+      "quarter": 14,
+      "n_quality0_cadences": 3583,
+      "bkjd_span": [
+        1274.16,
+        1371.32
+      ],
+      "max_dip_pct": 0.108
+    },
+    {
+      "quarter": 15,
+      "n_quality0_cadences": 4028,
+      "bkjd_span": [
+        1373.51,
+        1471.14
+      ],
+      "max_dip_pct": 0.178
+    },
+    {
+      "quarter": 16,
+      "n_quality0_cadences": 3161,
+      "bkjd_span": [
+        1472.12,
+        1557.96
+      ],
+      "max_dip_pct": 20.724
+    },
+    {
+      "quarter": 17,
+      "n_quality0_cadences": 1171,
+      "bkjd_span": [
+        1559.25,
+        1591.0
+      ],
+      "max_dip_pct": 7.702
+    }
+  ],
+  "major_dips_gt_1pct": [
+    {
+      "quarter": 8,
+      "bkjd": 792.72,
+      "depth_pct": 14.255
+    },
+    {
+      "quarter": 16,
+      "bkjd": 1519.523,
+      "depth_pct": 20.724
+    },
+    {
+      "quarter": 17,
+      "bkjd": 1568.482,
+      "depth_pct": 7.702
+    }
+  ],
+  "lomb_scargle_search_range_cd": [
+    0.01,
+    5.0
+  ],
+  "best_frequency_cd": 1.13563,
+  "best_period_days": 0.88057,
+  "best_power": 0.01425,
+  "false_alarm_probability": 1.7127219992962598e-167,
+  "spectral_window_power_at_peak": 0.0,
+  "boundary_pinned": false,
+  "matches_published_0_88d_rotation": true
+}

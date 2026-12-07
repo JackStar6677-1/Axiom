@@ -6,10 +6,10 @@
 
 [![CI](https://github.com/JackStar6677-1/Axiom/actions/workflows/ci.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/actions/workflows/ci.yml)
 [![Release Binaries](https://github.com/JackStar6677-1/Axiom/actions/workflows/release.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/releases)
-[![Version](https://img.shields.io/badge/version-v0.3.0%20EVENT%20HORIZON-0ea5e9?style=flat-square)](PROGRESS.md)
+[![Version](https://img.shields.io/badge/version-v0.4.0%20THE%20UNSEEN-0ea5e9?style=flat-square)](PROGRESS.md)
 [![Rust](https://img.shields.io/badge/Rust-axiom__core%20(7%2F7)-ea580c?style=flat-square&logo=rust&logoColor=white)](rust/Cargo.toml)
-[![Python](https://img.shields.io/badge/Python-3.12%2B%20(29%2F29)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
-[![Invariants](https://img.shields.io/badge/invariants-27%2F27%20verified-10b981?style=flat-square)](VALIDATION.md)
+[![Python](https://img.shields.io/badge/Python-3.12%2B%20(42%2F42)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Invariants](https://img.shields.io/badge/invariants-28%2F28%20verified-10b981?style=flat-square)](VALIDATION.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-475569?style=flat-square)](LICENSE)
 
 <p>
@@ -55,7 +55,8 @@
 | **Space Optical Photometry** | **`2,060.18 hours`** (`85.84 days`, `3,161` cadences) | Real NASA MAST Kepler Q16 FITS (`KIC 8462852` / Tabby's Star) |
 | **Gravitational-Wave Events** | **`4` real GWOSC mergers** (`11` HDF5 streams) | `GW150914`, `GW170814`, `GW170817`, `GW190521` (`352` detector-s) |
 | **Space Weather & Exoplanets** | **`168 h` GOES-18/Kp + `51.3 h` RTSW + `501` planets** | NOAA SWPC live feeds + NASA Exoplanet Archive TAP (`400` transit spectra) |
-| **Automated CI Verification** | **`7/7` Rust + `26/26` Pytest + `26/26` Invariants** | Verified on clean Ubuntu & Windows GitHub Actions runners |
+| **Phase IV: THE UNSEEN (`EXP-053`..`064`)** | **`116` new real obs across `5` instruments + `6,476` exoplanets** | GBT, Parkes, TESS, Kepler, LIGO/Virgo · `12/12` adversarial refutation PASS |
+| **Automated CI Verification** | **`7/7` Rust + `42/42` Pytest + `28/28` Invariants** | Verified on clean Ubuntu & Windows GitHub Actions runners |
 | **AXIOM Auditory Lab** | **`13` signals · `136` audio files (`65 WAV` + `71 MP3`)** | 5 processing variants + spectrograms + `GUIA_DE_ESCUCHA.docx` + WebAudio UI |
 | **Code & Knowledge Graph** | **`1,063` nodes · `2,155` edges · `95` communities** | [graphify-out/GRAPH_REPORT.md](graphify-out/GRAPH_REPORT.md) |
 

@@ -155,6 +155,18 @@ def cmd_audit() -> int:
             if not g_ok:
                 all_ok = False
     if all_ok:
+        u64_path = results_dir / "the_unseen" / "exp_064_adversarial_refutation.json"
+        if u64_path.exists():
+            u64 = json.loads(u64_path.read_text(encoding="utf-8"))
+            u_ok = bool(u64.get("all_passed")) and int(u64.get("total_new_independent_observations", 0)) >= 100
+            print(
+                f"[{'PASS' if u_ok else 'FAIL'}] Phase IV THE UNSEEN (EXP-053..064): "
+                f"{u64.get('checks_passed')}/{u64.get('checks_total')} checks, "
+                f"{u64.get('total_new_independent_observations')} new real sky obs across {u64.get('instruments_observed')}"
+            )
+            if not u_ok:
+                all_ok = False
+    if all_ok:
         print("ALL SCIENTIFIC & MATHEMATICAL INVARIANTS VERIFIED")
         return 0
     print("AUDIT FAILED")

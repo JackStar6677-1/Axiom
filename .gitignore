@@ -44,3 +44,7 @@ build/
 # OS / IDE
 .DS_Store
 Thumbs.db
+
+# Phase IV intermediate waveform/cutout arrays (JSON checkpoints & PNG figures remain tracked)
+results/the_unseen/*.npz
+

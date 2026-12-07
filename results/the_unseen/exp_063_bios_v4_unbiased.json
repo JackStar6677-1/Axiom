@@ -1,0 +1,37 @@
+{
+  "experiment": "EXP-063",
+  "title": "AXIOM Bios v4: Unbiased Photochemical ODE Simulator & OOD Biosignature Audit",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_COMPUTATIONAL_ASTROBIOLOGY",
+  "n_worlds": 240,
+  "n_biotic": 120,
+  "n_abiotic": 120,
+  "covariate_balance_ks_audit": {
+    "F_UV_ks_p": 0.8904,
+    "V_volc_ks_p": 0.9538,
+    "T_surf_ks_p": 0.8904,
+    "redox_ks_p": 0.6967
+  },
+  "env_covariate_only_leakage_auc": 0.4252,
+  "zero_covariate_leakage_verified": true,
+  "in_distribution_5fold_cv": {
+    "logistic_roc_auc": 0.9987,
+    "random_forest_roc_auc": 0.9898,
+    "random_forest_pr_auc": 0.9939
+  },
+  "strict_ood_evaluation": {
+    "n_train": 125,
+    "n_test_ood": 115,
+    "ood_condition": "Train on solar-like UV (F_UV < 3.0) excluding double-mimics; test on high-UV M-dwarfs (F_UV >= 3.0) + all unseen double O2+CH4 abiotic mimics",
+    "thermodynamic_gibbs_proxy_auc": 0.8859,
+    "logistic_ood_roc_auc": 0.9888,
+    "random_forest_ood_roc_auc": 0.9622,
+    "random_forest_ood_ci95": [
+      0.9256,
+      0.9882
+    ],
+    "false_positive_rate_on_double_o2_ch4_mimics": 0.05,
+    "recall_on_cryptic_low_flux_biospheres": 0.8462
+  },
+  "honest_scientific_interpretation": "With identical environmental priors and hard abiotic O2+CH4 mimics, OOD performance drops realistically below trivial 1.00 saturation; abiotic double-mimics and cryptic low-flux biospheres remain genuine observational degeneracy regimes where CO anti-biosignature and N2O context become decisive."
+}
