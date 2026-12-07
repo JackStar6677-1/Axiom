@@ -1,0 +1,55 @@
+{
+  "nasa_pscomppars_count": 501,
+  "nasa_transitspec_count": 400,
+  "k2_18_b_record": {
+    "pl_name": "K2-18 b",
+    "hostname": "K2-18",
+    "pl_rade": 2.37,
+    "pl_bmasse": 8.92,
+    "pl_dens": 4.11,
+    "pl_eqt": 284.0,
+    "pl_insol": 1.005,
+    "pl_orbper": 32.939623,
+    "st_teff": 3457.0,
+    "st_rad": 0.411,
+    "st_mass": 0.359,
+    "sy_dist": 38.0266,
+    "tran_flag": 1
+  },
+  "observer_comparison": {
+    "n_worlds": 160,
+    "abiotic_threshold": 0.0010167847937323398,
+    "earth_centric_observer": {
+      "roc_auc": 0.953125,
+      "accuracy": 0.6875,
+      "false_positive_rate": 0.0,
+      "modern_earth_oxic_recall": 1.0,
+      "archean_anoxic_recall": 0.0,
+      "cryo_alien_recall": 0.0
+    },
+    "anaerobe_alien_observer": {
+      "roc_auc": 0.26203125000000005,
+      "accuracy": 0.4625,
+      "false_positive_rate": 0.3875,
+      "modern_earth_oxic_recall": 0.0,
+      "archean_anoxic_recall": 0.0,
+      "cryo_alien_recall": 1.0
+    },
+    "axiom_agnostic_observer": {
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "modern_earth_oxic_recall": 1.0,
+      "archean_anoxic_recall": 1.0,
+      "cryo_alien_recall": 1.0
+    }
+  },
+  "gray_scott_morphogenesis": {
+    "grid_size": 64,
+    "steps": 400,
+    "gray_scott_spatial_entropy_bits": 1.1500166492153916,
+    "pure_diffusion_spatial_entropy_bits": 0.12190842569913288,
+    "gray_scott_std": 0.0876315003971161,
+    "pure_diffusion_std": 0.00751924323161793
+  }
+}

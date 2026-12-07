@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "axiom-framework"
+version = "0.1.0"
+description = "PROJECT AXIOM: Computational Research of Information, Hidden Interactions, and Spacetime"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "h5py>=3.12",
+    "hdf5plugin>=5.0",
+    "zarr>=2.18",
+    "pyarrow>=18.0",
+    "scikit-learn>=1.5",
+    "astropy>=6.1",
+    "matplotlib>=3.9",
+    "pytest>=8.3",
+]
+
+[project.scripts]
+axiom = "axiom.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/axiom"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["python"]

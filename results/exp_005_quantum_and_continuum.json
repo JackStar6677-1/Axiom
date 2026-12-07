@@ -1,0 +1,209 @@
+{
+  "quantum_double_slit": [
+    {
+      "gamma_dephasing": 0.0,
+      "visibility_V": 1.0000000000000002,
+      "distinguishability_D": 0.0,
+      "V2_plus_D2": 1.0000000000000004,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.0,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 0.1,
+      "visibility_V": 0.9048374180359599,
+      "distinguishability_D": 0.4257572629116479,
+      "V2_plus_D2": 1.0000000000000004,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.047581290982020186,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 0.25,
+      "visibility_V": 0.778800783071405,
+      "distinguishability_D": 0.6272713450233214,
+      "V2_plus_D2": 1.0000000000000004,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.11059960846429759,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 0.5,
+      "visibility_V": 0.6065306597126334,
+      "distinguishability_D": 0.7950600976206502,
+      "V2_plus_D2": 1.0000000000000002,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.19673467014368334,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 1.0,
+      "visibility_V": 0.3678794411714423,
+      "distinguishability_D": 0.9298734950321939,
+      "V2_plus_D2": 1.0,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.31606027941427894,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 2.0,
+      "visibility_V": 0.13533528323661273,
+      "distinguishability_D": 0.9907998592608226,
+      "V2_plus_D2": 1.0,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.43233235838169376,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 4.0,
+      "visibility_V": 0.018315638888734168,
+      "distinguishability_D": 0.9998322546167919,
+      "V2_plus_D2": 1.0,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.490842180555633,
+      "trace_error": 2.220446049250313e-16
+    },
+    {
+      "gamma_dephasing": 8.0,
+      "visibility_V": 0.0003354626279025119,
+      "distinguishability_D": 0.9999999437324111,
+      "V2_plus_D2": 1.0,
+      "d_bias_static": 0.0,
+      "audit_valid": true,
+      "min_eigenvalue": 0.4998322686860489,
+      "trace_error": 2.220446049250313e-16
+    }
+  ],
+  "quantum_dark_photon": {
+    "epsilon": 0.001,
+    "p_dark_at_wall": 9.193935494757025e-07,
+    "max_p_regenerated": 3.677476323909968e-12,
+    "max_relative_error_vs_analytic": 3.999989999458122e-06
+  },
+  "quantum_gjw_channel": [
+    {
+      "n_qubits": 8,
+      "g_coupling": -1.2,
+      "s_ref_bits": 1.0000000000000002,
+      "s_rout_bits": 0.9618379977673734,
+      "s_joint_bits": 1.9480192656796294,
+      "quantum_mutual_info_bits": 0.013818732087744312
+    },
+    {
+      "n_qubits": 8,
+      "g_coupling": -0.6,
+      "s_ref_bits": 1.0,
+      "s_rout_bits": 0.8752262097295886,
+      "s_joint_bits": 1.8507424809291901,
+      "quantum_mutual_info_bits": 0.024483728800398508
+    },
+    {
+      "n_qubits": 8,
+      "g_coupling": 0.0,
+      "s_ref_bits": 1.0000000000000004,
+      "s_rout_bits": 0.7656445040482939,
+      "s_joint_bits": 1.7656445040482929,
+      "quantum_mutual_info_bits": 1.3322676295501878e-15
+    },
+    {
+      "n_qubits": 8,
+      "g_coupling": 0.6,
+      "s_ref_bits": 1.0000000000000002,
+      "s_rout_bits": 0.8691442380277892,
+      "s_joint_bits": 1.8510176493380213,
+      "quantum_mutual_info_bits": 0.01812658868976813
+    },
+    {
+      "n_qubits": 8,
+      "g_coupling": 1.2,
+      "s_ref_bits": 1.0000000000000002,
+      "s_rout_bits": 0.9746279144036679,
+      "s_joint_bits": 1.9519478311131386,
+      "quantum_mutual_info_bits": 0.022680083290529618
+    }
+  ],
+  "genesis": {
+    "cfl_number": 0.19999999999999998,
+    "cfl_valid": true,
+    "max_relative_energy_drift": 2.4516322199869004e-08,
+    "light_cone_leakage": 4.589605163201418e-09,
+    "max_group_speed_measured": 0.9613112590306049,
+    "omega_measured_rad_s": 2.0943951023931953,
+    "omega_theory_rad_s": 2.0615528128088303,
+    "dispersion_rel_error": 0.015930850463936413
+  },
+  "continuum": {
+    "schwarzschild_curve": [
+      {
+        "impact_parameter_rs": 30.0,
+        "deflection_rad": 0.07015166884148405,
+        "analytical_gr_deflection_rad": 0.06993915901415604,
+        "relative_deflection_error": 0.003038495605659173,
+        "max_null_invariant_drift": 2.2028824320230456e-09
+      },
+      {
+        "impact_parameter_rs": 45.0,
+        "deflection_rad": 0.04596087186334419,
+        "analytical_gr_deflection_rad": 0.04589888548777305,
+        "relative_deflection_error": 0.0013504984905929611,
+        "max_null_invariant_drift": 4.212484805421468e-10
+      },
+      {
+        "impact_parameter_rs": 60.0,
+        "deflection_rad": 0.0341781965647443,
+        "analytical_gr_deflection_rad": 0.03415145642020567,
+        "relative_deflection_error": 0.000782986945259752,
+        "max_null_invariant_drift": 1.31022526161928e-10
+      },
+      {
+        "impact_parameter_rs": 80.0,
+        "deflection_rad": 0.025474666800764822,
+        "analytical_gr_deflection_rad": 0.025460194236365693,
+        "relative_deflection_error": 0.0005684388840387532,
+        "max_null_invariant_drift": 4.13054035419691e-11
+      },
+      {
+        "impact_parameter_rs": 100.0,
+        "deflection_rad": 0.020303017423310088,
+        "analytical_gr_deflection_rad": 0.020294524311274043,
+        "relative_deflection_error": 0.0004184927868118253,
+        "max_null_invariant_drift": 1.7024270881904613e-11
+      },
+      {
+        "impact_parameter_rs": 140.0,
+        "deflection_rad": 0.01444014918673453,
+        "analytical_gr_deflection_rad": 0.014435981791466348,
+        "relative_deflection_error": 0.00028868111143265905,
+        "max_null_invariant_drift": 4.46931380793103e-12
+      },
+      {
+        "impact_parameter_rs": 200.0,
+        "deflection_rad": 0.01007585025160962,
+        "analytical_gr_deflection_rad": 0.010073631077818512,
+        "relative_deflection_error": 0.00022029532091900843,
+        "max_null_invariant_drift": 1.0580425424677742e-12
+      }
+    ],
+    "max_schwarzschild_rel_error": 0.003038495605659173,
+    "max_null_invariant_drift": 2.2028824320230456e-09,
+    "morris_thorne_audit": {
+      "deflection_rad": 0.0,
+      "analytical_gr_deflection_rad": 0.0,
+      "relative_deflection_error": 0.0,
+      "max_null_invariant_drift": 0.0,
+      "coord_traversal_time": 20.01000000000033,
+      "proper_radial_distance": 20.0,
+      "max_local_tetrad_speed": 1.0,
+      "nec_min_value": -0.07957747154594767,
+      "nec_violated": true,
+      "requires_exotic_stress_energy": true
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "datasets": {
+    "voyager1_gbt_2020": {
+      "key": "voyager1_gbt_2020",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0000.h5",
+      "local_path": "data/raw/voyager1_gbt_2020.h5",
+      "size_bytes": 49768391,
+      "sha256": "a4f9d9da015b4d45054ef91a1d95dc27138e495d887f595970c13828a76c9412",
+      "downloaded_utc": "2026-12-07T13:12:41.374963+00:00",
+      "cached": true
+    },
+    "nasa_exoplanets_pscomppars": {
+      "key": "nasa_exoplanets_pscomppars",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+top+500+pl_name,hostname,pl_rade,pl_bmasse,pl_dens,pl_eqt,pl_insol,pl_orbper,st_teff,st_rad,st_mass,sy_dist,tran_flag+from+pscomppars+where+pl_eqt+is+not+null+and+pl_rade+is+not+null&format=json",
+      "local_path": "data/raw/nasa_pscomppars.json",
+      "size_bytes": 146791,
+      "sha256": "eef7ee7206a03b62e5a13a988bef3bdd7bf415a4b0052c46e88c8e6dbb09cc60",
+      "downloaded_utc": "2026-12-07T13:12:41.389284+00:00",
+      "cached": true
+    },
+    "nasa_exoplanets_k218b": {
+      "key": "nasa_exoplanets_k218b",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name,hostname,pl_rade,pl_bmasse,pl_dens,pl_eqt,pl_insol,pl_orbper,st_teff,st_rad,st_mass,sy_dist,tran_flag+from+pscomppars+where+pl_name=%27K2-18+b%27&format=json",
+      "local_path": "data/raw/nasa_k218b.json",
+      "size_bytes": 285,
+      "sha256": "fff7725019f26f8b20766f30de35c9c98b3dc418e4a2b48e70762164dbb2e365",
+      "downloaded_utc": "2026-12-07T13:12:41.399141+00:00",
+      "cached": true
+    },
+    "nasa_exoplanets_transitspec": {
+      "key": "nasa_exoplanets_transitspec",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+top+400+*+from+transitspec+where+plntransdep+is+not+null&format=json",
+      "local_path": "data/raw/nasa_transitspec.json",
+      "size_bytes": 340236,
+      "sha256": "b0d7737e4def60d72b7f25790a2c57e965aade8cb3640ee2d5971e4d813ef972",
+      "downloaded_utc": "2026-12-07T13:12:41.411916+00:00",
+      "cached": true
+    },
+    "ligo_gw150914_h1": {
+      "key": "ligo_gw150914_h1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+      "local_path": "data/raw/H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+      "size_bytes": 1040781,
+      "sha256": "c5ea87beced5094b56b4d694f3a36e6d59f74d3a46e546b980a6a199d1f252a9",
+      "downloaded_utc": "2026-12-07T13:12:41.445249+00:00",
+      "cached": true
+    },
+    "ligo_gw150914_l1": {
+      "key": "ligo_gw150914_l1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+      "local_path": "data/raw/L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+      "size_bytes": 1007262,
+      "sha256": "9d65bde82f7ec035bea4c02228bce4acb3dcaae774c047edce71ef2ad64f1cc4",
+      "downloaded_utc": "2026-12-07T13:12:41.461594+00:00",
+      "cached": true
+    },
+    "lofar_road_zenodo_meta": {
+      "key": "lofar_road_zenodo_meta",
+      "url": "https://zenodo.org/api/records/8028045",
+      "local_path": "data/raw/lofar_road_zenodo.json",
+      "size_bytes": 4403,
+      "sha256": "f87c9be49ee3d25a10e5c8dfa6dfa9ea11b22bdee8b1855d299355a7c6a8f2f8",
+      "downloaded_utc": "2026-12-07T13:12:41.475053+00:00",
+      "cached": true
+    }
+  }
+}

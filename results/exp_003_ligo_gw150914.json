@@ -1,0 +1,10 @@
+{
+  "gps_start": 1126259447.0,
+  "sample_rate_hz": 4096.0,
+  "h1_peak_whitened_sigma": 1.0267066053633236,
+  "l1_peak_whitened_sigma": 0.8128803104602275,
+  "lag_ms": 7.32421875,
+  "h1_l1_cross_corr_peak": 0.47049670691060314,
+  "ligo_chord_light_travel_ms": 10.01,
+  "causal_light_cone_satisfied": true
+}

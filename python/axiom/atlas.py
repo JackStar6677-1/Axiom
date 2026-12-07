@@ -1,0 +1,281 @@
+"""AXIOM Atlas: Streaming open-science dataset ingestion, SHA-256 provenance, and HDF5/Parquet slicing."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+import h5py
+import hdf5plugin  # noqa: F401 - registers Bitshuffle/LZ4 filters for Breakthrough Listen HDF5
+import numpy as np
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+from axiom.bridge import find_repo_root
+
+USER_AGENT = "AXIOM-Scientific-Atlas/0.1"
+
+VOYAGER1_GBT_URL = (
+    "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/"
+    "single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0000.h5"
+)
+NASA_PSCOMPPARS_URL = (
+    "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?"
+    "query=select+top+500+pl_name,hostname,pl_rade,pl_bmasse,pl_dens,pl_eqt,"
+    "pl_insol,pl_orbper,st_teff,st_rad,st_mass,sy_dist,tran_flag+"
+    "from+pscomppars+where+pl_eqt+is+not+null+and+pl_rade+is+not+null&format=json"
+)
+NASA_K218B_URL = (
+    "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?"
+    "query=select+pl_name,hostname,pl_rade,pl_bmasse,pl_dens,pl_eqt,"
+    "pl_insol,pl_orbper,st_teff,st_rad,st_mass,sy_dist,tran_flag+"
+    "from+pscomppars+where+pl_name=%27K2-18+b%27&format=json"
+)
+NASA_TRANSITSPEC_URL = (
+    "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?"
+    "query=select+top+400+*+from+transitspec+where+plntransdep+is+not+null&format=json"
+)
+LIGO_GW150914_H1_URL = (
+    "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/"
+    "H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5"
+)
+LIGO_GW150914_L1_URL = (
+    "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/"
+    "L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5"
+)
+LOFAR_ROAD_ZENODO_URL = "https://zenodo.org/api/records/8028045"
+
+
+def data_dir() -> Path:
+    return find_repo_root() / "data"
+
+
+def manifest_path() -> Path:
+    return data_dir() / "manifest.json"
+
+
+def _load_manifest() -> dict[str, Any]:
+    mp = manifest_path()
+    if mp.exists():
+        return json.loads(mp.read_text(encoding="utf-8"))
+    return {"datasets": {}}
+
+
+def _save_manifest(manifest: dict[str, Any]) -> None:
+    mp = manifest_path()
+    mp.parent.mkdir(parents=True, exist_ok=True)
+    mp.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
+
+def compute_sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        while chunk := f.read(1024 * 1024):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _current_raw_cache_mb(raw_dir: Path) -> float:
+    if not raw_dir.exists():
+        return 0.0
+    total = sum(p.stat().st_size for p in raw_dir.iterdir() if p.is_file())
+    return total / (1024.0 * 1024.0)
+
+
+def stream_download(
+    url: str,
+    dest: Path,
+    dataset_key: str,
+    max_single_file_mb: float = 100.0,
+    max_total_cache_mb: float = 250.0,
+) -> dict[str, Any]:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest.exists() and dest.stat().st_size > 0:
+        sha = compute_sha256(dest)
+        entry = {
+            "key": dataset_key,
+            "url": url,
+            "local_path": str(dest.relative_to(find_repo_root())).replace("\\", "/"),
+            "size_bytes": dest.stat().st_size,
+            "sha256": sha,
+            "downloaded_utc": datetime.now(timezone.utc).isoformat(),
+            "cached": True,
+        }
+        m = _load_manifest()
+        m["datasets"][dataset_key] = entry
+        _save_manifest(m)
+        return entry
+
+    if _current_raw_cache_mb(dest.parent) > max_total_cache_mb:
+        raise RuntimeError(f"Raw cache exceeds budget of {max_total_cache_mb} MB")
+
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    tmp_dest = dest.with_suffix(dest.suffix + ".part")
+    h = hashlib.sha256()
+    total_bytes = 0
+    max_bytes = int(max_single_file_mb * 1024 * 1024)
+
+    with urllib.request.urlopen(req, timeout=60) as resp, tmp_dest.open("wb") as out:
+        while chunk := resp.read(1024 * 1024):
+            total_bytes += len(chunk)
+            if total_bytes > max_bytes:
+                tmp_dest.unlink(missing_ok=True)
+                raise RuntimeError(f"Download {url} exceeded {max_single_file_mb} MB budget")
+            out.write(chunk)
+            h.update(chunk)
+
+    tmp_dest.replace(dest)
+    entry = {
+        "key": dataset_key,
+        "url": url,
+        "local_path": str(dest.relative_to(find_repo_root())).replace("\\", "/"),
+        "size_bytes": total_bytes,
+        "sha256": h.hexdigest(),
+        "downloaded_utc": datetime.now(timezone.utc).isoformat(),
+        "cached": False,
+    }
+    m = _load_manifest()
+    m["datasets"][dataset_key] = entry
+    _save_manifest(m)
+    return entry
+
+
+def fetch_voyager1_gbt() -> Path:
+    dest = data_dir() / "raw" / "voyager1_gbt_2020.h5"
+    stream_download(VOYAGER1_GBT_URL, dest, "voyager1_gbt_2020", max_single_file_mb=80.0)
+    return dest
+
+
+def load_gbt_waterfall_slice(
+    h5_path: Path | None = None,
+    freq_min_mhz: float | None = None,
+    freq_max_mhz: float | None = None,
+) -> tuple[np.ndarray, dict[str, Any]]:
+    path = h5_path or (data_dir() / "raw" / "voyager1_gbt_2020.h5")
+    with h5py.File(path, "r") as f:
+        dset = f["data"]
+        attrs = dict(dset.attrs)
+        fch1 = float(attrs["fch1"])
+        foff = float(attrs["foff"])
+        tsamp = float(attrs["tsamp"])
+        tstart = float(attrs["tstart"])
+        source_name = attrs.get("source_name", b"VOYAGER-1")
+        if isinstance(source_name, bytes):
+            source_name = source_name.decode("utf-8", errors="replace")
+
+        n_time, n_pol, n_freq = dset.shape
+        if freq_min_mhz is not None and freq_max_mhz is not None:
+            ch_a = int(round((freq_min_mhz - fch1) / foff))
+            ch_b = int(round((freq_max_mhz - fch1) / foff))
+            lo = max(0, min(ch_a, ch_b))
+            hi = min(n_freq, max(ch_a, ch_b) + 1)
+        else:
+            lo, hi = 0, n_freq
+
+        data_slice = np.asarray(dset[:, 0, lo:hi], dtype=np.float32)
+        slice_fch1 = fch1 + lo * foff
+
+    meta = {
+        "source_name": str(source_name),
+        "fch1_mhz": float(slice_fch1),
+        "foff_mhz": float(foff),
+        "tsamp_sec": float(tsamp),
+        "tstart_mjd": float(tstart),
+        "n_time": int(data_slice.shape[0]),
+        "n_freq": int(data_slice.shape[1]),
+        "global_n_freq": int(n_freq),
+        "chan_offset": int(lo),
+    }
+    return data_slice, meta
+
+
+def fetch_nasa_exoplanets() -> tuple[Path, Path]:
+    raw_dir = data_dir() / "raw"
+    proc_dir = data_dir() / "processed"
+    proc_dir.mkdir(parents=True, exist_ok=True)
+
+    ps_json = raw_dir / "nasa_pscomppars.json"
+    k2_json = raw_dir / "nasa_k218b.json"
+    tr_json = raw_dir / "nasa_transitspec.json"
+
+    stream_download(NASA_PSCOMPPARS_URL, ps_json, "nasa_exoplanets_pscomppars")
+    stream_download(NASA_K218B_URL, k2_json, "nasa_exoplanets_k218b")
+    stream_download(NASA_TRANSITSPEC_URL, tr_json, "nasa_exoplanets_transitspec")
+
+    ps_rows = json.loads(ps_json.read_text(encoding="utf-8"))
+    k2_rows = json.loads(k2_json.read_text(encoding="utf-8"))
+    seen = {r.get("pl_name") for r in ps_rows}
+    for r in k2_rows:
+        if r.get("pl_name") not in seen:
+            ps_rows.append(r)
+
+    ps_parquet = proc_dir / "nasa_exoplanets.parquet"
+    pq.write_table(pa.Table.from_pylist(ps_rows), ps_parquet)
+
+    tr_rows = json.loads(tr_json.read_text(encoding="utf-8"))
+    tr_parquet = proc_dir / "nasa_transitspec.parquet"
+    pq.write_table(pa.Table.from_pylist(tr_rows), tr_parquet)
+
+    return ps_parquet, tr_parquet
+
+
+def fetch_ligo_gw150914() -> tuple[Path, Path]:
+    h1_path = data_dir() / "raw" / "H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5"
+    l1_path = data_dir() / "raw" / "L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5"
+    stream_download(LIGO_GW150914_H1_URL, h1_path, "ligo_gw150914_h1")
+    stream_download(LIGO_GW150914_L1_URL, l1_path, "ligo_gw150914_l1")
+    return h1_path, l1_path
+
+
+def load_ligo_strain(hdf5_path: Path) -> tuple[np.ndarray, float, float]:
+    with h5py.File(hdf5_path, "r") as f:
+        strain = np.asarray(f["strain"]["Strain"][:], dtype=np.float64)
+        dt = float(f["strain"]["Strain"].attrs["Xspacing"])
+        t0 = float(f["strain"]["Strain"].attrs["Xstart"])
+    return strain, 1.0 / dt, t0
+
+
+def inspect_lofar_road_zenodo() -> dict[str, Any]:
+    meta_path = data_dir() / "raw" / "lofar_road_zenodo.json"
+    stream_download(LOFAR_ROAD_ZENODO_URL, meta_path, "lofar_road_zenodo_meta")
+    record = json.loads(meta_path.read_text(encoding="utf-8"))
+    road_file = next(
+        (f for f in record.get("files", []) if f.get("key") == "ROAD_dataset.h5"),
+        None,
+    )
+    magic_ok = False
+    if road_file:
+        url = road_file["links"]["self"]
+        req = urllib.request.Request(
+            url, headers={"Range": "bytes=0-511", "User-Agent": USER_AGENT}
+        )
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            header = resp.read(16)
+            magic_ok = header.startswith(b"\x89HDF\r\n\x1a\n")
+
+    return {
+        "record_id": record.get("id"),
+        "title": record.get("metadata", {}).get("title"),
+        "file_key": road_file.get("key") if road_file else None,
+        "size_bytes": road_file.get("size") if road_file else None,
+        "hdf5_magic_verified_via_http_range": magic_ok,
+    }
+
+
+def fetch_all_datasets() -> dict[str, Any]:
+    voyager = fetch_voyager1_gbt()
+    ps_pq, tr_pq = fetch_nasa_exoplanets()
+    h1, l1 = fetch_ligo_gw150914()
+    lofar = inspect_lofar_road_zenodo()
+    return {
+        "voyager1_h5": str(voyager),
+        "nasa_pscomppars_parquet": str(ps_pq),
+        "nasa_transitspec_parquet": str(tr_pq),
+        "ligo_h1_h5": str(h1),
+        "ligo_l1_h5": str(l1),
+        "lofar_road_remote": lofar,
+    }

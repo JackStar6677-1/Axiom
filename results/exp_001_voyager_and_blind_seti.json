@@ -1,0 +1,59 @@
+{
+  "voyager1_calibration": {
+    "source_name": "VOYAGER-1",
+    "n_time": 16,
+    "n_freq_slice": 60847,
+    "top_hit": {
+      "freq_mhz": 8419.542733579874,
+      "chan_idx": 27655,
+      "drift_hz_s": -0.375,
+      "snr": 584.3999931913886,
+      "spectral_kurtosis": 5.166827245450051,
+      "channel_entropy": 0.6553412917231269
+    }
+  },
+  "blind_benchmark": {
+    "n_train_bg": 80,
+    "n_test_ctrl": 40,
+    "n_test_injected": 40,
+    "cortex_roc_auc": 1.0,
+    "linear_roc_auc": 0.99375,
+    "per_family": {
+      "drifting_narrowband": {
+        "cortex_hits": 10,
+        "linear_hits": 10,
+        "n": 10,
+        "cortex_recall_at_5pct_fpr": 1.0,
+        "linear_recall_at_5pct_fpr": 1.0
+      },
+      "sinusoidal_fm": {
+        "cortex_hits": 10,
+        "linear_hits": 10,
+        "n": 10,
+        "cortex_recall_at_5pct_fpr": 1.0,
+        "linear_recall_at_5pct_fpr": 1.0
+      },
+      "chirped_burst": {
+        "cortex_hits": 10,
+        "linear_hits": 8,
+        "n": 10,
+        "cortex_recall_at_5pct_fpr": 1.0,
+        "linear_recall_at_5pct_fpr": 0.8
+      },
+      "hidden_portal_comb": {
+        "cortex_hits": 10,
+        "linear_hits": 10,
+        "n": 10,
+        "cortex_recall_at_5pct_fpr": 1.0,
+        "linear_recall_at_5pct_fpr": 1.0
+      }
+    }
+  },
+  "iq_sdr_verification": {
+    "carrier_freq_hz": 1000.0,
+    "symbol_rate_hz": 1000.0,
+    "evm_rms": 0.012382863765066528,
+    "ber": 0.0,
+    "recovered_bits": 512
+  }
+}
