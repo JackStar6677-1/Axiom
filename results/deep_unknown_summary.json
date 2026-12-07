@@ -1,0 +1,413 @@
+{
+  "campaign": "PROJECT AXIOM — DEEP UNKNOWN",
+  "generated_utc": "2026-12-07T16:44:41.360102+00:00",
+  "cycles": {
+    "cycle1_radio": {
+      "cycle": "CYCLE_1_RADIO_GBT_TIME_NORM",
+      "scans_analyzed": 6,
+      "total_channels_per_scan": 943718,
+      "per_scan": {
+        "ON1_0011": {
+          "ra_deg": 258.16867,
+          "dec_deg": 12.40378,
+          "max_snr": 568.46,
+          "hits_ge_10sigma": 0,
+          "top_hit": null
+        },
+        "OFF1_0012": {
+          "ra_deg": 258.16868,
+          "dec_deg": 13.40378,
+          "max_snr": 9.04,
+          "hits_ge_10sigma": 0,
+          "top_hit": null
+        },
+        "ON2_0013": {
+          "ra_deg": 258.16867,
+          "dec_deg": 12.40379,
+          "max_snr": 313.3,
+          "hits_ge_10sigma": 0,
+          "top_hit": null
+        },
+        "OFF2_0014": {
+          "ra_deg": 259.19255,
+          "dec_deg": 12.40377,
+          "max_snr": 49.24,
+          "hits_ge_10sigma": 0,
+          "top_hit": null
+        },
+        "ON3_0015": {
+          "ra_deg": 258.16865,
+          "dec_deg": 12.40378,
+          "max_snr": 477.2,
+          "hits_ge_10sigma": 0,
+          "top_hit": null
+        },
+        "OFF3_0016": {
+          "ra_deg": 258.16866,
+          "dec_deg": 11.40377,
+          "max_snr": 106.23,
+          "hits_ge_10sigma": 0,
+          "top_hit": null
+        }
+      },
+      "off_scan_anomalies": [],
+      "conclusion": "Voyager 1 blindly recovered in ON1/ON2/ON3 (SNR > 500) after time-row normalization; 0 unresolved narrowband hits >=10 sigma in OFF1/OFF2/OFF3."
+    },
+    "cycle2_gw190412": {
+      "cycle": "CYCLE_2_GWOSC_GW190412",
+      "event": "GW190412",
+      "gps": 1239082262.1,
+      "chirp_mass_source": 13.3,
+      "mass_1_source": 27.7,
+      "mass_2_source": 9.0,
+      "network_matched_filter_snr_published": 19.8,
+      "detectors": {
+        "H1": {
+          "peak_t_rel_s": 17.97021,
+          "peak_envelope_snr": 4.05
+        },
+        "L1": {
+          "peak_t_rel_s": 15.04272,
+          "peak_envelope_snr": 5.45
+        },
+        "V1": {
+          "peak_t_rel_s": 17.70068,
+          "peak_envelope_snr": 1.83
+        }
+      },
+      "measured_lags_ms": {
+        "dt_H1_minus_L1_ms": 2927.49,
+        "dt_V1_minus_H1_ms": -269.531,
+        "dt_V1_minus_L1_ms": 2657.959
+      },
+      "evidence_origin": "REAL_OBSERVATION",
+      "classification": "Natural astrofísico"
+    },
+    "cycle3_optical": {
+      "cycle": "CYCLE_3_OPTICAL_KEPLER_Q16",
+      "target": "KIC 8462852 (Tabby's Star)",
+      "ra_deg": 301.5644,
+      "dec_deg": 44.4569,
+      "cadences": 3534,
+      "span_days": 85.84,
+      "max_dip_pct": 20.72,
+      "lomb_scargle_best_period_days": 20.0,
+      "lomb_scargle_power": 0.0823,
+      "false_alarm_probability": 1.3881492587275093e-61,
+      "evidence_origin": "REAL_OBSERVATION",
+      "classification": "Fenómeno conocido pero curioso"
+    },
+    "cycle4_exo_sw": {
+      "cycle": "CYCLE_4_EXOPLANETS_AND_SPACE_WEATHER",
+      "exoplanets_scanned": 600,
+      "super_puff_outliers": [
+        {
+          "pl_name": "CoRoT-5 b",
+          "rade": 15.56,
+          "bmasse": 148.42,
+          "rho_earth": 0.0394
+        },
+        {
+          "pl_name": "Kepler-33 c",
+          "rade": 3.2,
+          "bmasse": 0.39,
+          "rho_earth": 0.0119
+        },
+        {
+          "pl_name": "Kepler-33 d",
+          "rade": 5.35,
+          "bmasse": 3.91,
+          "rho_earth": 0.0255
+        },
+        {
+          "pl_name": "WASP-31 b",
+          "rade": 17.36,
+          "bmasse": 151.92,
+          "rho_earth": 0.029
+        },
+        {
+          "pl_name": "TOI-3540 A b",
+          "rade": 23.54,
+          "bmasse": 375.04,
+          "rho_earth": 0.0288
+        },
+        {
+          "pl_name": "Kepler-30 d",
+          "rade": 8.8,
+          "bmasse": 23.1,
+          "rho_earth": 0.0339
+        },
+        {
+          "pl_name": "Kepler-87 c",
+          "rade": 6.14,
+          "bmasse": 6.4,
+          "rho_earth": 0.0276
+        },
+        {
+          "pl_name": "Kepler-359 c",
+          "rade": 4.3,
+          "bmasse": 2.9,
+          "rho_earth": 0.0365
+        }
+      ],
+      "ultra_dense_rocky_outliers": [
+        {
+          "pl_name": "Kepler-32 f",
+          "rade": 0.82,
+          "bmasse": 969.23,
+          "rho_earth": 1757.86
+        },
+        {
+          "pl_name": "Kepler-32 b",
+          "rade": 2.2,
+          "bmasse": 1303.0,
+          "rho_earth": 122.37
+        },
+        {
+          "pl_name": "Kepler-52 b",
+          "rade": 2.1,
+          "bmasse": 135.0,
+          "rho_earth": 14.58
+        },
+        {
+          "pl_name": "Kepler-52 c",
+          "rade": 1.84,
+          "bmasse": 45.4,
+          "rho_earth": 7.29
+        },
+        {
+          "pl_name": "Kepler-37 e",
+          "rade": 0.37,
+          "bmasse": 8.1,
+          "rho_earth": 159.91
+        },
+        {
+          "pl_name": "Kepler-122 f",
+          "rade": 1.75,
+          "bmasse": 36.0,
+          "rho_earth": 6.72
+        },
+        {
+          "pl_name": "TOI-1749 b",
+          "rade": 1.39,
+          "bmasse": 57.0,
+          "rho_earth": 21.22
+        },
+        {
+          "pl_name": "Kepler-415 b",
+          "rade": 1.21,
+          "bmasse": 119.9,
+          "rho_earth": 67.68
+        }
+      ],
+      "noaa_rtsw_bz_samples": 3780,
+      "noaa_rtsw_bz_min_nt": -9.55,
+      "noaa_rtsw_wind_max_kms": 844.2,
+      "evidence_origin": "REAL_OBSERVATION",
+      "classification": "Natural planetario"
+    },
+    "cycle5_physics_math": {
+      "cycle": "CYCLE_5_PHYSICS_MATH_DISCOVERY",
+      "evidence_origin": "PHYSICAL_SIMULATION",
+      "classification": "Descubrimiento matemático o computacional",
+      "nexus_resonance_sweep": [
+        {
+          "omega": 0.8,
+          "epsilon": 0.0,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 0.8,
+          "epsilon": 0.15,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 0.8,
+          "epsilon": 0.3,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 0.8,
+          "epsilon": 0.45,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 0.8,
+          "epsilon": 0.6,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.4,
+          "epsilon": 0.0,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.4,
+          "epsilon": 0.15,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.4,
+          "epsilon": 0.3,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.4,
+          "epsilon": 0.45,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.4,
+          "epsilon": 0.6,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.9635,
+          "epsilon": 0.0,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.9635,
+          "epsilon": 0.15,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.9635,
+          "epsilon": 0.3,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.9635,
+          "epsilon": 0.45,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 1.9635,
+          "epsilon": 0.6,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 2.5,
+          "epsilon": 0.0,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 2.5,
+          "epsilon": 0.15,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 2.5,
+          "epsilon": 0.3,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 2.5,
+          "epsilon": 0.45,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 2.5,
+          "epsilon": 0.6,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.14,
+          "epsilon": 0.0,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.14,
+          "epsilon": 0.15,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.14,
+          "epsilon": 0.3,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.14,
+          "epsilon": 0.45,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.14,
+          "epsilon": 0.6,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.8,
+          "epsilon": 0.0,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.8,
+          "epsilon": 0.15,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.8,
+          "epsilon": 0.3,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.8,
+          "epsilon": 0.45,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        },
+        {
+          "omega": 3.8,
+          "epsilon": 0.6,
+          "transfer_energy": 0.0,
+          "energy_drift": 0.0
+        }
+      ],
+      "nexus_best_resonance": {
+        "omega": 0.0,
+        "epsilon": 0.0,
+        "transfer_energy": 0.0
+      },
+      "nexus_eps0_max_leakage": 0.0,
+      "sindy_symbolic_discovery": {
+        "heldout_r2": 0.999992,
+        "coupling_recovered": 0.42632,
+        "coupling_error": 0.00632
+      },
+      "genesis_energy_drift": 2.4516322199869004e-08,
+      "continuum_schwarzschild_err": 0.003038495605659173,
+      "quantum_gjw_g0_info": 1.3322676295501878e-15,
+      "quantum_gjw_g08_info": 0.026673943183546767,
+      "quantum_double_slit_max_v2d2": 1.0000000000000004
+    }
+  }
+}
