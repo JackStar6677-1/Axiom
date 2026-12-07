@@ -18,3 +18,11 @@ All empirical datasets are ingested via `axiom.atlas` with automatic SHA-256 che
 
 - **LOFAR ROAD (`3,949,394,935 B`)**: Verified remotely via Zenodo REST metadata and 512-byte HTTP `Range` request confirming the HDF5 magic header `\x89HDF\r\n\x1a\n` without downloading the 3.95 GB archive.
 - **GBT Voyager 1**: Loaded via `h5py` + `hdf5plugin` using frequency-channel index slicing (`lo:hi`), avoiding full-cube memory expansion.
+
+
+## Phase II Real Datasets (`v0.2.0`)
+
+- **Breakthrough Listen GBT ABAC Cadence (`0012` OFF-1, `0013` ON-2, `0014` OFF-2, plus high-time-res `0011.0002` and `0012.0002`):** ~`154.4 MiB` additional real GBT X-band HDF5 scans (Bitshuffle/LZ4), totaling `202.55 MB` across the 4-scan ABAC cadence (`3,774,880` fine channels).
+- **GWOSC 3-Detector `GW170814` (`H1`, `L1`, `V1`, 4096 Hz, 32 s HDF5):** ~`3.1 MB` total, verifying independent 3-observatory gravitational-wave coincidence.
+- **NOAA SWPC Live Solar & Space Weather (`noaa_f107_cm_flux.json`, `noaa_planetary_k_index.json`, `noaa_goes_xrays_7d.json`):** `123` real 2800 MHz solar radio flux records + `56` aligned 3-hour GOES-18 X-ray / Kp buckets (`~4.58 MB`).
+- **Transparent Unreachable Sources Ledger (`data/manifest.json::unreachable_sources`):** `simbad_tap` (SSL local issuer error), `gaia_dr3_tap` (HTTP 503), and `vizier_chime_frb` (timeout) were probed live and explicitly recorded as unreachable without synthetic substitution.

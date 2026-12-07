@@ -1,0 +1,7 @@
+{
+  "primary_scan": "ON1",
+  "dataset_key": "voyager1_gbt_2020",
+  "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0000.h5",
+  "sha256": "a4f9d9da015b4d45054ef91a1d95dc27138e495d887f595970c13828a76c9412",
+  "global_channel_idx": 659989
+}

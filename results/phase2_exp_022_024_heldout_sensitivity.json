@@ -1,0 +1,83 @@
+{
+  "experiments": [
+    "EXP-022",
+    "EXP-024"
+  ],
+  "evidence_origin": "REAL_OBS_WITH_SYNTHETIC_INJECTION",
+  "train_scan": "gbt_abac_off1_0012.h5",
+  "val_scan": "gbt_abac_off2_0014.h5",
+  "heldout_test_scan": "gbt_abac_on2_0013.h5",
+  "n_test_controls": 60,
+  "n_test_injected_hard_ladder": 100,
+  "heldout_control_fp_count": 0,
+  "heldout_false_alarms_per_obs_hour": 0.0,
+  "audited_triage_val_brier": 0.17394863667688856,
+  "heldout_test_brier_calibrated": 0.17859254378461203,
+  "overall_cortex_unsup_roc_auc_ci95": {
+    "point": 0.7136666666666668,
+    "ci95_low": 0.6433283777017629,
+    "ci95_high": 0.7979013161058655
+  },
+  "overall_cortex_unsup_pr_auc_ci95": {
+    "point": 0.8240727584664724,
+    "ci95_low": 0.7600556160799358,
+    "ci95_high": 0.891631083550413
+  },
+  "overall_linear_roc_auc_ci95": {
+    "point": 0.6468333333333335,
+    "ci95_low": 0.5697608852323691,
+    "ci95_high": 0.7145793036750484
+  },
+  "overall_calibrated_triage_roc_auc_ci95": {
+    "point": 0.7999166666666666,
+    "ci95_low": 0.7340094210399326,
+    "ci95_high": 0.8639466354362532
+  },
+  "sensitivity_curve": [
+    {
+      "snr_per_step": 0.6,
+      "integrated_snr_approx": 2.4,
+      "cortex_unsup_roc_auc": 0.7016666666666667,
+      "linear_dedrift_roc_auc": 0.5700000000000001,
+      "calibrated_triage_roc_auc": 0.44499999999999995,
+      "cortex_unsup_recall_at_val5pct_fpr": 0.05,
+      "linear_recall_at_val5pct_fpr": 0.0
+    },
+    {
+      "snr_per_step": 1.0,
+      "integrated_snr_approx": 4.0,
+      "cortex_unsup_roc_auc": 0.6058333333333333,
+      "linear_dedrift_roc_auc": 0.44666666666666666,
+      "calibrated_triage_roc_auc": 0.71375,
+      "cortex_unsup_recall_at_val5pct_fpr": 0.0,
+      "linear_recall_at_val5pct_fpr": 0.05
+    },
+    {
+      "snr_per_step": 1.5,
+      "integrated_snr_approx": 6.0,
+      "cortex_unsup_roc_auc": 0.5800000000000001,
+      "linear_dedrift_roc_auc": 0.7316666666666667,
+      "calibrated_triage_roc_auc": 0.9441666666666667,
+      "cortex_unsup_recall_at_val5pct_fpr": 0.05,
+      "linear_recall_at_val5pct_fpr": 0.4
+    },
+    {
+      "snr_per_step": 2.2,
+      "integrated_snr_approx": 8.8,
+      "cortex_unsup_roc_auc": 0.73,
+      "linear_dedrift_roc_auc": 0.6725,
+      "calibrated_triage_roc_auc": 0.9183333333333334,
+      "cortex_unsup_recall_at_val5pct_fpr": 0.0,
+      "linear_recall_at_val5pct_fpr": 0.3
+    },
+    {
+      "snr_per_step": 3.5,
+      "integrated_snr_approx": 14.0,
+      "cortex_unsup_roc_auc": 0.9508333333333333,
+      "linear_dedrift_roc_auc": 0.8133333333333334,
+      "calibrated_triage_roc_auc": 0.9783333333333333,
+      "cortex_unsup_recall_at_val5pct_fpr": 0.5,
+      "linear_recall_at_val5pct_fpr": 0.4
+    }
+  ]
+}

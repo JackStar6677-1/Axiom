@@ -1,0 +1,39 @@
+{
+  "experiment": "EXP-007",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "a_to_b_low_noise": {
+    "epsilon": 0.4,
+    "rx_noise_std": 0.002,
+    "n_bits": 24,
+    "bit_errors": 3,
+    "ber": 0.125,
+    "latency_sim_s": 2.4,
+    "raw_symbol_rate_bps": 0.4166666666666667,
+    "effective_capacity_bits_per_sim_s": 0.19018148200016818,
+    "mean_energy_cost_per_bit": 0.019767779071317316
+  },
+  "a_to_b_moderate_noise": {
+    "epsilon": 0.4,
+    "rx_noise_std": 0.025,
+    "n_bits": 24,
+    "bit_errors": 10,
+    "ber": 0.4166666666666667,
+    "latency_sim_s": 2.4,
+    "raw_symbol_rate_bps": 0.4166666666666667,
+    "effective_capacity_bits_per_sim_s": 0.008388018062019664,
+    "mean_energy_cost_per_bit": 0.019767779071317316
+  },
+  "b_to_a_symmetry_verified": true,
+  "null_control_eps0": {
+    "epsilon": 0.0,
+    "rx_noise_std": 0.002,
+    "n_bits": 24,
+    "bit_errors": 15,
+    "ber": 0.625,
+    "latency_sim_s": 2.4,
+    "raw_symbol_rate_bps": 0.4166666666666667,
+    "effective_capacity_bits_per_sim_s": 0.018985832114597895,
+    "mean_energy_cost_per_bit": 0.01979513224217919
+  },
+  "causal_null_passed": true
+}

@@ -1,0 +1,290 @@
+{
+  "data/manifest.json": {
+    "mtime": 1796649161.4845967,
+    "seen": 1796649311.0385742,
+    "ast_hash": "458c1791909db977eb394dede0ef2412",
+    "semantic_hash": ""
+  },
+  "data/raw/lofar_road_zenodo.json": {
+    "mtime": 1796649137.010871,
+    "seen": 1796649311.0385845,
+    "ast_hash": "f5782acab495c63e9bf3a53e4a576389",
+    "semantic_hash": ""
+  },
+  "data/raw/nasa_k218b.json": {
+    "mtime": 1796649130.5381103,
+    "seen": 1796649311.038589,
+    "ast_hash": "99347974ec13142c9c6e0356750da895",
+    "semantic_hash": ""
+  },
+  "data/raw/nasa_pscomppars.json": {
+    "mtime": 1796649129.360326,
+    "seen": 1796649311.0385914,
+    "ast_hash": "cace569d24ae38011d83d9384b6863f8",
+    "semantic_hash": ""
+  },
+  "data/raw/nasa_transitspec.json": {
+    "mtime": 1796649132.1745818,
+    "seen": 1796649311.0385938,
+    "ast_hash": "659d983ba4dd04f42bc0589fb5fef932",
+    "semantic_hash": ""
+  },
+  "pyproject.toml": {
+    "mtime": 1796649156.700479,
+    "seen": 1796649311.0385962,
+    "ast_hash": "632d84cba2b7805cb6d3d70610d6f755",
+    "semantic_hash": ""
+  },
+  "python/axiom/__init__.py": {
+    "mtime": 1796648794.3748906,
+    "seen": 1796649311.0385985,
+    "ast_hash": "ddf62229ae472a6a5e87511110b9f551",
+    "semantic_hash": ""
+  },
+  "python/axiom/atlas.py": {
+    "mtime": 1796649156.730955,
+    "seen": 1796649311.0386007,
+    "ast_hash": "d7c2e0e437de744e15ae84e6341fe224",
+    "semantic_hash": ""
+  },
+  "python/axiom/bios.py": {
+    "mtime": 1796649211.796391,
+    "seen": 1796649311.0386028,
+    "ast_hash": "6e8a9f717d11555d8afd9971617a7de0",
+    "semantic_hash": ""
+  },
+  "python/axiom/bridge.py": {
+    "mtime": 1796648918.9740777,
+    "seen": 1796649311.0386045,
+    "ast_hash": "3938a95bbf00193c59e852b4c3e64ad2",
+    "semantic_hash": ""
+  },
+  "python/axiom/cli.py": {
+    "mtime": 1796648989.242045,
+    "seen": 1796649311.0386066,
+    "ast_hash": "87ea829a00b0724071b483a32e75ce17",
+    "semantic_hash": ""
+  },
+  "python/axiom/continuum.py": {
+    "mtime": 1796648989.2211409,
+    "seen": 1796649311.0386088,
+    "ast_hash": "f7e0522e84571d0c0e687816e56b50c8",
+    "semantic_hash": ""
+  },
+  "python/axiom/cortex.py": {
+    "mtime": 1796649211.8164697,
+    "seen": 1796649311.0386107,
+    "ast_hash": "446c39187c36eca686d68e99e0939f7a",
+    "semantic_hash": ""
+  },
+  "python/axiom/genesis.py": {
+    "mtime": 1796648967.9741561,
+    "seen": 1796649311.038613,
+    "ast_hash": "0c5eeb553bad3332b20b3f4831b0aaae",
+    "semantic_hash": ""
+  },
+  "python/axiom/nexus.py": {
+    "mtime": 1796649053.6081567,
+    "seen": 1796649311.0386162,
+    "ast_hash": "b8a34d9f041b199a322c43320ed51eed",
+    "semantic_hash": ""
+  },
+  "python/axiom/quantum.py": {
+    "mtime": 1796648967.952161,
+    "seen": 1796649311.038618,
+    "ast_hash": "f2303e80aab0001c35a4835214ab5440",
+    "semantic_hash": ""
+  },
+  "python/axiom/spectrum.py": {
+    "mtime": 1796648919.090904,
+    "seen": 1796649311.0386205,
+    "ast_hash": "415094af3ec6c6cbb18b1b819d8deeb0",
+    "semantic_hash": ""
+  },
+  "results/exp_001_voyager_and_blind_seti.json": {
+    "mtime": 1796649169.2097945,
+    "seen": 1796649311.0386221,
+    "ast_hash": "d36b63c46b8b470076d74b9f9e06e02e",
+    "semantic_hash": ""
+  },
+  "results/exp_002_agnostic_biosignatures.json": {
+    "mtime": 1796649175.3487465,
+    "seen": 1796649311.038624,
+    "ast_hash": "f38cb81630bfc2aea74355ac0a80c92c",
+    "semantic_hash": ""
+  },
+  "results/exp_003_ligo_gw150914.json": {
+    "mtime": 1796649175.712687,
+    "seen": 1796649311.038626,
+    "ast_hash": "436ec669a0951b0fa2864758c3ef1dae",
+    "semantic_hash": ""
+  },
+  "results/exp_004_hidden_portal_nexus.json": {
+    "mtime": 1796649179.0357807,
+    "seen": 1796649311.038628,
+    "ast_hash": "ea6edb90a1467779c30dc4d24588b20c",
+    "semantic_hash": ""
+  },
+  "results/exp_005_quantum_and_continuum.json": {
+    "mtime": 1796649179.8981502,
+    "seen": 1796649311.0386305,
+    "ast_hash": "4a3d72f1abf8cf7399fb23a52d0cd611",
+    "semantic_hash": ""
+  },
+  "rust/Cargo.toml": {
+    "mtime": 1796649053.5574193,
+    "seen": 1796649311.0386329,
+    "ast_hash": "732576fcd490327b070c9074fa4ee6a8",
+    "semantic_hash": ""
+  },
+  "rust/src/continuum.rs": {
+    "mtime": 1796649053.5742514,
+    "seen": 1796649311.038635,
+    "ast_hash": "0bc3d55fab4a96f112358076e269c2f8",
+    "semantic_hash": ""
+  },
+  "rust/src/genesis.rs": {
+    "mtime": 1796648872.861715,
+    "seen": 1796649311.0386374,
+    "ast_hash": "0a5de4d24764805d2aa9391726878ea7",
+    "semantic_hash": ""
+  },
+  "rust/src/lib.rs": {
+    "mtime": 1796648826.7083397,
+    "seen": 1796649311.0386393,
+    "ast_hash": "133d4a7bf97448f82f78e5d1daa76470",
+    "semantic_hash": ""
+  },
+  "rust/src/main.rs": {
+    "mtime": 1796648872.913974,
+    "seen": 1796649311.0386415,
+    "ast_hash": "a299be996edb54a2c56c9602eba6f4cb",
+    "semantic_hash": ""
+  },
+  "rust/src/nexus.rs": {
+    "mtime": 1796649053.5921364,
+    "seen": 1796649311.0386434,
+    "ast_hash": "3f6a068bcd29980aa08965a7809cf7d6",
+    "semantic_hash": ""
+  },
+  "rust/src/spectrum.rs": {
+    "mtime": 1796648989.17855,
+    "seen": 1796649311.0386457,
+    "ast_hash": "0b7af44fe3277a7067fa0f5015981e07",
+    "semantic_hash": ""
+  },
+  "scripts/run_all_experiments.py": {
+    "mtime": 1796649029.178856,
+    "seen": 1796649311.0386481,
+    "ast_hash": "3ec721b204e8ef07bb1f86adeb362b04",
+    "semantic_hash": ""
+  },
+  "tests/test_atlas_and_spectrum.py": {
+    "mtime": 1796649042.9973104,
+    "seen": 1796649311.03865,
+    "ast_hash": "1eddb64685a33f7c97b2afe8661d62c5",
+    "semantic_hash": ""
+  },
+  "tests/test_cortex_and_bios.py": {
+    "mtime": 1796649043.013384,
+    "seen": 1796649311.0386522,
+    "ast_hash": "72f5197722b5cd7531c0c4379c46c217",
+    "semantic_hash": ""
+  },
+  "tests/test_genesis_nexus_continuum.py": {
+    "mtime": 1796649043.056016,
+    "seen": 1796649311.038654,
+    "ast_hash": "325cdb89f4a14bfb041557109447993a",
+    "semantic_hash": ""
+  },
+  "tests/test_quantum.py": {
+    "mtime": 1796649043.0376792,
+    "seen": 1796649311.0386562,
+    "ast_hash": "8ba9539988ac7f4575d184f0f638621b",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796649250.2922463,
+    "seen": 1796649311.0386581,
+    "ast_hash": "df8850217ce6ce5839c6151b99593e05",
+    "semantic_hash": ""
+  },
+  "AXIOM_MASTER_PLAN.md": {
+    "mtime": 1796649250.3308866,
+    "seen": 1796649311.0386603,
+    "ast_hash": "961616d4b3b8a4a9405a0350d03c2046",
+    "semantic_hash": ""
+  },
+  "DATASETS.md": {
+    "mtime": 1796649274.5170157,
+    "seen": 1796649311.0386624,
+    "ast_hash": "0d9cfa3dd86acfe2a74acb7758e23be8",
+    "semantic_hash": ""
+  },
+  "EXPERIMENTS.md": {
+    "mtime": 1796649274.5403147,
+    "seen": 1796649311.038665,
+    "ast_hash": "9582a560a0a0f61051956d1d5f70a1c3",
+    "semantic_hash": ""
+  },
+  "HYPOTHESES.md": {
+    "mtime": 1796649250.4225776,
+    "seen": 1796649311.0386667,
+    "ast_hash": "832b95c1bf2cda0d5e7eee82137b165d",
+    "semantic_hash": ""
+  },
+  "PROGRESS.md": {
+    "mtime": 1796649274.5703132,
+    "seen": 1796649311.0386689,
+    "ast_hash": "df79f017ce557478e7aa63156240b28a",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796649274.614072,
+    "seen": 1796649311.0386705,
+    "ast_hash": "80ccee39fea0e4724054a424694f8728",
+    "semantic_hash": ""
+  },
+  "SCIENTIFIC_FOUNDATIONS.md": {
+    "mtime": 1796649250.3809688,
+    "seen": 1796649311.0386727,
+    "ast_hash": "c4cc9bb8e1f62680f0c3b6640fdb35bc",
+    "semantic_hash": ""
+  },
+  "VALIDATION.md": {
+    "mtime": 1796649274.5930653,
+    "seen": 1796649311.0386746,
+    "ast_hash": "5d925a8815485e3ba649bfe0fa46e8cb",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_001_voyager_blind_seti.png": {
+    "mtime": 1796649169.2078972,
+    "seen": 1796649311.0386777,
+    "ast_hash": "975858e4ce85bedb81243041131bc81f",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_002_observer_bias_biosignatures.png": {
+    "mtime": 1796649175.3338068,
+    "seen": 1796649311.03868,
+    "ast_hash": "261275270dd786e1b084e6febe884c20",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_003_ligo_gw150914.png": {
+    "mtime": 1796649175.7112856,
+    "seen": 1796649311.0386825,
+    "ast_hash": "ef7c027324ce4ccf1aad1530ea52c88e",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_004_hidden_portal_nexus.png": {
+    "mtime": 1796649179.0357807,
+    "seen": 1796649311.0386841,
+    "ast_hash": "964de08119e2f2c0ef7b57bf74d8e2bf",
+    "semantic_hash": ""
+  },
+  "results/figures/exp_005_quantum_and_continuum.png": {
+    "mtime": 1796649179.897148,
+    "seen": 1796649311.0386863,
+    "ast_hash": "2c5529ac8d72edb9a06a6d66bcb72dda",
+    "semantic_hash": ""
+  }
+}

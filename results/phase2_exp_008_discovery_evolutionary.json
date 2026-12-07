@@ -1,0 +1,80 @@
+{
+  "completed_utc": "2026-12-07T14:27:28.942607+00:00",
+  "n_generations": 4,
+  "n_valid_evaluated": 29,
+  "n_negative_discarded_tachyonic": 3,
+  "best_candidate": {
+    "generation": 2,
+    "epsilon": 0.8036,
+    "drive_freq": 1.1313,
+    "sector_b_energy_peak": 0.0021115228775971284,
+    "transfer_entropy_bits": 0.1854010704978948,
+    "efficiency_score": 0.003034577566870494
+  },
+  "adversarial_null_check_eps0_energy_b": 0.0,
+  "null_check_passed": true,
+  "discarded_examples": [
+    {
+      "generation": 0,
+      "epsilon": 1.8452,
+      "drive_freq": 2.1164,
+      "rejection_reason": "TACHYONIC_INSTABILITY_BOUND (eps^2 >= 0.85 * m_a^2 * m_b^2)"
+    },
+    {
+      "generation": 0,
+      "epsilon": 1.9623,
+      "drive_freq": 1.1417,
+      "rejection_reason": "TACHYONIC_INSTABILITY_BOUND (eps^2 >= 0.85 * m_a^2 * m_b^2)"
+    },
+    {
+      "generation": 0,
+      "epsilon": 1.7597,
+      "drive_freq": 2.2587,
+      "rejection_reason": "TACHYONIC_INSTABILITY_BOUND (eps^2 >= 0.85 * m_a^2 * m_b^2)"
+    }
+  ],
+  "top_candidates": [
+    {
+      "generation": 2,
+      "epsilon": 0.8036,
+      "drive_freq": 1.1313,
+      "sector_b_energy_peak": 0.0021115228775971284,
+      "transfer_entropy_bits": 0.1854010704978948,
+      "efficiency_score": 0.003034577566870494
+    },
+    {
+      "generation": 3,
+      "epsilon": 0.7752,
+      "drive_freq": 1.0614,
+      "sector_b_energy_peak": 0.0017859805087216897,
+      "transfer_entropy_bits": 0.14056413493033978,
+      "efficiency_score": 0.0027434245167295384
+    },
+    {
+      "generation": 3,
+      "epsilon": 0.7741,
+      "drive_freq": 1.4396,
+      "sector_b_energy_peak": 0.0014896552323804975,
+      "transfer_entropy_bits": 0.14318955520104634,
+      "efficiency_score": 0.002294492512424815
+    },
+    {
+      "generation": 1,
+      "epsilon": 0.886,
+      "drive_freq": 1.1489,
+      "sector_b_energy_peak": 0.0018936067875069884,
+      "transfer_entropy_bits": 0.17690971283492585,
+      "efficiency_score": 0.002267599312323675
+    },
+    {
+      "generation": 1,
+      "epsilon": 0.7741,
+      "drive_freq": 1.4396,
+      "sector_b_energy_peak": 0.001425685177301719,
+      "transfer_entropy_bits": 0.18136980687840965,
+      "efficiency_score": 0.002195960443253947
+    }
+  ],
+  "experiment": "EXP-008",
+  "evidence_origin": "PHYSICAL_SIMULATION"
+}

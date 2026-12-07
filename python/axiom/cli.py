@@ -44,6 +44,19 @@ def cmd_run_experiments() -> int:
     return proc.returncode
 
 
+def cmd_run_phase2() -> int:
+    script = find_repo_root() / "scripts" / "run_phase2_campaign.py"
+    proc = subprocess.run([sys.executable, str(script)], check=False)
+    return proc.returncode
+
+
+def cmd_observatory(port: int = 8765) -> int:
+    from axiom.observatory import serve_observatory
+
+    serve_observatory(host="127.0.0.1", port=port)
+    return 0
+
+
 def cmd_audit() -> int:
     root = find_repo_root()
     results_dir = root / "results"
@@ -87,6 +100,25 @@ def cmd_audit() -> int:
             all_ok = False
 
     if all_ok:
+        p2_path = results_dir / "phase2_campaign_summary.json"
+        if p2_path.exists():
+            p2 = json.loads(p2_path.read_text(encoding="utf-8"))
+            p2_checks = [
+                ("Phase II GBT ABAC 4-scan channels >= 3.5M", p2["exp_010_018_019_020_real_gbt_abac"]["total_channels_scanned"] >= 3_500_000),
+                ("Phase II GW170814 3-detector causality", p2["exp_009_gw170814_3detector"]["h1_l1_causal_ok"] and p2["exp_009_gw170814_3detector"]["h1_v1_causal_ok"]),
+                ("Phase II EXP-006 SINDy blind null passed", p2["exp_006_blind_sindy"]["adversarial_null_passed"]),
+                ("Phase II EXP-007 bidirectional null passed", p2["exp_007_bidirectional_channel"]["causal_null_passed"]),
+                ("Phase II EXP-008 discovery null passed", p2["exp_008_discovery_evolutionary"]["null_check_passed"]),
+                ("Phase II EXP-013 context-aware biosignatures > 0.95", p2["exp_013_hard_abiotic_biosignatures"]["context_aware_roc_auc_ci95"]["point"] > 0.95),
+                ("Phase II EXP-016 all 4 adversarial checks passed", p2["exp_014_015_016_physics_audits"]["exp_016_adversarial_causality_audit"]["all_4_adversarial_checks_passed"]),
+                ("Phase II EXP-022/024 cross-scan held-out calibrated AUC > 0.75", p2["exp_022_024_heldout_sensitivity"]["overall_calibrated_triage_roc_auc_ci95"]["point"] > 0.75),
+            ]
+            for label, ok in p2_checks:
+                status = "PASS" if ok else "FAIL"
+                print(f"[{status}] {label}")
+                if not ok:
+                    all_ok = False
+    if all_ok:
         print("ALL SCIENTIFIC & MATHEMATICAL INVARIANTS VERIFIED")
         return 0
     print("AUDIT FAILED")
@@ -99,6 +131,9 @@ def main() -> None:
     sub.add_parser("status")
     sub.add_parser("fetch-data")
     sub.add_parser("run-experiments")
+    sub.add_parser("run-phase2")
+    obs_p = sub.add_parser("observatory")
+    obs_p.add_argument("--port", type=int, default=8765)
     sub.add_parser("audit")
     args = parser.parse_args()
 
@@ -108,5 +143,9 @@ def main() -> None:
         raise SystemExit(cmd_fetch_data())
     if args.cmd == "run-experiments":
         raise SystemExit(cmd_run_experiments())
+    if args.cmd == "run-phase2":
+        raise SystemExit(cmd_run_phase2())
+    if args.cmd == "observatory":
+        raise SystemExit(cmd_observatory(port=args.port))
     if args.cmd == "audit":
         raise SystemExit(cmd_audit())

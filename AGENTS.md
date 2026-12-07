@@ -34,3 +34,11 @@ Any autonomous agent or contributor working on PROJECT AXIOM assumes the joint r
 3. Run Python test suite: `uv run pytest -v`
 4. Verify all invariants: `uv run axiom audit`
 5. Inspect `PROGRESS.md`, `EXPERIMENTS.md`, and `VALIDATION.md` before modifying any module.
+
+
+## 4. Phase II Resumption & Observatory Commands
+
+1. Run Phase II real-data campaign (`EXP-006`..`EXP-024`): `uv run axiom run-phase2`
+2. Regenerate Word `.docx` reports & research paper: `uv run python scripts/generate_word_papers.py`
+3. Launch real data-backed local observatory UI: `uv run axiom observatory` (`http://127.0.0.1:8765`)
+4. Enforce two-dimensional provenance (`EvidenceOrigin` + `InvestigationStatus`) on every new candidate or report; never tag `AstroControlSim` outputs as `REAL_OBSERVATION` and never substitute unreachable external APIs with synthetic records.

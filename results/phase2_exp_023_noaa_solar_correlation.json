@@ -1,0 +1,12 @@
+{
+  "experiment": "EXP-023",
+  "evidence_origin": "REAL_OBSERVATION",
+  "f107_2800mhz_records": 123,
+  "f107_mean_sfu": 109.64227642276423,
+  "f107_min_sfu": 87.0,
+  "f107_max_sfu": 141.0,
+  "aligned_3h_buckets": 56,
+  "xray_vs_kp_pearson_r": 0.037083318404896544,
+  "circular_shift_null_p_value": 0.8960519740129935,
+  "statistically_significant_at_005": false
+}

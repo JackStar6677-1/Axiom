@@ -1,0 +1,8 @@
+{
+  "experiment": "EXP-011",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "geometry": "1D_chain(16) -> 2D_lattice(8x8) boundary coupling",
+  "mutual_info_near_boundary_bits": 0.11223714932690247,
+  "mutual_info_far_bulk_bits": 0.11300467097539618,
+  "geometric_attenuation_ratio": 0.9932080537745133
+}

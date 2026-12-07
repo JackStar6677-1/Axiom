@@ -1,0 +1,44 @@
+{
+  "experiment": "EXP-006",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "coupled_discovery": {
+    "true_params": {
+      "omega_a_sq": 1.44,
+      "cubic_beta": 0.35,
+      "coupling_eps": 0.42,
+      "damping_gamma": 0.0,
+      "omega_b_sq": 2.89
+    },
+    "noise_std": 0.005,
+    "recovered_terms": {
+      "x_a": -1.4434,
+      "x_b": -0.42807,
+      "x_a^3": -0.34681
+    },
+    "recovered_equation": "d2(x_a)/dt2 = (-1.4434)*x_a + (-0.4281)*x_b + (-0.3468)*x_a^3",
+    "heldout_r2": 0.9999876243599101,
+    "coupling_recovered": 0.4280663841239095,
+    "coupling_error": 0.008066384123909531,
+    "spurious_terms_count": 0
+  },
+  "null_control_eps0": {
+    "true_params": {
+      "omega_a_sq": 1.44,
+      "cubic_beta": 0.35,
+      "coupling_eps": 0.0,
+      "damping_gamma": 0.0,
+      "omega_b_sq": 2.89
+    },
+    "noise_std": 0.005,
+    "recovered_terms": {
+      "x_a": -1.43649,
+      "x_a^3": -0.35343
+    },
+    "recovered_equation": "d2(x_a)/dt2 = (-1.4365)*x_a + (-0.3534)*x_a^3",
+    "heldout_r2": 0.999998760392378,
+    "coupling_recovered": -0.0,
+    "coupling_error": 0.0,
+    "spurious_terms_count": 0
+  },
+  "adversarial_null_passed": true
+}

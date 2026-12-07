@@ -1,0 +1,235 @@
+{
+  "jobs": {
+    "14e795b44bed": {
+      "job_id": "14e795b44bed",
+      "name": "exp_010_018_019_020_real_gbt_abac",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:25:11.393893+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_010_018_019_020_real_gbt_abac.json"
+      },
+      "completed_utc": "2026-12-07T14:27:06.664755+00:00"
+    },
+    "1ef7c8136a4c": {
+      "job_id": "1ef7c8136a4c",
+      "name": "exp_009_gw170814_3detector",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:06.665083+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_009_gw170814_3detector.json"
+      },
+      "completed_utc": "2026-12-07T14:27:06.971869+00:00"
+    },
+    "9b1132ebdfe8": {
+      "job_id": "9b1132ebdfe8",
+      "name": "exp_022_024_heldout_sensitivity",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:06.973011+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_022_024_heldout_sensitivity.json"
+      },
+      "completed_utc": "2026-12-07T14:27:21.697333+00:00"
+    },
+    "77f0303c6ae9": {
+      "job_id": "77f0303c6ae9",
+      "name": "exp_023_noaa_solar_correlation",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:21.697680+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_023_noaa_solar_correlation.json"
+      },
+      "completed_utc": "2026-12-07T14:27:22.028222+00:00"
+    },
+    "86d0e0314716": {
+      "job_id": "86d0e0314716",
+      "name": "exp_013_hard_abiotic_biosignatures",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:22.028532+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_013_hard_abiotic_biosignatures.json"
+      },
+      "completed_utc": "2026-12-07T14:27:25.681081+00:00"
+    },
+    "f3f6d8c0dc33": {
+      "job_id": "f3f6d8c0dc33",
+      "name": "exp_021_astrocontrol_interferometry",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:25.681592+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_021_astrocontrol_interferometry.json"
+      },
+      "completed_utc": "2026-12-07T14:27:26.394422+00:00"
+    },
+    "9b2d64551c70": {
+      "job_id": "9b2d64551c70",
+      "name": "exp_006_blind_sindy",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:26.394782+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_006_blind_sindy.json"
+      },
+      "completed_utc": "2026-12-07T14:27:26.718508+00:00"
+    },
+    "79cb75b8a97f": {
+      "job_id": "79cb75b8a97f",
+      "name": "exp_007_bidirectional_channel",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:26.718906+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_007_bidirectional_channel.json"
+      },
+      "completed_utc": "2026-12-07T14:27:28.258499+00:00"
+    },
+    "30d973d67634": {
+      "job_id": "30d973d67634",
+      "name": "exp_008_discovery_evolutionary",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:28.258888+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_008_discovery_evolutionary.json"
+      },
+      "completed_utc": "2026-12-07T14:27:28.943567+00:00"
+    },
+    "4af816b7e420": {
+      "job_id": "4af816b7e420",
+      "name": "exp_011_multidim_transfer",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:28.944061+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_011_multidim_transfer.json"
+      },
+      "completed_utc": "2026-12-07T14:27:28.996373+00:00"
+    },
+    "edd6ad756831": {
+      "job_id": "edd6ad756831",
+      "name": "exp_012_chemical_networks",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:28.996798+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_012_chemical_networks.json"
+      },
+      "completed_utc": "2026-12-07T14:27:29.012007+00:00"
+    },
+    "f6d6dfc31f85": {
+      "job_id": "f6d6dfc31f85",
+      "name": "exp_014_015_016_physics_audits",
+      "params": {
+        "phase": 2
+      },
+      "priority": 5,
+      "status": "COMPLETED",
+      "created_utc": "2026-12-07T14:27:29.012562+00:00",
+      "result_summary": {
+        "output_file": "results/phase2_exp_014_015_016_physics_audits.json"
+      },
+      "completed_utc": "2026-12-07T14:27:29.442028+00:00"
+    }
+  },
+  "history": [
+    {
+      "job_id": "14e795b44bed",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:06.664765+00:00"
+    },
+    {
+      "job_id": "1ef7c8136a4c",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:06.971882+00:00"
+    },
+    {
+      "job_id": "9b1132ebdfe8",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:21.697344+00:00"
+    },
+    {
+      "job_id": "77f0303c6ae9",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:22.028232+00:00"
+    },
+    {
+      "job_id": "86d0e0314716",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:25.681091+00:00"
+    },
+    {
+      "job_id": "f3f6d8c0dc33",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:26.394433+00:00"
+    },
+    {
+      "job_id": "9b2d64551c70",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:26.718520+00:00"
+    },
+    {
+      "job_id": "79cb75b8a97f",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:28.258524+00:00"
+    },
+    {
+      "job_id": "30d973d67634",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:28.943576+00:00"
+    },
+    {
+      "job_id": "4af816b7e420",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:28.996386+00:00"
+    },
+    {
+      "job_id": "edd6ad756831",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:29.012020+00:00"
+    },
+    {
+      "job_id": "f6d6dfc31f85",
+      "status": "COMPLETED",
+      "utc": "2026-12-07T14:27:29.442040+00:00"
+    }
+  ],
+  "offline_mode": false
+}

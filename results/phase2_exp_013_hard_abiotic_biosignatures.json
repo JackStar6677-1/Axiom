@@ -1,0 +1,28 @@
+{
+  "experiment": "EXP-013",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "n_worlds": 180,
+  "n_hard_abiotic_false_positives": 60,
+  "naive_gibbs_roc_auc_ci95": {
+    "point": 0.55625,
+    "ci95_low": 0.47871999973537194,
+    "ci95_high": 0.6431952581135405
+  },
+  "naive_gibbs_pr_auc_ci95": {
+    "point": 0.3270135229643413,
+    "ci95_low": 0.26322682890960086,
+    "ci95_high": 0.4151267786985195
+  },
+  "context_aware_roc_auc_ci95": {
+    "point": 0.9986111111111111,
+    "ci95_low": 0.9945093684872914,
+    "ci95_high": 1.0
+  },
+  "context_aware_pr_auc_ci95": {
+    "point": 0.9976190476190477,
+    "ci95_low": 0.9909818228366615,
+    "ci95_high": 1.0
+  },
+  "naive_hard_abiotic_fpr_at_90pct_recall": 1.0,
+  "context_hard_abiotic_fpr_at_90pct_recall": 0.0
+}

@@ -13,3 +13,8 @@ All hypotheses in PROJECT AXIOM are classified into three strict epistemic tiers
 | **H2.2** | Tier 2 (Analog) | Open-quantum decoherence obeys $V^2+D^2 \le 1$, dark-photon kinetic mixing enables barrier tunneling, and 8-qubit GJW wormhole teleportation transmits $I(R_{\text{ref}}:R_{\text{out}}) > 0$ only when $g \neq 0$. | **Verified** | $V^2+D^2 = 1.000$ at $\gamma=0$ and $\le 1$ for all $\gamma$; dark-photon error `< 1e-4`; GJW $I=0$ at $g=0$ and $I>0$ at $g=\pm 1.2$. |
 | **H2.3** | Tier 2 (Analog) | Numerical 4D RK4 geodesics reproduce Einstein's weak-field Schwarzschild deflection, while Morris-Thorne wormhole traversal preserves $|v_{\text{local}}| \le c$ only by violating the Null Energy Condition (NEC). | **Verified** | Schwarzschild max relative error `0.304%` (`null_drift <= 2.20e-9`); Morris-Thorne `nec_min = -0.0796 < 0`, `nec_violated = True`. |
 | **H3.1** | Tier 3 (Excluded) | Non-interacting spiritual entities or causally disconnected extra dimensions can be detected empirically. | **Excluded** | Unfalsifiable without a physical interaction term; explicitly separated from Tier 1 and Tier 2. |
+
+
+## Phase II Audited Hypotheses (`H-P2-1` to `H-P2-8`)
+
+See [reports/HYPOTHESIS_EVALUATION.md](reports/HYPOTHESIS_EVALUATION.md) and [reports/NEGATIVE_RESULTS.md](reports/NEGATIVE_RESULTS.md) for the full Phase II evaluations, including the explicit refutation of Phase I naive Gibbs disequilibrium against hard abiotic photolysis/volcanism (`EXP-013`), the zero-lag GOES-18 vs Kp null (`EXP-023`), and the zero unresolved extraterrestrial sky anomalies finding in the 4-scan GBT ABAC campaign (`EXP-010`).

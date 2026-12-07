@@ -1,22 +1,18 @@
 # PROJECT AXIOM — Implementation Progress (`PROGRESS.md`)
 
-## Module & Deliverable Status
+## Phase I & Phase II Status (`v0.2.0 — JackStar Observatory Ecosystem`)
 
 | Component | Status | Verification |
 |---|---|---|
 | Rust Core (`axiom_core` + `axiom-cli.exe`) | **Complete** | `cargo test --release`: 7/7 passed |
-| `AXIOM Atlas` (`python/axiom/atlas.py`) | **Complete** | 7 datasets tracked in `data/manifest.json` (`< 53 MB`) |
-| `AXIOM Spectrum` (`rust/src/spectrum.rs`, `python/axiom/spectrum.py`) | **Complete** | Voyager 1 recovered (`SNR 584.40`); I/Q `BER = 0.0` |
-| `AXIOM Cortex` (`python/axiom/cortex.py`) | **Complete** | Blind SETI `ROC-AUC = 1.000`; Blind portal `ROC-AUC = 1.000` |
-| `AXIOM Quantum` (`python/axiom/quantum.py`) | **Complete** | Lindblad, dark photon, and 8-qubit GJW verified |
-| `AXIOM Genesis` (`rust/src/genesis.rs`, `python/axiom/genesis.py`) | **Complete** | Symplectic drift `< 1e-6`; light-cone leakage `< 1e-8` |
-| `AXIOM Bios` (`python/axiom/bios.py`) | **Complete** | 3-observer benchmark `ROC-AUC = 1.000`; Gray-Scott verified |
-| `AXIOM Nexus` (`rust/src/nexus.rs`, `python/axiom/nexus.py`) | **Complete** | Joint energy drift `2.87e-5`; `6.74x` bridge gain |
-| `AXIOM Continuum` (`rust/src/continuum.rs`, `python/axiom/continuum.py`) | **Complete** | Schwarzschild error `0.304%`; Morris-Thorne NEC flagged |
-| Automated Test Suite (`tests/*.py`) | **Complete** | `uv run pytest -v`: 14/14 passed |
-| Invariant Audit (`uv run axiom audit`) | **Complete** | 11/11 scientific & mathematical invariants verified |
-
-## Next Research Phases
-
-- **`v0.3` Live RF Hardware:** Connect `axiom.spectrum` to RTL-SDR / HackRF One USB I/Q streams for terrestrial RFI baseline profiling.
-- **`v0.9` Symbolic Law Discovery:** Extend `BlindPhysicistAgent` with sparse symbolic regression (SINDy) to infer hidden-sector PDE couplings directly from `S_A(t)`.
+| `AXIOM Atlas v2` (`python/axiom/atlas.py`) | **Complete** | 15 real public datasets (`data/manifest.json`) + honest `unreachable_sources` ledger |
+| `AXIOM Spectrum v2` + `Sonification` | **Complete** | Full 2.93 MHz GBT ABAC scan (`3.77M` ch), `PyWavelets` DWT, real spectrogram WAV synthesis |
+| `AXIOM Cortex` + `AuditedTriageModel` | **Complete** | Cross-scan held-out (`OFF1→OFF2→ON2`) low-SNR curves + 95% bootstrap CIs + Platt calibration |
+| `AXIOM Explain` + Evidence Contract v2 | **Complete** | 9 full GBT candidate bundles (`evidence/AX-RF-000001..000009/`) + `AX-GW-170814` |
+| `AXIOM Discovery` (Module 9) | **Complete** | Blind SINDy ODE discovery (`EXP-006`), evolutionary search + tachyonic rejection (`EXP-008`) |
+| `AXIOM Quantum`, `Genesis`, `Nexus`, `Continuum` | **Complete** | Bidirectional digital channel (`EXP-007`), backreaction (`EXP-015`), 4/4 adversarial causality audit (`EXP-016`) |
+| `AXIOM Bios` (Hard Abiotic Audit) | **Complete** | 60 hard UV photolysis / volcanic false positives (`EXP-013`) + Brusselator chemical clock (`EXP-012`) |
+| Ecosystem Adapters (`python/axiom/ecosystem/`) | **Complete** | 5 real bugs fixed (`omnisky-miner` + `AstroControlSim`) + 50-antenna UV synthesis (`EXP-021`) |
+| `AXIOM Observatory` (`python/axiom/observatory.py`) | **Complete** | Local real-data web server (`uv run axiom observatory`) + live `psutil` telemetry |
+| Scientific Reports & Word Papers | **Complete** | 7 `reports/*.md` + 2 professional `.docx` papers in `reports/word/` |
+| Automated Verification Suite | **Complete** | `cargo test --release`, `uv run pytest -v`, and `uv run axiom audit` (19/19 checks) |

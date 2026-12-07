@@ -1,10 +1,9 @@
-# PROJECT AXIOM
+# PROJECT AXIOM — Phase II (`v0.2.0`)
 
-**Computational Research of Information, Hidden Interactions, and Spacetime**
+**JackStar Observatory — Powered by AXIOM**  
+*Autonomous Scientific Discovery, Real Anomaly Investigation & Computational Physics Framework*
 
 > *Do not break the laws of reality. Discover the laws we have yet to understand.*
-
-PROJECT AXIOM is an 8-module hybrid **Rust + Python** scientific research framework built to investigate how information is detected, reconstructed, and transmitted across known and hypothetical physical systems—grounded in real public astronomical datasets, strict conservation laws, and observer-agnostic machine learning.
 
 ## Quickstart
 
@@ -13,33 +12,27 @@ PROJECT AXIOM is an 8-module hybrid **Rust + Python** scientific research framew
 $env:CARGO_BUILD_JOBS = "4"
 Push-Location rust ; cargo test --release ; cargo build --release ; Pop-Location
 
-# 2. Check repository & dataset status
-uv run axiom status
-
-# 3. Fetch public scientific datasets & execute all 5 experiments
+# 2. Fetch public datasets & execute Phase I + Phase II campaigns (EXP-001..EXP-024)
 uv run axiom fetch-data
 uv run axiom run-experiments
+uv run axiom run-phase2
 
-# 4. Run full automated verification & invariant audit
+# 3. Generate Word (.docx) scientific report (ES) & research paper (EN)
+uv run python scripts/generate_word_papers.py
+
+# 4. Run full verification & invariant audit (Rust + Pytest + 19 Audit Checks)
 uv run pytest -v
 uv run axiom audit
+
+# 5. Launch real data-backed AXIOM Observatory web UI (http://127.0.0.1:8765)
+uv run axiom observatory
 ```
 
-## Headline Verified Results (`v0.1.0`)
+## Phase II Highlights (`v0.2.0`)
 
-- **Real Radio Astronomy (`EXP-001`):** Blindly recovered `VOYAGER-1` in Breakthrough Listen GBT data at `8419.5427 MHz` (`SNR = 584.40`, drift `-0.375 Hz/s`), and achieved **`1.000` ROC-AUC** on blind multi-family injections over real GBT noise (outperforming linear de-drifting on chirped bursts, `1.00` vs `0.80` recall).
-- **Observer-Bias & Agnostic Biosignatures (`EXP-002`):** Across 160 planetary atmospheres + `501` NASA Exoplanet Archive records (including `K2-18 b`), an $\text{O}_2$-phobic alien observer scored **`0.00` recall on Modern Earth**, whereas `AXIOM Bios` thermodynamic Gibbs disequilibrium achieved **`1.000` ROC-AUC** across oxic, anoxic, and cryogenic alien worlds.
-- **Gravitational Waves (`EXP-003`):** Recovered the `GW150914` Hanford/Livingston cross-correlation peak (`r = 0.4705`) at `7.32 ms`, strictly inside the `±10.01 ms` speed-of-light chord bound.
-- **Hidden-Sector Portal & Resonant Bridge (`EXP-004`):** Conserved joint two-sector Hamiltonian energy to `2.87e-5`, detected hidden coupling blindly (`ROC-AUC = 1.000`), and achieved a `6.74x` resonant normal-mode amplification.
-- **Quantum & Relativistic Audits (`EXP-005`):** Verified Lindblad $V^2 + D^2 \le 1$, dark-photon kinetic mixing (`< 1e-4` error), 8-qubit GJW wormhole causality ($I=0$ at $g=0$), Schwarzschild GR deflection (`0.304%` max error), and Morris-Thorne NEC exotic-matter violation (`nec_violated = True`).
-
-## Governance & Scientific Documentation
-
-- [AGENTS.md](AGENTS.md) — Multidisciplinary roles, anti-hardcoding rules, and resumption checklist
-- [AXIOM_MASTER_PLAN.md](AXIOM_MASTER_PLAN.md) — Architecture, 8-module design, and roadmap
-- [SCIENTIFIC_FOUNDATIONS.md](SCIENTIFIC_FOUNDATIONS.md) — Equations and peer-reviewed bibliography
-- [HYPOTHESES.md](HYPOTHESES.md) — Tier 1, Tier 2, and excluded Tier 3 hypotheses
-- [DATASETS.md](DATASETS.md) — Public data sources, sizes, and SHA-256 provenance
-- [EXPERIMENTS.md](EXPERIMENTS.md) — Full experimental methodology and measured results
-- [PROGRESS.md](PROGRESS.md) — Module implementation status and next phases
-- [VALIDATION.md](VALIDATION.md) — Mathematical & physical invariant audit ledger
+- **Real Radio Astronomy ABAC Campaign (`EXP-010`, `018`, `019`, `020`):** Scanned `3,774,880` fine GBT channels across 4 real scans (`ON1`, `OFF1`, `ON2`, `OFF2`, `202.55 MB`). Blindly confirmed `Voyager 1` (`AX-RF-000001`, `1010`, `SNR 558.3`, `-237.49 Hz` ON1→ON2 shift), rejected 48 intermittent `OFF-1` zero-drift birdies, and reported **0 unresolved extraterrestrial candidates**.
+- **Honest Phase I Audit (`EXP-013`, `022`, `024`):** Replaced saturated `ROC-AUC = 1.000` benchmarks with strict cross-scan low-SNR injection-recovery curves (`OFF1→OFF2→ON2`, Unsup `AUC = 0.714`, Calibrated Triage `AUC = 0.800`, `0.00 FA/hr`) and 60 hard abiotic photolysis/volcanic false-positive worlds (exposing naive Gibbs failure at `AUC = 0.556` vs photochemical context `0.9986`).
+- **3-Detector `GW170814` & NOAA SWPC (`EXP-009`, `023`):** Verified causal propagation across `H1`/`L1`/`V1` (`H1-L1 = 8.06 ms`), and documented an honest zero-lag null (`r = 0.037`, `p = 0.896`) on real GOES-18 X-rays vs Kp.
+- **Autonomous Discovery (`AXIOM Discovery`, `EXP-006..008`):** Blind SINDy nonlinear coupled equation recovery ($R^2 = 0.999988$, `0.0` at $\varepsilon=0$), bidirectional BPSK portal channel (`0.190 bits/sim-s`), and evolutionary optimization with tachyonic rejection.
+- **Ecosystem Integration & 5 Real Bug Fixes:** Audited adapters for `omnisky-miner` (`30b7eda5`) and `AstroControlSim` (`994787d4`), eliminating random dummy CNN weights, fallback coordinates, fake IPFS CIDs, synthetic sine-wave audio, and partial TCP 86-byte framing.
+- **Reports & Professional Word Papers:** 7 Markdown reports under `reports/` plus publication-grade `.docx` documents in `reports/word/` (`AXIOM_Phase_II_Informe_Cientifico_ES.docx` and `AXIOM_Phase_II_Research_Paper_EN.docx`).

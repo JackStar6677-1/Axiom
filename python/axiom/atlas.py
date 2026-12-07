@@ -1,13 +1,13 @@
-"""AXIOM Atlas: Streaming open-science dataset ingestion, SHA-256 provenance, and HDF5/Parquet slicing."""
+"""AXIOM Atlas v2: Streaming open-science ingestion, SHA-256 provenance, GBT ABAC cadence, GW170814, and NOAA SWPC."""
 
 from __future__ import annotations
 
+from datetime import datetime, timezone
 import hashlib
 import json
-import urllib.request
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+import urllib.request
 
 import h5py
 import hdf5plugin  # noqa: F401 - registers Bitshuffle/LZ4 filters for Breakthrough Listen HDF5
@@ -17,12 +17,39 @@ import pyarrow.parquet as pq
 
 from axiom.bridge import find_repo_root
 
-USER_AGENT = "AXIOM-Scientific-Atlas/0.1"
+USER_AGENT = "AXIOM-Scientific-Atlas/0.2"
 
-VOYAGER1_GBT_URL = (
-    "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/"
-    "single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0000.h5"
-)
+# Breakthrough Listen Green Bank Telescope (GBT) Real ABAC ON-OFF Cadence (Voyager 1, 2020-07-16)
+BL_BASE = "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/"
+GBT_ABAC_URLS = {
+    "voyager1_gbt_2020": (
+        BL_BASE + "single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0000.h5",
+        "voyager1_gbt_2020.h5",
+    ),
+    "gbt_abac_off1_0012": (
+        BL_BASE + "single_coarse_guppi_59046_80354_DIAG_VOYAGER-1_0012.rawspec.0000.h5",
+        "gbt_abac_off1_0012.h5",
+    ),
+    "gbt_abac_on2_0013": (
+        BL_BASE + "single_coarse_guppi_59046_80672_DIAG_VOYAGER-1_0013.rawspec.0000.h5",
+        "gbt_abac_on2_0013.h5",
+    ),
+    "gbt_abac_off2_0014": (
+        BL_BASE + "single_coarse_guppi_59046_80989_DIAG_VOYAGER-1_0014.rawspec.0000.h5",
+        "gbt_abac_off2_0014.h5",
+    ),
+    "gbt_hires_on1_0011": (
+        BL_BASE + "single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0002.h5",
+        "gbt_hires_on1_0011.h5",
+    ),
+    "gbt_hires_off1_0012": (
+        BL_BASE + "single_coarse_guppi_59046_80354_DIAG_VOYAGER-1_0012.rawspec.0002.h5",
+        "gbt_hires_off1_0012.h5",
+    ),
+}
+
+VOYAGER1_GBT_URL = GBT_ABAC_URLS["voyager1_gbt_2020"][0]
+
 NASA_PSCOMPPARS_URL = (
     "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?"
     "query=select+top+500+pl_name,hostname,pl_rade,pl_bmasse,pl_dens,pl_eqt,"
@@ -39,6 +66,7 @@ NASA_TRANSITSPEC_URL = (
     "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?"
     "query=select+top+400+*+from+transitspec+where+plntransdep+is+not+null&format=json"
 )
+
 LIGO_GW150914_H1_URL = (
     "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/"
     "H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5"
@@ -47,7 +75,47 @@ LIGO_GW150914_L1_URL = (
     "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/"
     "L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5"
 )
+
+GW170814_URLS = {
+    "ligo_gw170814_h1": (
+        "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/"
+        "H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+        "H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+    ),
+    "ligo_gw170814_l1": (
+        "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/"
+        "L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+        "L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+    ),
+    "virgo_gw170814_v1": (
+        "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/"
+        "V-V1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+        "V-V1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+    ),
+}
+
+NOAA_URLS = {
+    "noaa_f107_solar_flux": (
+        "https://services.swpc.noaa.gov/json/f107_cm_flux.json",
+        "noaa_f107_cm_flux.json",
+    ),
+    "noaa_planetary_kp": (
+        "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+        "noaa_planetary_k_index.json",
+    ),
+    "noaa_goes_xrays_7d": (
+        "https://services.swpc.noaa.gov/json/goes/primary/xrays-7-day.json",
+        "noaa_goes_xrays_7d.json",
+    ),
+}
+
 LOFAR_ROAD_ZENODO_URL = "https://zenodo.org/api/records/8028045"
+
+REMOTE_CATALOG_PROBES = {
+    "simbad_tap": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+main_id+FROM+basic",
+    "gaia_dr3_tap": "https://gea.esac.esa.int/tap-server/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+source_id+FROM+gaiadr3.gaia_source",
+    "vizier_chime_frb": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+*+FROM+%22J/ApJS/257/59/table2%22",
+}
 
 
 def data_dir() -> Path:
@@ -61,8 +129,11 @@ def manifest_path() -> Path:
 def _load_manifest() -> dict[str, Any]:
     mp = manifest_path()
     if mp.exists():
-        return json.loads(mp.read_text(encoding="utf-8"))
-    return {"datasets": {}}
+        data = json.loads(mp.read_text(encoding="utf-8"))
+        data.setdefault("datasets", {})
+        data.setdefault("unreachable_sources", {})
+        return data
+    return {"datasets": {}, "unreachable_sources": {}}
 
 
 def _save_manifest(manifest: dict[str, Any]) -> None:
@@ -90,8 +161,8 @@ def stream_download(
     url: str,
     dest: Path,
     dataset_key: str,
-    max_single_file_mb: float = 100.0,
-    max_total_cache_mb: float = 250.0,
+    max_single_file_mb: float = 120.0,
+    max_total_cache_mb: float = 10240.0,
 ) -> dict[str, Any]:
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists() and dest.stat().st_size > 0:
@@ -119,7 +190,7 @@ def stream_download(
     total_bytes = 0
     max_bytes = int(max_single_file_mb * 1024 * 1024)
 
-    with urllib.request.urlopen(req, timeout=60) as resp, tmp_dest.open("wb") as out:
+    with urllib.request.urlopen(req, timeout=90) as resp, tmp_dest.open("wb") as out:
         while chunk := resp.read(1024 * 1024):
             total_bytes += len(chunk)
             if total_bytes > max_bytes:
@@ -150,10 +221,42 @@ def fetch_voyager1_gbt() -> Path:
     return dest
 
 
+def fetch_gbt_abac_cadence() -> dict[str, Path]:
+    paths: dict[str, Path] = {}
+    for key, (url, fname) in GBT_ABAC_URLS.items():
+        dest = data_dir() / "raw" / fname
+        stream_download(url, dest, key, max_single_file_mb=80.0)
+        paths[key] = dest
+    return paths
+
+
+def inspect_gbt_header(h5_path: Path) -> dict[str, Any]:
+    with h5py.File(h5_path, "r") as f:
+        dset = f["data"]
+        attrs = dict(dset.attrs)
+        src = attrs.get("source_name", b"UNKNOWN")
+        if isinstance(src, bytes):
+            src = src.decode("utf-8", errors="replace")
+        return {
+            "path": str(h5_path),
+            "source_name": str(src),
+            "shape": [int(x) for x in dset.shape],
+            "fch1_mhz": float(attrs["fch1"]),
+            "foff_mhz": float(attrs["foff"]),
+            "tsamp_sec": float(attrs["tsamp"]),
+            "tstart_mjd": float(attrs["tstart"]),
+            "src_raj_hr": float(attrs.get("src_raj", np.nan)),
+            "src_dej_deg": float(attrs.get("src_dej", np.nan)),
+            "telescope_id": int(attrs.get("telescope_id", -1)),
+        }
+
+
 def load_gbt_waterfall_slice(
     h5_path: Path | None = None,
     freq_min_mhz: float | None = None,
     freq_max_mhz: float | None = None,
+    chan_start: int | None = None,
+    chan_end: int | None = None,
 ) -> tuple[np.ndarray, dict[str, Any]]:
     path = h5_path or (data_dir() / "raw" / "voyager1_gbt_2020.h5")
     with h5py.File(path, "r") as f:
@@ -168,7 +271,10 @@ def load_gbt_waterfall_slice(
             source_name = source_name.decode("utf-8", errors="replace")
 
         n_time, n_pol, n_freq = dset.shape
-        if freq_min_mhz is not None and freq_max_mhz is not None:
+        if chan_start is not None and chan_end is not None:
+            lo = max(0, int(chan_start))
+            hi = min(n_freq, int(chan_end))
+        elif freq_min_mhz is not None and freq_max_mhz is not None:
             ch_a = int(round((freq_min_mhz - fch1) / foff))
             ch_b = int(round((freq_max_mhz - fch1) / foff))
             lo = max(0, min(ch_a, ch_b))
@@ -185,6 +291,8 @@ def load_gbt_waterfall_slice(
         "foff_mhz": float(foff),
         "tsamp_sec": float(tsamp),
         "tstart_mjd": float(tstart),
+        "src_raj_hr": float(attrs.get("src_raj", np.nan)),
+        "src_dej_deg": float(attrs.get("src_dej", np.nan)),
         "n_time": int(data_slice.shape[0]),
         "n_freq": int(data_slice.shape[1]),
         "global_n_freq": int(n_freq),
@@ -231,6 +339,24 @@ def fetch_ligo_gw150914() -> tuple[Path, Path]:
     return h1_path, l1_path
 
 
+def fetch_ligo_virgo_gw170814() -> dict[str, Path]:
+    out: dict[str, Path] = {}
+    for key, (url, fname) in GW170814_URLS.items():
+        dest = data_dir() / "raw" / fname
+        stream_download(url, dest, key, max_single_file_mb=20.0)
+        out[key] = dest
+    return out
+
+
+def fetch_noaa_solar_spaceweather() -> dict[str, Path]:
+    out: dict[str, Path] = {}
+    for key, (url, fname) in NOAA_URLS.items():
+        dest = data_dir() / "raw" / fname
+        stream_download(url, dest, key, max_single_file_mb=25.0)
+        out[key] = dest
+    return out
+
+
 def load_ligo_strain(hdf5_path: Path) -> tuple[np.ndarray, float, float]:
     with h5py.File(hdf5_path, "r") as f:
         strain = np.asarray(f["strain"]["Strain"][:], dtype=np.float64)
@@ -266,16 +392,52 @@ def inspect_lofar_road_zenodo() -> dict[str, Any]:
     }
 
 
-def fetch_all_datasets() -> dict[str, Any]:
-    voyager = fetch_voyager1_gbt()
+def probe_remote_catalogs() -> dict[str, Any]:
+    """Probe external astronomical catalog endpoints and record unreachable status transparently."""
+    status: dict[str, Any] = {}
+    m = _load_manifest()
+    for name, url in REMOTE_CATALOG_PROBES.items():
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=6) as resp:
+                status[name] = {
+                    "reachable": True,
+                    "http_status": resp.status,
+                    "checked_utc": datetime.now(timezone.utc).isoformat(),
+                }
+                m["unreachable_sources"].pop(name, None)
+        except Exception as exc:
+            entry = {
+                "reachable": False,
+                "url": url,
+                "error": str(exc),
+                "checked_utc": datetime.now(timezone.utc).isoformat(),
+            }
+            status[name] = entry
+            m["unreachable_sources"][name] = entry
+    _save_manifest(m)
+    return status
+
+
+def fetch_all_datasets(include_phase2: bool = True) -> dict[str, Any]:
+    res: dict[str, Any] = {}
+    if include_phase2:
+        gbt = fetch_gbt_abac_cadence()
+        res["gbt_abac_cadence"] = {k: str(v) for k, v in gbt.items()}
+        gw17 = fetch_ligo_virgo_gw170814()
+        res["ligo_virgo_gw170814"] = {k: str(v) for k, v in gw17.items()}
+        noaa = fetch_noaa_solar_spaceweather()
+        res["noaa_spaceweather"] = {k: str(v) for k, v in noaa.items()}
+        res["remote_catalog_probes"] = probe_remote_catalogs()
+    else:
+        res["voyager1_h5"] = str(fetch_voyager1_gbt())
+
     ps_pq, tr_pq = fetch_nasa_exoplanets()
     h1, l1 = fetch_ligo_gw150914()
     lofar = inspect_lofar_road_zenodo()
-    return {
-        "voyager1_h5": str(voyager),
-        "nasa_pscomppars_parquet": str(ps_pq),
-        "nasa_transitspec_parquet": str(tr_pq),
-        "ligo_h1_h5": str(h1),
-        "ligo_l1_h5": str(l1),
-        "lofar_road_remote": lofar,
-    }
+    res["nasa_pscomppars_parquet"] = str(ps_pq)
+    res["nasa_transitspec_parquet"] = str(tr_pq)
+    res["ligo_h1_h5"] = str(h1)
+    res["ligo_l1_h5"] = str(l1)
+    res["lofar_road_remote"] = lofar
+    return res

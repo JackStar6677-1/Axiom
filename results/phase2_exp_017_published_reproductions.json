@@ -1,0 +1,27 @@
+{
+  "experiment": "EXP-017",
+  "evidence_origin": "PUBLISHED_REPRODUCTION",
+  "voyager1_gbt_2020_drift": {
+    "measured_freq_mhz": 8419.542733579874,
+    "measured_drift_hz_s": -0.375,
+    "published_expected_drift_range_hz_s": [
+      -0.4,
+      -0.35
+    ],
+    "reproduced": true
+  },
+  "ligo_gw150914_lag": {
+    "measured_lag_ms": 7.32421875,
+    "published_abbott2016_lag_ms": 6.9,
+    "within_1ms_tolerance": true
+  },
+  "ligo_virgo_gw170814_3detector": {
+    "measured_h1_l1_lag_ms": 8.056640625,
+    "published_abbott2017_h1_l1_approx_ms": 8.0,
+    "all_3_baselines_causal": true
+  },
+  "einstein_schwarzschild_deflection": {
+    "max_rel_error": 0.003038495605659173,
+    "reproduced_within_1pct": true
+  }
+}

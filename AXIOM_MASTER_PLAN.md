@@ -52,3 +52,11 @@ where $t$ indexes time integrations, $f$ frequency channels, $b$ antenna baselin
 | `0.7` | Coupled hidden-sector phase-diagram exploration | **Completed** |
 | `0.8` | Pseudo-Riemannian spacetime geometry & NEC auditing (`Continuum`) | **Completed** |
 | `1.0` | Reproducible open-science computational research platform | **Foundation Verified (`v0.1.0`)** |
+
+
+## 5. Phase II Ecosystem Additions (`JackStar Observatory — Powered by AXIOM`)
+
+- **Module 9 — `AXIOM Discovery` (`python/axiom/discovery.py`):** Autonomous `OBSERVE → DETECT → HYPOTHESIZE → SIMULATE → REFUTE → REFINE` loop with SINDy blind equation discovery, evolutionary optimization, checkpointing, and negative-result archival.
+- **`AXIOM Explain` (`python/axiom/explain.py`):** Multi-hypothesis competing explanation engine, Sidak/Bonferroni look-elsewhere correction, and Section-12 Evidence Contract directory writer (`evidence/`).
+- **`AXIOM Observatory` (`python/axiom/observatory.py`, `observatory/index.html`):** Real data-backed local web UI with live `psutil` hardware telemetry, real WAV sonification (`python/axiom/sonification.py`), 50-antenna UV synthesis visualization, and strict visual provenance badges.
+- **Audited Ecosystem Adapters (`python/axiom/ecosystem/`):** Pinned integration with `omnisky-miner` (`30b7eda5`) and `AstroControlSim` (`994787d4`) eliminating 5 real integrity bugs without modifying upstream remotes.

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JackStar Observatory — Powered by AXIOM</title>
+  <style>
+    :root {
+      --bg: #0b1020; --panel: #121a30; --border: #233056; --text: #e6edf7; --muted: #93a4c4;
+      --real: #10b981; --inj: #f59e0b; --sim: #8b5cf6; --inst: #06b6d4; --err: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 14px 22px; background: #0e1529; border-bottom: 1px solid var(--border); }
+    header h1 { margin: 0; font-size: 1.15rem; letter-spacing: 0.04em; }
+    .sub { color: var(--muted); font-size: 0.82rem; }
+    .hw-bar { display: flex; gap: 14px; font-size: 0.82rem; color: var(--muted); }
+    .hw-bar span b { color: var(--text); }
+    nav { display: flex; gap: 8px; padding: 10px 22px; background: #0d1426; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    nav button { background: var(--panel); color: var(--text); border: 1px solid var(--border); padding: 7px 14px; border-radius: 6px; cursor: pointer; font-size: 0.84rem; }
+    nav button.active { background: #1d4ed8; border-color: #3b82f6; }
+    main { padding: 18px 22px; max-width: 1480px; margin: 0 auto; }
+    .tab { display: none; }
+    .tab.active { display: block; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-bottom: 16px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .card h3 { margin: 0 0 8px; font-size: 0.96rem; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; margin-right: 6px; }
+    .b-real { background: rgba(16,185,129,0.2); color: #34d399; border: 1px solid #10b981; }
+    .b-inj { background: rgba(245,158,11,0.2); color: #fbbf24; border: 1px solid #f59e0b; }
+    .b-sim { background: rgba(139,92,246,0.2); color: #c4b5fd; border: 1px solid #8b5cf6; }
+    .b-inst { background: rgba(6,182,212,0.2); color: #67e8f9; border: 1px solid #06b6d4; }
+    .b-warn { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid #ef4444; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    img.fig { width: 100%; border-radius: 8px; border: 1px solid var(--border); background: #fff; }
+    canvas { width: 100%; background: #070b16; border: 1px solid var(--border); border-radius: 8px; }
+    audio { width: 100%; margin-top: 8px; }
+    .disclaimer { font-size: 0.76rem; color: var(--muted); border-left: 3px solid var(--inj); padding-left: 8px; margin-top: 6px; }
+    .metric { font-size: 1.45rem; font-weight: 700; margin: 4px 0; }
+  </style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>JACKSTAR OBSERVATORY — POWERED BY AXIOM</h1>
+    <div class="sub">Unified Scientific Discovery Interface (All metrics strictly live from backend calculations & real datasets)</div>
+  </div>
+  <div class="hw-bar" id="hw-bar">Loading live hardware telemetry...</div>
+</header>
+
+<nav>
+  <button class="active" onclick="showTab('overview', this)">Overview & Provenance</button>
+  <button onclick="showTab('candidates', this)">Real Candidates & Sonification</button>
+  <button onclick="showTab('array', this)">AstroControlSim 50-Antenna UV</button>
+  <button onclick="showTab('discovery', this)">Discovery, Physics & Negative Results</button>
+  <button onclick="showTab('figures', this)">Measured Figures Gallery</button>
+</nav>
+
+<main>
+  <section id="tab-overview" class="tab active">
+    <div class="grid" id="kpi-grid"></div>
+    <div class="card">
+      <h3>Tracked Public Datasets & SHA-256 Provenance</h3>
+      <table id="dataset-table"><thead><tr><th>Key</th><th>Size (MB)</th><th>SHA-256</th><th>Path</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="card" style="margin-top:14px;">
+      <h3>Transparent Unreachable External Sources (Never Substituted with Synthetic Data)</h3>
+      <table id="unreachable-table"><thead><tr><th>Source</th><th>Error</th><th>Checked UTC</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <section id="tab-candidates" class="tab">
+    <div class="disclaimer">
+      <b>Epistemic Separation:</b> Every candidate below originates from real Green Bank Telescope (GBT) ABAC X-band scans.
+      Sonification maps measured radio frequency channels linearly into 240–2200 Hz audio tones and does <b>not</b> represent acoustic waves propagating in vacuum.
+    </div>
+    <div id="candidates-container" class="grid" style="margin-top:14px;"></div>
+  </section>
+
+  <section id="tab-array" class="tab">
+    <div class="disclaimer">
+      <span class="badge b-inst">SIMULATED INSTRUMENT</span>
+      AstroControlSim virtual 50-antenna interferometric layout and Earth-rotation aperture synthesis UV coverage (never presented as real telescope captures).
+    </div>
+    <div class="grid" style="margin-top:14px;">
+      <div class="card"><h3>50-Antenna Ground Layout (Meters)</h3><canvas id="canvas-ant" width="520" height="360"></canvas></div>
+      <div class="card"><h3>Aperture Synthesis UV Plane (Wavelengths)</h3><canvas id="canvas-uv" width="520" height="360"></canvas></div>
+    </div>
+    <div class="card" id="array-stats"></div>
+  </section>
+
+  <section id="tab-discovery" class="tab">
+    <div class="grid" id="discovery-grid"></div>
+    <div class="card">
+      <h3>Discarded / Negative / Tachyonic Configurations Preserved by AXIOM Discovery</h3>
+      <table id="negative-table"><thead><tr><th>Gen</th><th>Epsilon</th><th>Drive Freq</th><th>Rejection Reason</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <section id="tab-figures" class="tab">
+    <div class="grid" id="figures-grid"></div>
+  </section>
+</main>
+
+<script>
+function showTab(name, btn) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  btn.classList.add('active');
+}
+
+function originBadge(origin) {
+  if (!origin) return '';
+  if (origin === 'REAL_OBSERVATION') return '<span class="badge b-real">REAL OBSERVATION</span>';
+  if (origin === 'REAL_OBS_WITH_SYNTHETIC_INJECTION') return '<span class="badge b-inj">SYNTHETIC INJECTION</span>';
+  if (origin === 'SIMULATED_INSTRUMENT') return '<span class="badge b-inst">SIMULATED INSTRUMENT</span>';
+  return '<span class="badge b-sim">' + origin + '</span>';
+}
+
+function drawScatter(canvasId, pts, color, labelX) {
+  const c = document.getElementById(canvasId);
+  if (!c || !pts.length) return;
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const maxR = Math.max(...xs.map(Math.abs), ...ys.map(Math.abs), 1) * 1.1;
+  ctx.strokeStyle = '#1e293b';
+  ctx.beginPath(); ctx.moveTo(0, c.height/2); ctx.lineTo(c.width, c.height/2);
+  ctx.moveTo(c.width/2, 0); ctx.lineTo(c.width/2, c.height); ctx.stroke();
+  ctx.fillStyle = color;
+  for (const [x, y] of pts) {
+    const px = c.width/2 + (x / maxR) * (c.width * 0.44);
+    const py = c.height/2 - (y / maxR) * (c.height * 0.44);
+    ctx.fillRect(px - 2, py - 2, 4, 4);
+  }
+  ctx.fillStyle = '#93a4c4'; ctx.font = '11px sans-serif';
+  ctx.fillText(labelX + ' (±' + maxR.toFixed(1) + ')', 10, c.height - 10);
+}
+
+async function loadAll() {
+  const res = await fetch('/api/snapshot');
+  const d = await res.json();
+  const hw = d.hardware;
+  document.getElementById('hw-bar').innerHTML =
+    `<span>CPU: <b>${hw.cpu_percent}%</b> (${hw.cpu_logical_cores} threads)</span>` +
+    `<span>RAM Free: <b>${hw.ram_available_gb} / ${hw.ram_total_gb} GB</b></span>` +
+    `<span>Disk Free: <b>${hw.disk_free_gb} GB</b></span>`;
+
+  const abac = d.phase2_summary.gbt_abac || {};
+  const sens = d.phase2_summary.heldout_sensitivity || {};
+  const gw = d.phase2_summary.gw170814 || {};
+  const sindy = d.phase2_summary.blind_sindy || {};
+  document.getElementById('kpi-grid').innerHTML = `
+    <div class="card">${originBadge('REAL_OBSERVATION')}<h3>GBT ABAC Channels Scanned</h3><div class="metric">${(abac.total_channels_scanned||0).toLocaleString()}</div><div class="sub">${abac.total_scans||0} real scans · ${((abac.total_observing_seconds||0)/60).toFixed(1)} min</div></div>
+    <div class="card">${originBadge('REAL_OBSERVATION')}<h3>Cataloged Real Candidates</h3><div class="metric">${d.candidates.length}</div><div class="sub">Complete Evidence Contract bundles</div></div>
+    <div class="card">${originBadge('REAL_OBS_WITH_SYNTHETIC_INJECTION')}<h3>Held-Out ON-2 Low-SNR AUC</h3><div class="metric">${sens.overall_cortex_unsup_roc_auc_ci95 ? sens.overall_cortex_unsup_roc_auc_ci95.point.toFixed(3) : 'N/A'}</div><div class="sub">FA/hr: ${sens.heldout_false_alarms_per_obs_hour !== undefined ? sens.heldout_false_alarms_per_obs_hour.toFixed(2) : 'N/A'}</div></div>
+    <div class="card">${originBadge('REAL_OBSERVATION')}<h3>GW170814 3-Detector Lag</h3><div class="metric">${gw.h1_l1_lag_ms !== undefined ? gw.h1_l1_lag_ms.toFixed(2)+' ms' : 'N/A'}</div><div class="sub">H1-L1 r=${gw.h1_l1_corr_peak !== undefined ? gw.h1_l1_corr_peak.toFixed(3) : 'N/A'} · Causal: ${gw.h1_l1_causal_ok}</div></div>
+  `;
+
+  const dsBody = document.querySelector('#dataset-table tbody');
+  dsBody.innerHTML = Object.values(d.manifest.datasets || {}).map(x =>
+    `<tr><td><b>${x.key}</b></td><td>${(x.size_bytes/(1024*1024)).toFixed(2)}</td><td><code>${(x.sha256||'').slice(0,16)}...</code></td><td>${x.local_path}</td></tr>`
+  ).join('');
+
+  const unBody = document.querySelector('#unreachable-table tbody');
+  const unList = Object.entries(d.manifest.unreachable_sources || {});
+  unBody.innerHTML = unList.length ? unList.map(([k,v]) =>
+    `<tr><td><b>${k}</b></td><td>${v.error}</td><td>${v.checked_utc}</td></tr>`
+  ).join('') : '<tr><td colspan="3">All probed remote sources reachable.</td></tr>';
+
+  document.getElementById('candidates-container').innerHTML = d.candidates.map(c => `
+    <div class="card">
+      <div>${originBadge(c.evidence_origin)}<span class="badge b-warn">${c.investigation_status}</span></div>
+      <h3 style="margin-top:6px;">${c.candidate_id} — ${(c.freq_mhz||0).toFixed(5)} MHz</h3>
+      <div class="sub">SNR: <b>${(c.snr||0).toFixed(1)}</b> · Drift: <b>${(c.drift_hz_s||0).toFixed(3)} Hz/s</b> · ABAC: <code>${(c.validation||{}).abac_pattern||'N/A'}</code></div>
+      <div class="sub">Leading Hypothesis: <b>${(c.hypotheses[0]||{}).hypothesis||'N/A'}</b></div>
+      ${c.waterfall_url ? `<img class="fig" style="margin-top:8px;" src="${c.waterfall_url}" />` : ''}
+      ${c.audio_url ? `<audio controls src="${c.audio_url}"></audio>` : ''}
+    </div>
+  `).join('');
+
+  const ac = d.phase2_summary.astrocontrol || {};
+  if (ac.antenna_positions_m) {
+    drawScatter('canvas-ant', ac.antenna_positions_m, '#38bdf8', 'Ground X/Y meters');
+    const uvs = ac.uv_summary_subset || {u_lam: [], v_lam: []};
+    const uvPts = uvs.u_lam.map((u, i) => [u, uvs.v_lam[i]]);
+    drawScatter('canvas-uv', uvPts, '#a78bfa', 'UV wavelengths');
+    document.getElementById('array-stats').innerHTML =
+      `<b>50 Antennas</b> · ${ac.n_unique_baselines} unique baselines · Max baseline: ${ac.max_baseline_m.toFixed(2)} m · ` +
+      `Theoretical angular resolution @ 8.42 GHz: <b>${ac.theoretical_resolution_arcsec.toFixed(2)} arcsec</b> · ` +
+      `Dirty beam max sidelobe: <b>${ac.psf_peak_sidelobe_ratio.toFixed(3)}</b>`;
+  }
+
+  const disc = d.phase2_summary.discovery_evolutionary || {};
+  const ch = d.phase2_summary.bidirectional_channel || {};
+  const bio = d.phase2_summary.hard_biosignatures || {};
+  const aud = d.phase2_summary.physics_audits || {};
+  document.getElementById('discovery-grid').innerHTML = `
+    <div class="card">${originBadge('PHYSICAL_SIMULATION')}<h3>EXP-006 Blind SINDy Recovery</h3><div><code>${(sindy.coupled_discovery||{}).recovered_equation||'N/A'}</code></div><div class="sub">Held-out R²: ${((sindy.coupled_discovery||{}).heldout_r2||0).toFixed(5)} · Null eps=0 passed: ${sindy.adversarial_null_passed}</div></div>
+    <div class="card">${originBadge('PHYSICAL_SIMULATION')}<h3>EXP-007 Bidirectional Portal Channel</h3><div class="metric">${((ch.a_to_b_low_noise||{}).effective_capacity_bits_per_sim_s||0).toFixed(3)} bits/sim-s</div><div class="sub">Low-noise BER: ${(ch.a_to_b_low_noise||{}).ber} · Null eps=0 capacity: ${((ch.null_control_eps0||{}).effective_capacity_bits_per_sim_s||0).toFixed(3)}</div></div>
+    <div class="card">${originBadge('PHYSICAL_SIMULATION')}<h3>EXP-013 Hard Abiotic Biosignatures</h3><div class="metric">Context AUC: ${bio.context_aware_roc_auc_ci95 ? bio.context_aware_roc_auc_ci95.point.toFixed(3) : 'N/A'}</div><div class="sub">Naive Gibbs Hard-Abiotic FPR: ${((bio.naive_hard_abiotic_fpr_at_90pct_recall||0)*100).toFixed(1)}% → Context-Aware: ${((bio.context_hard_abiotic_fpr_at_90pct_recall||0)*100).toFixed(1)}%</div></div>
+    <div class="card">${originBadge('PHYSICAL_SIMULATION')}<h3>EXP-016 Adversarial Causality Audit</h3><div class="metric">${((aud.exp_016_adversarial_causality_audit||{}).all_4_adversarial_checks_passed) ? '4/4 BLOCKED' : 'CHECK'}</div><div class="sub">CFL, Quantum No-Signaling, Tachyonic Bound, Morris-Thorne NEC</div></div>
+  `;
+
+  const negBody = document.querySelector('#negative-table tbody');
+  negBody.innerHTML = (disc.discarded_examples || []).map(r =>
+    `<tr><td>${r.generation}</td><td>${r.epsilon}</td><td>${r.drive_freq}</td><td>${r.rejection_reason}</td></tr>`
+  ).join('') || '<tr><td colspan="4">No discarded examples recorded.</td></tr>';
+
+  document.getElementById('figures-grid').innerHTML = d.figures.map(f =>
+    `<div class="card"><h3>${f.name}</h3><img class="fig" src="${f.url}" /></div>`
+  ).join('');
+}
+
+loadAll();
+setInterval(async () => {
+  const r = await fetch('/api/hardware'); const hw = await r.json();
+  document.getElementById('hw-bar').innerHTML =
+    `<span>CPU: <b>${hw.cpu_percent}%</b> (${hw.cpu_logical_cores} threads)</span>` +
+    `<span>RAM Free: <b>${hw.ram_available_gb} / ${hw.ram_total_gb} GB</b></span>` +
+    `<span>Disk Free: <b>${hw.disk_free_gb} GB</b></span>`;
+}, 5000);
+</script>
+</body>
+</html>

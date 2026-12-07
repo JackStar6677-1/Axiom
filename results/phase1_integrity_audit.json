@@ -1,0 +1,75 @@
+{
+  "audited_utc": "2026-12-07T14:26:50.725499+00:00",
+  "phase1_roc_auc_1_000_root_cause_audit": {
+    "EXP-001": {
+      "phase1_reported_auc": 1.0,
+      "identified_weaknesses": [
+        "Train/test background windows were sampled from the SAME GBT scan (0011), lacking cross-scan independence.",
+        "Sample size (40 ctrl / 40 inj) was too small for tight confidence intervals.",
+        "Injected per-step SNR (4.5-11.0 -> integrated 18-44 sigma) sat far above the noise floor, saturating ROC-AUC at 1.000."
+      ],
+      "phase2_remediation": "EXP-022 & EXP-024 train strictly on OFF-1 (0012), validate on OFF-2 (0014), and test blindly on held-out ON-2 (0013) across hard low-SNR (0.6-3.5 per step -> 2.4-14 sigma integrated) with 95% bootstrap CIs and false alarms/hr."
+    },
+    "EXP-002": {
+      "phase1_reported_auc": 1.0,
+      "identified_weaknesses": [
+        "Abiotic control class contained only pure equilibrium worlds with tiny observational noise (0.8%), omitting realistic abiotic disequilibrium mechanisms."
+      ],
+      "phase2_remediation": "EXP-013 introduces 60 hard abiotic false-positive atmospheres (M-dwarf UV CO2 photolysis producing O2+CO, and volcanic CO+CH4+H2 outgassing), measuring honest degradation of naive Gibbs disequilibrium vs context-aware photochemical filtering."
+    },
+    "EXP-004": {
+      "phase1_reported_auc": 1.0,
+      "identified_weaknesses": [
+        "Coupling epsilon up to 0.60 with low noise produced trivial separation; coupling equation was known in advance."
+      ],
+      "phase2_remediation": "EXP-006 performs blind SINDy equation reconstruction with null-control eps=0 refutation; EXP-007 quantifies actual digital bit rate, BER, energy/bit, and eps=0 null capacity; EXP-008 logs discarded tachyonic regions."
+    }
+  },
+  "external_repositories_audit": {
+    "omnisky-miner": {
+      "url": "https://github.com/JackStar6677-1/omnisky-miner",
+      "pinned_commit": "30b7eda50146be258777e4f923ebd54a0f67adb9",
+      "remote_modified": false,
+      "audited_bugs_fixed_in_adapter": [
+        {
+          "file": "modules/triage_nn.py",
+          "issue": "train_dummy() saves randomly initialized CNN weights and sets is_ready=True",
+          "fix_location": "python/axiom/ecosystem/omnisky_adapter.py::AuditedTriageModel"
+        },
+        {
+          "file": "modules/obs_bridge.py",
+          "issue": "Silent fallback coordinates (ra=14.2, dec=19.3) and invalid fallback az/el formula without horizon check",
+          "fix_location": "python/axiom/ecosystem/omnisky_adapter.py::AuditedObservationBridge"
+        },
+        {
+          "file": "modules/ipfs_backup.py",
+          "issue": "Generates fictitious Qm+sha256[:44] mock CID when local IPFS API is unreachable",
+          "fix_location": "python/axiom/ecosystem/omnisky_adapter.py::AuditedIPFSBackup"
+        },
+        {
+          "file": "modules/sonifier.py",
+          "issue": "Synthesizes artificial 440Hz sine wave + random noise instead of sonifying measured spectrogram intensity",
+          "fix_location": "python/axiom/sonification.py::sonify_waterfall"
+        },
+        {
+          "file": "TEMP_CACHE/vlass_sample_4565.fits",
+          "issue": "Filename claims VLASS radio data, but FITS header confirms TELESCOP='UK Schmidt - Doubl' optical DSS plate from 1990-12-22",
+          "fix_location": "Documented in reports/NEGATIVE_RESULTS.md and VALIDATION.md"
+        }
+      ]
+    },
+    "AstroControlSim": {
+      "url": "https://github.com/JackStar6677-1/AstroControlSim",
+      "pinned_commit": "994787d4cd9064b10d573ffd5410bd262103f6bf",
+      "remote_modified": false,
+      "audited_bugs_fixed_in_adapter": [
+        {
+          "file": "scripts/web_relay.py",
+          "issue": "Blocking socket inside async def and partial TCP recv(PACKET_SIZE) violating 86-byte framing",
+          "fix_location": "python/axiom/ecosystem/astrocontrol_adapter.py::AsyncAstroControlClient"
+        }
+      ]
+    }
+  },
+  "test_vs_science_distinction": "Passing unit tests (`cargo test` / `pytest`) verifies software numerical correctness and conservation invariants, NOT the physical existence of speculative phenomena or extraterrestrial life."
+}

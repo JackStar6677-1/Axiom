@@ -6,7 +6,7 @@
       "local_path": "data/raw/voyager1_gbt_2020.h5",
       "size_bytes": 49768391,
       "sha256": "a4f9d9da015b4d45054ef91a1d95dc27138e495d887f595970c13828a76c9412",
-      "downloaded_utc": "2026-12-07T13:12:41.374963+00:00",
+      "downloaded_utc": "2026-12-07T14:21:48.471207+00:00",
       "cached": true
     },
     "nasa_exoplanets_pscomppars": {
@@ -15,7 +15,7 @@
       "local_path": "data/raw/nasa_pscomppars.json",
       "size_bytes": 146791,
       "sha256": "eef7ee7206a03b62e5a13a988bef3bdd7bf415a4b0052c46e88c8e6dbb09cc60",
-      "downloaded_utc": "2026-12-07T13:12:41.389284+00:00",
+      "downloaded_utc": "2026-12-07T14:23:25.927961+00:00",
       "cached": true
     },
     "nasa_exoplanets_k218b": {
@@ -24,7 +24,7 @@
       "local_path": "data/raw/nasa_k218b.json",
       "size_bytes": 285,
       "sha256": "fff7725019f26f8b20766f30de35c9c98b3dc418e4a2b48e70762164dbb2e365",
-      "downloaded_utc": "2026-12-07T13:12:41.399141+00:00",
+      "downloaded_utc": "2026-12-07T14:23:25.936652+00:00",
       "cached": true
     },
     "nasa_exoplanets_transitspec": {
@@ -33,7 +33,7 @@
       "local_path": "data/raw/nasa_transitspec.json",
       "size_bytes": 340236,
       "sha256": "b0d7737e4def60d72b7f25790a2c57e965aade8cb3640ee2d5971e4d813ef972",
-      "downloaded_utc": "2026-12-07T13:12:41.411916+00:00",
+      "downloaded_utc": "2026-12-07T14:23:25.948292+00:00",
       "cached": true
     },
     "ligo_gw150914_h1": {
@@ -42,7 +42,7 @@
       "local_path": "data/raw/H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
       "size_bytes": 1040781,
       "sha256": "c5ea87beced5094b56b4d694f3a36e6d59f74d3a46e546b980a6a199d1f252a9",
-      "downloaded_utc": "2026-12-07T13:12:41.445249+00:00",
+      "downloaded_utc": "2026-12-07T14:23:26.004929+00:00",
       "cached": true
     },
     "ligo_gw150914_l1": {
@@ -51,7 +51,7 @@
       "local_path": "data/raw/L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
       "size_bytes": 1007262,
       "sha256": "9d65bde82f7ec035bea4c02228bce4acb3dcaae774c047edce71ef2ad64f1cc4",
-      "downloaded_utc": "2026-12-07T13:12:41.461594+00:00",
+      "downloaded_utc": "2026-12-07T14:23:26.016967+00:00",
       "cached": true
     },
     "lofar_road_zenodo_meta": {
@@ -60,8 +60,127 @@
       "local_path": "data/raw/lofar_road_zenodo.json",
       "size_bytes": 4403,
       "sha256": "f87c9be49ee3d25a10e5c8dfa6dfa9ea11b22bdee8b1855d299355a7c6a8f2f8",
-      "downloaded_utc": "2026-12-07T13:12:41.475053+00:00",
+      "downloaded_utc": "2026-12-07T14:23:26.029480+00:00",
       "cached": true
+    },
+    "gbt_abac_off1_0012": {
+      "key": "gbt_abac_off1_0012",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80354_DIAG_VOYAGER-1_0012.rawspec.0000.h5",
+      "local_path": "data/raw/gbt_abac_off1_0012.h5",
+      "size_bytes": 50191861,
+      "sha256": "1856693bca2b180646cb44dbe4ddb9df9863445ac1d1ea1a36b64655e932861a",
+      "downloaded_utc": "2026-12-07T14:22:09.044699+00:00",
+      "cached": false
+    },
+    "gbt_abac_on2_0013": {
+      "key": "gbt_abac_on2_0013",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80672_DIAG_VOYAGER-1_0013.rawspec.0000.h5",
+      "local_path": "data/raw/gbt_abac_on2_0013.h5",
+      "size_bytes": 50676185,
+      "sha256": "43497e7bedcf9fcea5cccf58136065915a767e5528599b63efce4aadd43edaa7",
+      "downloaded_utc": "2026-12-07T14:22:50.689727+00:00",
+      "cached": false
+    },
+    "gbt_abac_off2_0014": {
+      "key": "gbt_abac_off2_0014",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80989_DIAG_VOYAGER-1_0014.rawspec.0000.h5",
+      "local_path": "data/raw/gbt_abac_off2_0014.h5",
+      "size_bytes": 51913001,
+      "sha256": "ac48b0e9f74ad32781efddb19c05c49135a92aebdfdb15ba200268808fa6b0cd",
+      "downloaded_utc": "2026-12-07T14:23:05.198122+00:00",
+      "cached": false
+    },
+    "gbt_hires_on1_0011": {
+      "key": "gbt_hires_on1_0011",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80036_DIAG_VOYAGER-1_0011.rawspec.0002.h5",
+      "local_path": "data/raw/gbt_hires_on1_0011.h5",
+      "size_bytes": 798438,
+      "sha256": "ec4bfccfd26d80ea9afa678baff3ba331941d8cfbe3ca3013a1b77986b9ef437",
+      "downloaded_utc": "2026-12-07T14:23:06.333205+00:00",
+      "cached": false
+    },
+    "gbt_hires_off1_0012": {
+      "key": "gbt_hires_off1_0012",
+      "url": "http://blpd14.ssl.berkeley.edu/voyager_2020/single_coarse_channel/single_coarse_guppi_59046_80354_DIAG_VOYAGER-1_0012.rawspec.0002.h5",
+      "local_path": "data/raw/gbt_hires_off1_0012.h5",
+      "size_bytes": 797747,
+      "sha256": "87e94cbff999780938cc1faabc21919424b869be3bda0606db399a1123752b3b",
+      "downloaded_utc": "2026-12-07T14:23:07.468950+00:00",
+      "cached": false
+    },
+    "ligo_gw170814_h1": {
+      "key": "ligo_gw170814_h1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+      "local_path": "data/raw/H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+      "size_bytes": 1033247,
+      "sha256": "3989e7996a78176d884ca730c972ad56d9608b33577b017ec4c418ffb11a6b55",
+      "downloaded_utc": "2026-12-07T14:23:09.057291+00:00",
+      "cached": false
+    },
+    "ligo_gw170814_l1": {
+      "key": "ligo_gw170814_l1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+      "local_path": "data/raw/L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+      "size_bytes": 1038199,
+      "sha256": "73d689127cc299922c1e5be6737a278a5899a90130cfa1f5983b6918f43ee839",
+      "downloaded_utc": "2026-12-07T14:23:10.930617+00:00",
+      "cached": false
+    },
+    "virgo_gw170814_v1": {
+      "key": "virgo_gw170814_v1",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/V-V1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+      "local_path": "data/raw/V-V1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+      "size_bytes": 1037252,
+      "sha256": "0c17306f8e5f0003c59588b47f533f35b70c8edd200d1f29750b9c4c407846d2",
+      "downloaded_utc": "2026-12-07T14:23:15.027225+00:00",
+      "cached": false
+    },
+    "noaa_f107_solar_flux": {
+      "key": "noaa_f107_solar_flux",
+      "url": "https://services.swpc.noaa.gov/json/f107_cm_flux.json",
+      "local_path": "data/raw/noaa_f107_cm_flux.json",
+      "size_bytes": 22838,
+      "sha256": "948fded3734110563cb10a453781d8720a260fabda3153413a267a55d03f0e58",
+      "downloaded_utc": "2026-12-07T14:23:15.445082+00:00",
+      "cached": false
+    },
+    "noaa_planetary_kp": {
+      "key": "noaa_planetary_kp",
+      "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "local_path": "data/raw/noaa_planetary_k_index.json",
+      "size_bytes": 4630,
+      "sha256": "9733cb784ef956978b83a45f6ca22722c07426be5c0ef96207301478b4069227",
+      "downloaded_utc": "2026-12-07T14:23:15.809218+00:00",
+      "cached": false
+    },
+    "noaa_goes_xrays_7d": {
+      "key": "noaa_goes_xrays_7d",
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-7-day.json",
+      "local_path": "data/raw/noaa_goes_xrays_7d.json",
+      "size_bytes": 4554102,
+      "sha256": "23f76a19522d53d8bf54b974701f50952d9dd03711453eadd65cca917351ef81",
+      "downloaded_utc": "2026-12-07T14:23:17.314557+00:00",
+      "cached": false
+    }
+  },
+  "unreachable_sources": {
+    "simbad_tap": {
+      "reachable": false,
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+main_id+FROM+basic",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "checked_utc": "2026-12-07T14:23:18.275854+00:00"
+    },
+    "gaia_dr3_tap": {
+      "reachable": false,
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+source_id+FROM+gaiadr3.gaia_source",
+      "error": "HTTP Error 503: 503",
+      "checked_utc": "2026-12-07T14:23:19.674100+00:00"
+    },
+    "vizier_chime_frb": {
+      "reachable": false,
+      "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+*+FROM+%22J/ApJS/257/59/table2%22",
+      "error": "<urlopen error timed out>",
+      "checked_utc": "2026-12-07T14:23:25.923244+00:00"
     }
   }
 }

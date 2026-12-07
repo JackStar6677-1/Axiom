@@ -1,0 +1,19 @@
+{
+  "experiment": "EXP-009",
+  "evidence_origin": "REAL_OBSERVATION",
+  "event": "GW170814",
+  "gps_start": 1186741846.0,
+  "sample_rate_hz": 4096.0,
+  "h1_l1_lag_ms": 8.056640625,
+  "h1_l1_corr_peak": -0.30055950513886026,
+  "h1_l1_chord_limit_ms": 10.01,
+  "h1_l1_causal_ok": true,
+  "h1_v1_lag_ms": 23.92578125,
+  "h1_v1_corr_peak": 0.1431866571601358,
+  "h1_v1_chord_limit_ms": 27.28,
+  "h1_v1_causal_ok": true,
+  "l1_v1_lag_ms": -21.240234375,
+  "l1_v1_corr_peak": -0.18888476824229122,
+  "l1_v1_chord_limit_ms": 26.45,
+  "l1_v1_causal_ok": true
+}

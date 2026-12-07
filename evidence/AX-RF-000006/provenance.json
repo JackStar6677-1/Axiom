@@ -1,0 +1,10 @@
+{
+  "pipeline": "AXIOM Atlas v2 + Rust dedrift_search + ABAC ON-OFF spatial filter",
+  "abac_scans_verified": [
+    "ON1",
+    "OFF1",
+    "ON2",
+    "OFF2"
+  ],
+  "bandpass_conditioning": "PFB DC masked (+/-128 ch), 5% edge trimmed, 1025-ch median flattened"
+}

@@ -12,10 +12,14 @@ build/
 rust/target/
 Cargo.lock
 
+# Nested upstream checkouts (pinned via ecosystem/ecosystem_manifest.json)
+external/
+
 # Large binary scientific downloads (tracked via data/manifest.json)
 data/raw/*.h5
 data/raw/*.hdf5
 data/raw/*.fil
+data/raw/*.fits
 data/processed/*.npz
 data/processed/*.zarr/
 *.bin

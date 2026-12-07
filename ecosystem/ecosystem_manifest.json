@@ -1,0 +1,50 @@
+{
+  "ecosystem_name": "JackStar Observatory — Powered by AXIOM",
+  "schema_version": "1.0.0",
+  "pinned_repositories": {
+    "omnisky-miner": {
+      "url": "https://github.com/JackStar6677-1/omnisky-miner",
+      "pinned_commit": "30b7eda50146be258777e4f923ebd54a0f67adb9",
+      "remote_modified": false,
+      "audited_bugs_fixed_in_adapter": [
+        {
+          "file": "modules/triage_nn.py",
+          "issue": "train_dummy() saves randomly initialized CNN weights and sets is_ready=True",
+          "fix_location": "python/axiom/ecosystem/omnisky_adapter.py::AuditedTriageModel"
+        },
+        {
+          "file": "modules/obs_bridge.py",
+          "issue": "Silent fallback coordinates (ra=14.2, dec=19.3) and invalid fallback az/el formula without horizon check",
+          "fix_location": "python/axiom/ecosystem/omnisky_adapter.py::AuditedObservationBridge"
+        },
+        {
+          "file": "modules/ipfs_backup.py",
+          "issue": "Generates fictitious Qm+sha256[:44] mock CID when local IPFS API is unreachable",
+          "fix_location": "python/axiom/ecosystem/omnisky_adapter.py::AuditedIPFSBackup"
+        },
+        {
+          "file": "modules/sonifier.py",
+          "issue": "Synthesizes artificial 440Hz sine wave + random noise instead of sonifying measured spectrogram intensity",
+          "fix_location": "python/axiom/sonification.py::sonify_waterfall"
+        },
+        {
+          "file": "TEMP_CACHE/vlass_sample_4565.fits",
+          "issue": "Filename claims VLASS radio data, but FITS header confirms TELESCOP='UK Schmidt - Doubl' optical DSS plate from 1990-12-22",
+          "fix_location": "Documented in reports/NEGATIVE_RESULTS.md and VALIDATION.md"
+        }
+      ]
+    },
+    "AstroControlSim": {
+      "url": "https://github.com/JackStar6677-1/AstroControlSim",
+      "pinned_commit": "994787d4cd9064b10d573ffd5410bd262103f6bf",
+      "remote_modified": false,
+      "audited_bugs_fixed_in_adapter": [
+        {
+          "file": "scripts/web_relay.py",
+          "issue": "Blocking socket inside async def and partial TCP recv(PACKET_SIZE) violating 86-byte framing",
+          "fix_location": "python/axiom/ecosystem/astrocontrol_adapter.py::AsyncAstroControlClient"
+        }
+      ]
+    }
+  }
+}

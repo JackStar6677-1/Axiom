@@ -1,0 +1,7 @@
+{
+  "p_local": 1.1919824029614672e-32,
+  "n_trials": 57566920,
+  "p_global_look_elsewhere": 6.861875563269054e-25,
+  "abac_pattern": "0100",
+  "expected_voyager_shift_on1_to_on2_hz": 0.0
+}

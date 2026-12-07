@@ -1,0 +1,35 @@
+{
+  "exp_014_wave_comparison": {
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "em_vacuum_group_speed_c": 1.0,
+    "acoustic_air_group_speed_c": 1.1441248465296615e-06,
+    "acoustic_requires_material_medium": true,
+    "massive_scalar_subluminal_all_k": true,
+    "scalar_group_speeds_c": [
+      0.5299989400031799,
+      0.7808688094430303,
+      0.8823529411764706,
+      0.9284766908852592,
+      0.9524241471993241,
+      0.9662349396012462,
+      0.9748585065718672,
+      0.9805806756909201
+    ]
+  },
+  "exp_015_gravitational_backreaction": {
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "total_enclosed_mass_geom": 0.22551426073278844,
+    "max_compactness_2m_over_r": 0.15860858329232436,
+    "horizon_formed": false,
+    "weak_energy_condition_satisfied": true,
+    "g_tt_minimum": -0.9996996476074753
+  },
+  "exp_016_adversarial_causality_audit": {
+    "evidence_origin": "PHYSICAL_SIMULATION",
+    "cfl_violation_detected": true,
+    "quantum_no_signaling_enforced_g0": true,
+    "tachyonic_instability_flagged": true,
+    "wormhole_nec_exotic_matter_flagged": true,
+    "all_4_adversarial_checks_passed": true
+  }
+}

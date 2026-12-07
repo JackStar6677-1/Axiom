@@ -1,0 +1,84 @@
+[
+  {
+    "hypothesis": "Instrumental artifact / local oscillator birdie",
+    "compatibility": "HIGH",
+    "plain_explanation": "Internal telescope receiver clock harmonic, polyphase filterbank leakage, or ADC spur fixed in topocentric frequency.",
+    "technical_explanation": "Measured drift=+0.0000 Hz/s; ON/OFF presence = (False,True,False,False).",
+    "evidence_for": [
+      "Zero Doppler drift (|df/dt| < 0.015 Hz/s)",
+      "Persists identically when slewed OFF-source"
+    ],
+    "evidence_against": [],
+    "testable_predictions": "Stationary channel index regardless of telescope pointing azimuth/elevation.",
+    "refutation_experiment": "Compare ON-source vs OFF-source scans and test non-zero barycentric Doppler drift.",
+    "references": [
+      "Lebofsky et al. (2019), PASP 131, 124505"
+    ],
+    "status": "SUPPORTED"
+  },
+  {
+    "hypothesis": "Terrestrial or Earth-orbiting satellite RFI",
+    "compatibility": "MEDIUM",
+    "plain_explanation": "Human-made radio emission entering through telescope sidelobes during both ON-source and OFF-source pointings.",
+    "technical_explanation": "Frequency 8419.59179 MHz lies in ITU 8400-8450 MHz Deep Space / Fixed-Satellite adjacency; detected in OFF scans = True.",
+    "evidence_for": [
+      "Detected in OFF-source sky pointings (sidelobe pickup)"
+    ],
+    "evidence_against": [],
+    "testable_predictions": "Appears at comparable SNR across unrelated sky directions in ABACAD cadence.",
+    "refutation_experiment": "ABACAD ON-OFF spatial filtering + TLE satellite ephemeris cross-match.",
+    "references": [
+      "Price et al. (2020), AJ 159, 86"
+    ],
+    "status": "SUPPORTED"
+  },
+  {
+    "hypothesis": "Statistical noise fluctuation",
+    "compatibility": "LOW",
+    "plain_explanation": "Random Gaussian/thermal receiver fluctuation amplified across millions of search trials.",
+    "technical_explanation": "SNR=11.84 yields p_local=1.192e-32 and look-elsewhere p_global=6.862e-25 across N=57566920 frequency-drift trials.",
+    "evidence_for": [],
+    "evidence_against": [
+      "Trials-corrected p_global=6.86e-25 << 1e-4"
+    ],
+    "testable_predictions": "Will not recur at Doppler-extrapolated frequency in independent ON-2 scan.",
+    "refutation_experiment": "Verify persistence across independent time integrations and scans.",
+    "references": [
+      "Enriquez et al. (2017), ApJ 849, 104"
+    ],
+    "status": "REFUTED"
+  },
+  {
+    "hypothesis": "Known Deep-Space Spacecraft Telemetry (Voyager 1 X-Band)",
+    "compatibility": "LOW",
+    "plain_explanation": "Known X-band downlink carrier or modulated telemetry subcarrier transmitted by NASA's Voyager 1 probe (~150 AU).",
+    "technical_explanation": "Frequency 8419.591790 MHz is within 49.09 kHz of Voyager 1 carrier (8419.5427 MHz) with Earth-rotation Doppler drift +0.0000 Hz/s (expected -0.36 to -0.40 Hz/s).",
+    "evidence_for": [],
+    "evidence_against": [
+      "Frequency offset > 30 kHz from Voyager 1 downlink channel"
+    ],
+    "testable_predictions": "Frequency shifts linearly between ON-1 and ON-2 by df/dt * (t_ON2 - t_ON1) ~ -238 Hz.",
+    "refutation_experiment": "Verify exact frequency shift between scan 0011 and scan 0013 against JPL Horizons ephemeris.",
+    "references": [
+      "NASA JPL DESCANSO Voyager Telecommunications",
+      "UC Berkeley SETI Voyager 1 2020 GBT Observation"
+    ],
+    "status": "DISFAVORED"
+  },
+  {
+    "hypothesis": "Unidentified sky-localized narrowband transient or astrophysical/technosignature candidate",
+    "compatibility": "LOW",
+    "plain_explanation": "Signal appears localized to a single sky scan or ON pointing without an immediate catalog or RFI match; requires independent multi-epoch verification.",
+    "technical_explanation": "Not matched to Voyager 1 carrier/subcarriers and absent in OFF scans; global p=6.862e-25. Cannot exclude intermittent sidelobe RFI or single-scan transient without additional epochs.",
+    "evidence_for": [],
+    "evidence_against": [
+      "Present in OFF-source scans (RFI/artifact)"
+    ],
+    "testable_predictions": "If genuinely astrophysical/sky-bound, must recur at identical barycentric frequency in independent follow-up observations.",
+    "refutation_experiment": "Re-observe coordinates with independent instrument / dual-beam interferometer.",
+    "references": [
+      "Sheikh et al. (2021), Nature Astronomy 5, 1153 (BLC1 RFI lessons)"
+    ],
+    "status": "DISFAVORED"
+  }
+]

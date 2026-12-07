@@ -1,0 +1,7 @@
+{
+  "experiment": "EXP-012",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "autocatalytic_supercritical_B3_std": 0.9334670667748582,
+  "subcritical_equilibrium_B1_2_std": 0.0007001030767862287,
+  "persistent_limit_cycle_detected": true
+}
