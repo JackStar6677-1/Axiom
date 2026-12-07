@@ -1,0 +1,95 @@
+{
+  "experiment": "EXP-088",
+  "title": "Phase V Adversarial Refutation Engine (14-Point Scientific Integrity Audit)",
+  "evidence_origin": "META_AUDIT",
+  "timestamp_utc": "2026-12-07T18:35:23.458915+00:00",
+  "checks_passed": 14,
+  "checks_total": 14,
+  "all_passed": true,
+  "checks": [
+    {
+      "id": "V5-01",
+      "check": "EXP-065: All 17 Phase IV coarse radio drifts downgraded to DOPPLER_UNRESOLVED + 100-null CI95",
+      "passed": true,
+      "evidence": "unresolved=17/17, FPR_100=0.01"
+    },
+    {
+      "id": "V5-02",
+      "check": "EXP-066: Kepler-450 d 167.3 g/cm3 resolved without exotic-matter claims",
+      "passed": true,
+      "evidence": "ps_rows=10, verdict=UNPHYSICAL_CATALOG_STITCHING_PLUS_TTV_MASS_ECCENTRICITY_DEGENERACY"
+    },
+    {
+      "id": "V5-03",
+      "check": "EXP-067: Systematic NASA mass-radius discrepancy miner audited >=500 small planets",
+      "passed": true,
+      "evidence": "audited=562, flagged=33, mixed_paper=22"
+    },
+    {
+      "id": "V5-04",
+      "check": "EXP-068/069: Multi-sector forensics on TIC 14630689 + 4 stars completed with preserved evidence",
+      "passed": true,
+      "evidence": "TIC14630689 sectors=6, dossiers=4/4"
+    },
+    {
+      "id": "V5-05",
+      "check": "EXP-070: Massive TESS mining >= 500 NEW independent stars with 0 disk residue",
+      "passed": true,
+      "evidence": "mined=540 stars, BLS>=10=12, N2=2"
+    },
+    {
+      "id": "V5-06",
+      "check": "EXP-071/072: Full NASA spectra inventory (>1500) + 3/3 ATMOS radiative transfer benchmarks passed",
+      "passed": true,
+      "evidence": "records=1898 (JWST=413), benchmarks=True"
+    },
+    {
+      "id": "V5-07",
+      "check": "EXP-073/074: Real atmospheric Bayesian retrieval completed on >= 18 real exoplanets incl. WASP-39 b",
+      "passed": true,
+      "evidence": "retrieved=24 real planets, WASP-39b raw=1625"
+    },
+    {
+      "id": "V5-08",
+      "check": "EXP-075/076/077/078: M-dwarf TLSE, TRAPPIST-1, K2-18 b & residual audit with zero overclaims",
+      "passed": true,
+      "evidence": "K2-18b bio_claimed=False, exotic_chem=False, residual_planets=20"
+    },
+    {
+      "id": "V5-09",
+      "check": "EXP-079/080: Bios v5 zero covariate leakage & non-terrestrial agnostic gain over O2-biased observer",
+      "passed": true,
+      "evidence": "env_AUC=0.4922, terr=0.6099 -> agn=0.6974"
+    },
+    {
+      "id": "V5-10",
+      "check": "EXP-081/082: Fine-res (~2.79 Hz) HTTP-206 TRAPPIST-1 scans physically DOPPLER_RESOLVED",
+      "passed": true,
+      "evidence": "fine_scans=8, resolved=True, HTTP206=1.59 MB"
+    },
+    {
+      "id": "V5-11",
+      "check": "EXP-083: Multimessenger unified dossiers created across >= 8 flagship systems",
+      "passed": true,
+      "evidence": "systems=10"
+    },
+    {
+      "id": "V5-12",
+      "check": "EXP-084: NEXUS v3 isolated protocol (zero privileged info + physical ACK/NACK) 4/4 clean & 0/4 eps=0",
+      "passed": true,
+      "evidence": "clean=4/4, stress=2/4, null=0/4"
+    },
+    {
+      "id": "V5-13",
+      "check": "EXP-085/086/087: Minimum coupling floor mapped, eps=0 failed, Beyond null=0 & degeneracy shown",
+      "passed": true,
+      "evidence": "min_eps=0.2, deg_shown=True"
+    },
+    {
+      "id": "V5-14",
+      "check": "Global Zero-Overclaim Guard: programmatic scan across all 23 Phase V JSONs (EXP-065..087)",
+      "passed": true,
+      "evidence": "scanned=23 JSONs, overclaim_or_missing_hits=0"
+    }
+  ]
+}

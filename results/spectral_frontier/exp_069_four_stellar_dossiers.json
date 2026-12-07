@@ -1,0 +1,611 @@
+{
+  "experiment": "EXP-069",
+  "title": "Multi-Sector Forensics of 4 Unclassified & Control Stellar Candidates (TIC 242291209, 72679754, 307634049, 322617660)",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "n_dossiers_completed": 4,
+  "n_unclassified_N2": 3,
+  "dossiers": [
+    {
+      "tic_id": "242291209",
+      "label": "TIC_242291209_Fast_4h_Variable",
+      "ra_deg": 212.089315416888,
+      "dec_deg": -42.0476907470225,
+      "tess_mag": 8.04109955,
+      "n_sectors_available": 1,
+      "n_sectors_analyzed": 1,
+      "sectors_analyzed": [
+        11
+      ],
+      "total_quality0_cadences": 11699,
+      "total_baseline_days": 22.55,
+      "per_sector_ls_coherence": [
+        {
+          "sector": 11,
+          "best_ls_period_d": 0.16856,
+          "ls_power": 0.2827
+        }
+      ],
+      "lomb_scargle_multi_sector": {
+        "best_period_d": 0.168571,
+        "peak_power": 0.2788,
+        "fap": 0.0,
+        "boundary_pinned": false,
+        "harmonic_ratio_A2_over_A1": 0.036,
+        "r2_sinusoid_fit": 0.2787
+      },
+      "bls_transit_search": {
+        "best_period_d": 0.168698,
+        "epoch_btjd": 1601.50431,
+        "duration_hours": 1.68,
+        "depth_ppm": 506.3,
+        "depth_err_ppm": 6.9,
+        "bls_snr": 73.23,
+        "r2_box_fit": 0.174
+      },
+      "vetting_diagnostics": {
+        "odd_depth_ppm": 0.0,
+        "even_depth_ppm": 0.0,
+        "odd_even_mismatch_sigma": 0.0,
+        "secondary_eclipse_depth_ppm": 0.0,
+        "secondary_eclipse_snr": 0.0,
+        "centroid_shift_pixels": null,
+        "centroid_shift_arcsec": null,
+        "centroid_shift_sigma": null,
+        "n_oc_epochs_measured": 24,
+        "oc_rms_minutes": 27.68,
+        "oc_sample": [
+          {
+            "cycle": -1,
+            "t_obs": 1601.36181,
+            "oc_minutes": 37.73
+          },
+          {
+            "cycle": 0,
+            "t_obs": 1601.52986,
+            "oc_minutes": 36.8
+          },
+          {
+            "cycle": 1,
+            "t_obs": 1601.68264,
+            "oc_minutes": 13.88
+          },
+          {
+            "cycle": 2,
+            "t_obs": 1601.84237,
+            "oc_minutes": 0.96
+          },
+          {
+            "cycle": 3,
+            "t_obs": 1602.04376,
+            "oc_minutes": 48.04
+          },
+          {
+            "cycle": 5,
+            "t_obs": 1602.33265,
+            "oc_minutes": -21.8
+          },
+          {
+            "cycle": 6,
+            "t_obs": 1602.53543,
+            "oc_minutes": 27.27
+          },
+          {
+            "cycle": 7,
+            "t_obs": 1602.68405,
+            "oc_minutes": -1.65
+          },
+          {
+            "cycle": 8,
+            "t_obs": 1602.90766,
+            "oc_minutes": 77.43
+          },
+          {
+            "cycle": 9,
+            "t_obs": 1603.04516,
+            "oc_minutes": 32.51
+          },
+          {
+            "cycle": 10,
+            "t_obs": 1603.19794,
+            "oc_minutes": 9.59
+          },
+          {
+            "cycle": 11,
+            "t_obs": 1603.40489,
+            "oc_minutes": 64.67
+          }
+        ]
+      },
+      "external_catalog_crossmatch": {
+        "gaia_dr3": {
+          "source_id": 6109827618379478400,
+          "ra": 212.09176189975784,
+          "dec": -42.04948216412363,
+          "parallax": 0.48630615507841835,
+          "parallax_error": 0.3941977,
+          "pmra": -3.789734679848836,
+          "pmdec": 0.854983395978105,
+          "phot_g_mean_mag": 19.332111,
+          "bp_rp": 1.157692,
+          "ruwe": 1.2423117,
+          "phot_variable_flag": "NOT_AVAILABLE",
+          "teff_gspphot": null,
+          "logg_gspphot": null,
+          "distance_pc": 2056.32,
+          "abs_M_G": 7.767
+        },
+        "aavso_vsx": {
+          "error": "'list' object has no attribute 'get'"
+        },
+        "nasa_toi": null,
+        "known_in_vsx_or_gaia_var": false,
+        "known_in_nasa_toi": false
+      },
+      "astrophysical_classification": "LOW_AMPLITUDE_OR_COMPLEX_VARIABLE",
+      "novelty_level": "N2_UNCLASSIFIED_CANDIDATE"
+    },
+    {
+      "tic_id": "72679754",
+      "label": "TIC_72679754_1_58d_Variable",
+      "ra_deg": 208.912106626681,
+      "dec_deg": -24.680386590754,
+      "tess_mag": 8.69165993,
+      "n_sectors_available": 1,
+      "n_sectors_analyzed": 1,
+      "sectors_analyzed": [
+        11
+      ],
+      "total_quality0_cadences": 11696,
+      "total_baseline_days": 22.55,
+      "per_sector_ls_coherence": [
+        {
+          "sector": 11,
+          "best_ls_period_d": 1.58163,
+          "ls_power": 0.4022
+        }
+      ],
+      "lomb_scargle_multi_sector": {
+        "best_period_d": 1.581712,
+        "peak_power": 0.3944,
+        "fap": 0.0,
+        "boundary_pinned": false,
+        "harmonic_ratio_A2_over_A1": 0.513,
+        "r2_sinusoid_fit": 0.394
+      },
+      "bls_transit_search": {
+        "best_period_d": 1.592769,
+        "epoch_btjd": 1601.56987,
+        "duration_hours": 3.36,
+        "depth_ppm": 1881.3,
+        "depth_err_ppm": 15.7,
+        "bls_snr": 119.6,
+        "r2_box_fit": 0.1395
+      },
+      "vetting_diagnostics": {
+        "odd_depth_ppm": 1611.5,
+        "even_depth_ppm": 1641.7,
+        "odd_even_mismatch_sigma": 0.41,
+        "secondary_eclipse_depth_ppm": -549.6,
+        "secondary_eclipse_snr": -17.13,
+        "centroid_shift_pixels": 0.00502,
+        "centroid_shift_arcsec": 0.105,
+        "centroid_shift_sigma": 6.88,
+        "n_oc_epochs_measured": 11,
+        "oc_rms_minutes": 60.68,
+        "oc_sample": [
+          {
+            "cycle": 0,
+            "t_obs": 1601.56654,
+            "oc_minutes": -4.8
+          },
+          {
+            "cycle": 2,
+            "t_obs": 1604.69987,
+            "oc_minutes": -79.99
+          },
+          {
+            "cycle": 3,
+            "t_obs": 1606.35541,
+            "oc_minutes": 10.41
+          },
+          {
+            "cycle": 4,
+            "t_obs": 1607.92623,
+            "oc_minutes": -21.2
+          },
+          {
+            "cycle": 5,
+            "t_obs": 1609.60399,
+            "oc_minutes": 101.18
+          },
+          {
+            "cycle": 9,
+            "t_obs": 1615.92607,
+            "oc_minutes": 30.63
+          },
+          {
+            "cycle": 10,
+            "t_obs": 1617.49964,
+            "oc_minutes": 2.99
+          },
+          {
+            "cycle": 11,
+            "t_obs": 1619.13988,
+            "oc_minutes": 71.34
+          },
+          {
+            "cycle": 12,
+            "t_obs": 1620.72733,
+            "oc_minutes": 63.68
+          },
+          {
+            "cycle": 13,
+            "t_obs": 1622.32867,
+            "oc_minutes": 76.02
+          },
+          {
+            "cycle": 14,
+            "t_obs": 1623.80084,
+            "oc_minutes": -97.64
+          }
+        ]
+      },
+      "external_catalog_crossmatch": {
+        "gaia_dr3": {
+          "source_id": 6274978933495713536,
+          "ra": 208.91223128621738,
+          "dec": -24.68038830880472,
+          "parallax": 8.682819899175719,
+          "parallax_error": 0.108990885,
+          "pmra": 25.554101591025216,
+          "pmdec": -2.7710880395693485,
+          "phot_g_mean_mag": 9.055684,
+          "bp_rp": 0.6702738,
+          "ruwe": 8.651258,
+          "phot_variable_flag": "NOT_AVAILABLE",
+          "teff_gspphot": 6144.9644,
+          "logg_gspphot": 4.1918,
+          "distance_pc": 115.17,
+          "abs_M_G": 3.749
+        },
+        "aavso_vsx": {
+          "error": "'list' object has no attribute 'get'"
+        },
+        "nasa_toi": null,
+        "known_in_vsx_or_gaia_var": false,
+        "known_in_nasa_toi": false
+      },
+      "astrophysical_classification": "COHERENT_ROTATIONAL_OR_PULSATIONAL_VARIABLE",
+      "novelty_level": "N2_UNCLASSIFIED_CANDIDATE"
+    },
+    {
+      "tic_id": "307634049",
+      "label": "TIC_307634049_Uncharacterized",
+      "ra_deg": 127.15466311719,
+      "dec_deg": -68.6168206852878,
+      "tess_mag": 7.6704998,
+      "n_sectors_available": 5,
+      "n_sectors_analyzed": 5,
+      "sectors_analyzed": [
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "total_quality0_cadences": 74520,
+      "total_baseline_days": 214.74,
+      "per_sector_ls_coherence": [
+        {
+          "sector": 5,
+          "best_ls_period_d": 1.58546,
+          "ls_power": 0.1137
+        },
+        {
+          "sector": 9,
+          "best_ls_period_d": 0.36269,
+          "ls_power": 0.2006
+        },
+        {
+          "sector": 10,
+          "best_ls_period_d": 0.36389,
+          "ls_power": 0.0992
+        },
+        {
+          "sector": 11,
+          "best_ls_period_d": 0.36363,
+          "ls_power": 0.2207
+        },
+        {
+          "sector": 12,
+          "best_ls_period_d": 0.31247,
+          "ls_power": 0.1443
+        }
+      ],
+      "lomb_scargle_multi_sector": {
+        "best_period_d": 0.363673,
+        "peak_power": 0.0962,
+        "fap": 0.0,
+        "boundary_pinned": false,
+        "harmonic_ratio_A2_over_A1": 0.032,
+        "r2_sinusoid_fit": 0.098
+      },
+      "bls_transit_search": {
+        "best_period_d": 0.363856,
+        "epoch_btjd": 1438.36922,
+        "duration_hours": 3.36,
+        "depth_ppm": 340.7,
+        "depth_err_ppm": 5.5,
+        "bls_snr": 61.43,
+        "r2_box_fit": 0.0479
+      },
+      "vetting_diagnostics": {
+        "odd_depth_ppm": 0.0,
+        "even_depth_ppm": 0.0,
+        "odd_even_mismatch_sigma": 0.0,
+        "secondary_eclipse_depth_ppm": 0.0,
+        "secondary_eclipse_snr": 0.0,
+        "centroid_shift_pixels": null,
+        "centroid_shift_arcsec": null,
+        "centroid_shift_sigma": null,
+        "n_oc_epochs_measured": 12,
+        "oc_rms_minutes": 62.88,
+        "oc_sample": [
+          {
+            "cycle": 0,
+            "t_obs": 1438.35417,
+            "oc_minutes": -21.68
+          },
+          {
+            "cycle": 4,
+            "t_obs": 1439.87086,
+            "oc_minutes": 66.54
+          },
+          {
+            "cycle": 8,
+            "t_obs": 1441.20282,
+            "oc_minutes": -111.25
+          },
+          {
+            "cycle": 9,
+            "t_obs": 1441.72366,
+            "oc_minutes": 114.81
+          },
+          {
+            "cycle": 12,
+            "t_obs": 1442.76673,
+            "oc_minutes": 44.97
+          },
+          {
+            "cycle": 16,
+            "t_obs": 1444.25147,
+            "oc_minutes": 87.19
+          },
+          {
+            "cycle": 17,
+            "t_obs": 1444.61537,
+            "oc_minutes": 87.24
+          },
+          {
+            "cycle": 18,
+            "t_obs": 1444.99176,
+            "oc_minutes": 105.3
+          },
+          {
+            "cycle": 19,
+            "t_obs": 1445.32927,
+            "oc_minutes": 67.35
+          },
+          {
+            "cycle": 20,
+            "t_obs": 1445.63622,
+            "oc_minutes": -14.6
+          },
+          {
+            "cycle": 23,
+            "t_obs": 1446.79318,
+            "oc_minutes": 79.57
+          },
+          {
+            "cycle": 24,
+            "t_obs": 1447.15429,
+            "oc_minutes": 75.62
+          }
+        ]
+      },
+      "external_catalog_crossmatch": {
+        "gaia_dr3": {
+          "source_id": 5271746011341600896,
+          "ra": 127.15570386893577,
+          "dec": -68.6146424931125,
+          "parallax": 0.8588912233107728,
+          "parallax_error": 0.08962476,
+          "pmra": -2.730733436218035,
+          "pmdec": 20.376511065972043,
+          "phot_g_mean_mag": 17.254436,
+          "bp_rp": 1.3343697,
+          "ruwe": 1.0915855,
+          "phot_variable_flag": "NOT_AVAILABLE",
+          "teff_gspphot": null,
+          "logg_gspphot": null,
+          "distance_pc": 1164.29,
+          "abs_M_G": 6.924
+        },
+        "aavso_vsx": {
+          "error": "'list' object has no attribute 'get'"
+        },
+        "nasa_toi": null,
+        "known_in_vsx_or_gaia_var": false,
+        "known_in_nasa_toi": false
+      },
+      "astrophysical_classification": "LOW_AMPLITUDE_OR_COMPLEX_VARIABLE",
+      "novelty_level": "N2_UNCLASSIFIED_CANDIDATE"
+    },
+    {
+      "tic_id": "322617660",
+      "label": "TIC_322617660_Known_Variable_Control",
+      "ra_deg": 206.178318966991,
+      "dec_deg": -63.7970680994968,
+      "tess_mag": 9.75450039,
+      "n_sectors_available": 2,
+      "n_sectors_analyzed": 2,
+      "sectors_analyzed": [
+        11,
+        100
+      ],
+      "total_quality0_cadences": 29731,
+      "total_baseline_days": 2498.77,
+      "per_sector_ls_coherence": [
+        {
+          "sector": 11,
+          "best_ls_period_d": 2.90731,
+          "ls_power": 0.8285
+        },
+        {
+          "sector": 100,
+          "best_ls_period_d": 2.94795,
+          "ls_power": 0.4012
+        }
+      ],
+      "lomb_scargle_multi_sector": {
+        "best_period_d": 2.914438,
+        "peak_power": 0.5783,
+        "fap": 0.0,
+        "boundary_pinned": true,
+        "harmonic_ratio_A2_over_A1": 0.147,
+        "r2_sinusoid_fit": 0.5688
+      },
+      "bls_transit_search": {
+        "best_period_d": 2.94543,
+        "epoch_btjd": 1602.96992,
+        "duration_hours": 3.36,
+        "depth_ppm": 5733.8,
+        "depth_err_ppm": 39.3,
+        "bls_snr": 145.9,
+        "r2_box_fit": 0.0605
+      },
+      "vetting_diagnostics": {
+        "odd_depth_ppm": 4420.5,
+        "even_depth_ppm": 4072.7,
+        "odd_even_mismatch_sigma": 2.29,
+        "secondary_eclipse_depth_ppm": -6908.0,
+        "secondary_eclipse_snr": -71.54,
+        "centroid_shift_pixels": 0.00128,
+        "centroid_shift_arcsec": 0.027,
+        "centroid_shift_sigma": 3.63,
+        "n_oc_epochs_measured": 9,
+        "oc_rms_minutes": 70.95,
+        "oc_sample": [
+          {
+            "cycle": 0,
+            "t_obs": 1603.04934,
+            "oc_minutes": 114.37
+          },
+          {
+            "cycle": 6,
+            "t_obs": 1620.5731,
+            "oc_minutes": -99.94
+          },
+          {
+            "cycle": 841,
+            "t_obs": 4080.07852,
+            "oc_minutes": 3.14
+          },
+          {
+            "cycle": 842,
+            "t_obs": 4082.9412,
+            "oc_minutes": -116.01
+          },
+          {
+            "cycle": 843,
+            "t_obs": 4085.96084,
+            "oc_minutes": -9.15
+          },
+          {
+            "cycle": 844,
+            "t_obs": 4088.92771,
+            "oc_minutes": 21.72
+          },
+          {
+            "cycle": 845,
+            "t_obs": 4091.89319,
+            "oc_minutes": 50.6
+          },
+          {
+            "cycle": 846,
+            "t_obs": 4094.77393,
+            "oc_minutes": -42.55
+          },
+          {
+            "cycle": 847,
+            "t_obs": 4097.69217,
+            "oc_minutes": -81.7
+          }
+        ]
+      },
+      "external_catalog_crossmatch": {
+        "gaia_dr3": {
+          "source_id": 5864546017539636864,
+          "ra": 206.18480185646087,
+          "dec": -63.79803199825946,
+          "parallax": 0.060673621096098695,
+          "parallax_error": 0.21186882,
+          "pmra": -4.912405026918194,
+          "pmdec": -0.28421303774277423,
+          "phot_g_mean_mag": 18.792215,
+          "bp_rp": 3.3594913,
+          "ruwe": 1.0244346,
+          "phot_variable_flag": "NOT_AVAILABLE",
+          "teff_gspphot": 4685.6997,
+          "logg_gspphot": 3.1943,
+          "distance_pc": 16481.63,
+          "abs_M_G": 2.707
+        },
+        "aavso_vsx": {
+          "exact_match_within_15arcsec": true,
+          "exact_matches": [
+            {
+              "name": "ASAS J134442-6347.9",
+              "type": "ROT",
+              "period_d": "13.11",
+              "sep_arcsec": 0.05,
+              "max_mag": "10.969 V",
+              "min_mag": "(0.070) V"
+            }
+          ],
+          "nearby_within_54arcsec": [
+            {
+              "name": "Gaia DR3 5864546090549878272",
+              "type": "E",
+              "period_d": "0.97356",
+              "sep_arcsec": 21.28,
+              "max_mag": "19.83 G",
+              "min_mag": "20.53 G"
+            },
+            {
+              "name": "Gaia DR3 5864546090583023360",
+              "type": "ROT",
+              "period_d": null,
+              "sep_arcsec": 50.36,
+              "max_mag": "17.64 G",
+              "min_mag": "17.74 G"
+            },
+            {
+              "name": "Gaia DR3 5864545369028492288",
+              "type": "RS",
+              "period_d": null,
+              "sep_arcsec": 46.79,
+              "max_mag": "16.27 G",
+              "min_mag": "16.43 G"
+            }
+          ]
+        },
+        "nasa_toi": null,
+        "known_in_vsx_or_gaia_var": true,
+        "known_in_nasa_toi": false
+      },
+      "astrophysical_classification": "COHERENT_ROTATIONAL_OR_PULSATIONAL_VARIABLE",
+      "novelty_level": "N0_KNOWN_CATALOGED"
+    }
+  ]
+}

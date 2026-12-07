@@ -1,0 +1,93 @@
+{
+  "experiment": "EXP-085",
+  "title": "NEXUS Minimum Detectable Coupling Logarithmic Sweep (eps = 0.60 down to 0.003 + eps = 0.0 Null)",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_COMPUTATIONAL_PHYSICS",
+  "noise_sigma": 0.008,
+  "minimum_epsilon_achieving_sha256_exact": 0.2,
+  "eps0_null_strictly_failed": true,
+  "linear_regime_snr_per_unit_epsilon": 269.96,
+  "theoretical_3sigma_detection_floor_epsilon": 0.01111,
+  "sweep_curve": [
+    {
+      "epsilon": 0.6,
+      "matched_filter_symbol_snr": 170.051,
+      "sha256_bit_exact": true,
+      "header_locked": true,
+      "goodput": 0.09568,
+      "energy_per_bit": 2.95084
+    },
+    {
+      "epsilon": 0.35,
+      "matched_filter_symbol_snr": 96.016,
+      "sha256_bit_exact": true,
+      "header_locked": true,
+      "goodput": 0.09567,
+      "energy_per_bit": 2.87154
+    },
+    {
+      "epsilon": 0.2,
+      "matched_filter_symbol_snr": 54.262,
+      "sha256_bit_exact": true,
+      "header_locked": true,
+      "goodput": 0.09546,
+      "energy_per_bit": 2.81969
+    },
+    {
+      "epsilon": 0.1,
+      "matched_filter_symbol_snr": 27.023,
+      "sha256_bit_exact": false,
+      "header_locked": false,
+      "goodput": 0.0,
+      "energy_per_bit": 5.60212
+    },
+    {
+      "epsilon": 0.05,
+      "matched_filter_symbol_snr": 13.498,
+      "sha256_bit_exact": false,
+      "header_locked": true,
+      "goodput": 0.0,
+      "energy_per_bit": 5.59243
+    },
+    {
+      "epsilon": 0.025,
+      "matched_filter_symbol_snr": 6.747,
+      "sha256_bit_exact": false,
+      "header_locked": false,
+      "goodput": 0.0,
+      "energy_per_bit": 5.59015
+    },
+    {
+      "epsilon": 0.012,
+      "matched_filter_symbol_snr": 3.239,
+      "sha256_bit_exact": false,
+      "header_locked": false,
+      "goodput": 0.0,
+      "energy_per_bit": 5.51595
+    },
+    {
+      "epsilon": 0.006,
+      "matched_filter_symbol_snr": 1.619,
+      "sha256_bit_exact": false,
+      "header_locked": false,
+      "goodput": 0.0,
+      "energy_per_bit": 5.51582
+    },
+    {
+      "epsilon": 0.003,
+      "matched_filter_symbol_snr": 0.81,
+      "sha256_bit_exact": false,
+      "header_locked": false,
+      "goodput": 0.0,
+      "energy_per_bit": 5.51579
+    },
+    {
+      "epsilon": 0.0,
+      "matched_filter_symbol_snr": 0.0,
+      "sha256_bit_exact": false,
+      "header_locked": false,
+      "goodput": 0.0,
+      "energy_per_bit": 5.51577
+    }
+  ]
+}

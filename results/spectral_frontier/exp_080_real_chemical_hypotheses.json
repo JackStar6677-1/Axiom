@@ -1,0 +1,92 @@
+{
+  "experiment": "EXP-080",
+  "title": "Chemical Hypothesis Compatibility Mapping on Real Retrieved Exoplanet Atmospheres",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "n_real_worlds_assessed": 8,
+  "any_life_declared": false,
+  "assessments": [
+    {
+      "planet": "WASP-39 b",
+      "eq_temp_k": 1166.0,
+      "best_model": "M2_MOLECULAR_ATMOSPHERE",
+      "model_preferred_species": [
+        "H2O",
+        "CO2",
+        "CO",
+        "Na"
+      ],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    },
+    {
+      "planet": "K2-18 b",
+      "eq_temp_k": 284.0,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "model_preferred_species": [
+        "H2O"
+      ],
+      "chemical_regime": "CLOUDY_HAZY_OR_HIGH_MU_FEATURELESS",
+      "biosignature_hypothesis_status": "UNCONSTRAINED_BY_CURRENT_SPECTRAL_SNR",
+      "life_declared": false
+    },
+    {
+      "planet": "HD 209458 b",
+      "eq_temp_k": 1459.0,
+      "best_model": "M3_JOINT_ATMOS_PLUS_STELLAR_TLSE",
+      "model_preferred_species": [
+        "H2O"
+      ],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    },
+    {
+      "planet": "HD 189733 b",
+      "eq_temp_k": 1209.0,
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "model_preferred_species": [],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    },
+    {
+      "planet": "WASP-107 b",
+      "eq_temp_k": 736.0,
+      "best_model": "M2_MOLECULAR_ATMOSPHERE",
+      "model_preferred_species": [
+        "H2O"
+      ],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    },
+    {
+      "planet": "GJ 1214 b",
+      "eq_temp_k": 567.0,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "model_preferred_species": [],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    },
+    {
+      "planet": "GJ 3470 b",
+      "eq_temp_k": 593.5,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "model_preferred_species": [],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    },
+    {
+      "planet": "WASP-43 b",
+      "eq_temp_k": 1426.7,
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "model_preferred_species": [],
+      "chemical_regime": "HOT_THERMOCHEMICAL_OR_PHOTOCHEMICAL_GIANT",
+      "biosignature_hypothesis_status": "NOT_HABITABLE_ABIOTIC_THERMOCHEMISTRY_ONLY",
+      "life_declared": false
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "experiment": "EXP-083",
+  "title": "AXIOM Multimessenger: Unified Multi-Domain Object Dossiers (Radio + Atmosphere + Photometry + Forensics)",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "n_unified_systems": 10,
+  "dossiers": [
+    {
+      "system": "WASP-39",
+      "primary_planet": "WASP-39 b",
+      "scientific_role": "JWST+HST Benchmark Atmospheric Control",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": {
+        "best_model": "M2_MOLECULAR_ATMOSPHERE",
+        "delta_ln_z_vs_flat": 1554.034,
+        "n_raw_pts": 1625
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "K2-18",
+      "primary_planet": "K2-18 b",
+      "scientific_role": "Temperate Sub-Neptune / Hycean Candidate",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": {
+        "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+        "delta_ln_z_vs_flat": -0.29,
+        "n_raw_pts": 37
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "TRAPPIST-1",
+      "primary_planet": "TRAPPIST-1 e",
+      "scientific_role": "7-Planet M8V System (Radio Fine-Res + TLSE Atmos)",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": {
+        "nasa_spectra_records": 28,
+        "tlse_dominance_ratio": 8.58
+      },
+      "radio_domain": {
+        "fine_res_2_79hz_scans": 8,
+        "verdict": "TERRESTRIAL_RFI_OR_BAND_NOISE_NO_SURVIVING_ON_ONLY_DRIFTING_TECHNOSIGNATURE"
+      },
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "HD 189733",
+      "primary_planet": "HD 189733 b",
+      "scientific_role": "Active K-Dwarf Hot Jupiter (TESS Transits + Atmos)",
+      "photometry_domain": {
+        "mission": "TESS",
+        "peak_flare_pct": 0.225,
+        "max_dip_pct": 2.6592,
+        "ls_period_d": 2.22049,
+        "tag": "DEEP_PLANETARY_TRANSIT_OR_ECLIPSE"
+      },
+      "atmosphere_domain": {
+        "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+        "delta_ln_z_vs_flat": 60.01,
+        "n_raw_pts": 201
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "HD 209458",
+      "primary_planet": "HD 209458 b",
+      "scientific_role": "Benchmark Transiting Jupiter (TESS Transits + Atmos)",
+      "photometry_domain": {
+        "mission": "TESS",
+        "peak_flare_pct": 0.1334,
+        "max_dip_pct": 1.6825,
+        "ls_period_d": 1.17663,
+        "tag": "DEEP_PLANETARY_TRANSIT_OR_ECLIPSE"
+      },
+      "atmosphere_domain": {
+        "best_model": "M3_JOINT_ATMOS_PLUS_STELLAR_TLSE",
+        "delta_ln_z_vs_flat": 97.891,
+        "n_raw_pts": 160
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "WASP-107",
+      "primary_planet": "WASP-107 b",
+      "scientific_role": "Super-Puff Exoplanet (TESS + Atmos)",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": {
+        "best_model": "M2_MOLECULAR_ATMOSPHERE",
+        "delta_ln_z_vs_flat": 113.892,
+        "n_raw_pts": 69
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "GJ 1214",
+      "primary_planet": "GJ 1214 b",
+      "scientific_role": "Hazy M-Dwarf Sub-Neptune",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": {
+        "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+        "delta_ln_z_vs_flat": -6.543,
+        "n_raw_pts": 140
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "GJ 3470",
+      "primary_planet": "GJ 3470 b",
+      "scientific_role": "Evaporating M-Dwarf Warm Neptune",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": {
+        "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+        "delta_ln_z_vs_flat": -10.405,
+        "n_raw_pts": 185
+      },
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    },
+    {
+      "system": "Kepler-450",
+      "primary_planet": "Kepler-450 d",
+      "scientific_role": "Catalog Density Anomaly Forensic System",
+      "photometry_domain": "Archive metadata / pending TESS sector",
+      "atmosphere_domain": "No transmission spectrum",
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": {
+        "verdict": "UNPHYSICAL_CATALOG_STITCHING_PLUS_TTV_MASS_ECCENTRICITY_DEGENERACY",
+        "exotic_matter": false
+      }
+    },
+    {
+      "system": "HD 194558 / TIC 14630689",
+      "primary_planet": null,
+      "scientific_role": "6-Sector TESS Red Giant Oscillation Forensic System",
+      "photometry_domain": {
+        "mission": "TESS (6 sectors)",
+        "bls_p_d": 1.478172,
+        "gaia_logg": 2.3119
+      },
+      "atmosphere_domain": "No transmission spectrum",
+      "radio_domain": "Pending targeted fine-res radio observation",
+      "catalog_forensics": "Consistent"
+    }
+  ]
+}

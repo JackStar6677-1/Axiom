@@ -1,0 +1,664 @@
+{
+  "experiment": "EXP-078",
+  "title": "AXIOM Chemical Unknown: Systematic Post-Retrieval Unexplained Residual Search",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "n_real_planets_scanned": 24,
+  "n_planets_with_3sigma_residuals": 20,
+  "exotic_chemistry_claimed": false,
+  "residual_catalog": [
+    {
+      "planet": "WASP-39 b",
+      "best_model": "M2_MOLECULAR_ATMOSPHERE",
+      "best_reduced_chi2": 43.397,
+      "n_outliers_ge3sig": 27,
+      "max_abs_residual_sigma": 20.38,
+      "outliers": [
+        {
+          "wav_um": 0.33,
+          "obs_depth_ppm": 21816.1,
+          "model_depth_ppm": 20896.3,
+          "residual_sigma": 3.01
+        },
+        {
+          "wav_um": 0.7737,
+          "obs_depth_ppm": 21086.9,
+          "model_depth_ppm": 20934.5,
+          "residual_sigma": 3.46
+        },
+        {
+          "wav_um": 0.9906,
+          "obs_depth_ppm": 21109.7,
+          "model_depth_ppm": 20995.1,
+          "residual_sigma": 3.27
+        },
+        {
+          "wav_um": 1.0869,
+          "obs_depth_ppm": 21129.2,
+          "model_depth_ppm": 21277.4,
+          "residual_sigma": -5.61
+        },
+        {
+          "wav_um": 1.1411,
+          "obs_depth_ppm": 21342.5,
+          "model_depth_ppm": 21410.4,
+          "residual_sigma": -3.64
+        },
+        {
+          "wav_um": 1.1982,
+          "obs_depth_ppm": 21199.8,
+          "model_depth_ppm": 21102.3,
+          "residual_sigma": 5.46
+        },
+        {
+          "wav_um": 1.3187,
+          "obs_depth_ppm": 21285.2,
+          "model_depth_ppm": 21512.3,
+          "residual_sigma": -8.08
+        },
+        {
+          "wav_um": 1.6854,
+          "obs_depth_ppm": 20927.0,
+          "model_depth_ppm": 21157.3,
+          "residual_sigma": -9.03
+        },
+        {
+          "wav_um": 1.7689,
+          "obs_depth_ppm": 21191.3,
+          "model_depth_ppm": 21557.6,
+          "residual_sigma": -11.97
+        },
+        {
+          "wav_um": 1.856,
+          "obs_depth_ppm": 21432.1,
+          "model_depth_ppm": 21639.4,
+          "residual_sigma": -6.72
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "KELT-9 b",
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "best_reduced_chi2": 484.423,
+      "n_outliers_ge3sig": 19,
+      "max_abs_residual_sigma": 75.59,
+      "outliers": [
+        {
+          "wav_um": 0.4805,
+          "obs_depth_ppm": 1020.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -16.17
+        },
+        {
+          "wav_um": 0.4824,
+          "obs_depth_ppm": 1340.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -17.31
+        },
+        {
+          "wav_um": 0.4861,
+          "obs_depth_ppm": 7830.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": 41.9
+        },
+        {
+          "wav_um": 0.4958,
+          "obs_depth_ppm": 1210.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -21.12
+        },
+        {
+          "wav_um": 0.5018,
+          "obs_depth_ppm": 4600.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": 4.69
+        },
+        {
+          "wav_um": 0.5167,
+          "obs_depth_ppm": 1570.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -16.88
+        },
+        {
+          "wav_um": 0.5169,
+          "obs_depth_ppm": 4750.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": 6.21
+        },
+        {
+          "wav_um": 0.5173,
+          "obs_depth_ppm": 1720.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -13.74
+        },
+        {
+          "wav_um": 0.5184,
+          "obs_depth_ppm": 1570.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -13.81
+        },
+        {
+          "wav_um": 0.5189,
+          "obs_depth_ppm": 1170.0,
+          "model_depth_ppm": 3849.4,
+          "residual_sigma": -15.31
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-19 b",
+      "best_model": "M3_JOINT_ATMOS_PLUS_STELLAR_TLSE",
+      "best_reduced_chi2": 105.838,
+      "n_outliers_ge3sig": 8,
+      "max_abs_residual_sigma": 40.92,
+      "outliers": [
+        {
+          "wav_um": 0.4858,
+          "obs_depth_ppm": 20181.0,
+          "model_depth_ppm": 19680.5,
+          "residual_sigma": 4.64
+        },
+        {
+          "wav_um": 0.5789,
+          "obs_depth_ppm": 20081.0,
+          "model_depth_ppm": 20650.9,
+          "residual_sigma": -3.62
+        },
+        {
+          "wav_um": 0.8067,
+          "obs_depth_ppm": 20627.9,
+          "model_depth_ppm": 19332.9,
+          "residual_sigma": 7.59
+        },
+        {
+          "wav_um": 0.8508,
+          "obs_depth_ppm": 11256.7,
+          "model_depth_ppm": 19284.5,
+          "residual_sigma": -40.92
+        },
+        {
+          "wav_um": 0.9248,
+          "obs_depth_ppm": 20008.8,
+          "model_depth_ppm": 19391.1,
+          "residual_sigma": 4.65
+        },
+        {
+          "wav_um": 1.3533,
+          "obs_depth_ppm": 19996.8,
+          "model_depth_ppm": 20324.3,
+          "residual_sigma": -3.86
+        },
+        {
+          "wav_um": 1.5276,
+          "obs_depth_ppm": 20387.2,
+          "model_depth_ppm": 19975.4,
+          "residual_sigma": 3.39
+        },
+        {
+          "wav_um": 2.1,
+          "obs_depth_ppm": 20890.0,
+          "model_depth_ppm": 20251.0,
+          "residual_sigma": 6.39
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "GJ 3470 b",
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "best_reduced_chi2": 5.315,
+      "n_outliers_ge3sig": 4,
+      "max_abs_residual_sigma": 7.53,
+      "outliers": [
+        {
+          "wav_um": 0.3575,
+          "obs_depth_ppm": 6583.9,
+          "model_depth_ppm": 6036.4,
+          "residual_sigma": 3.14
+        },
+        {
+          "wav_um": 0.4882,
+          "obs_depth_ppm": 6725.0,
+          "model_depth_ppm": 6036.4,
+          "residual_sigma": 3.16
+        },
+        {
+          "wav_um": 0.9635,
+          "obs_depth_ppm": 5574.6,
+          "model_depth_ppm": 6036.4,
+          "residual_sigma": -7.53
+        },
+        {
+          "wav_um": 3.6,
+          "obs_depth_ppm": 5763.0,
+          "model_depth_ppm": 6036.4,
+          "residual_sigma": -4.24
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-12 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 6.987,
+      "n_outliers_ge3sig": 4,
+      "max_abs_residual_sigma": 4.33,
+      "outliers": [
+        {
+          "wav_um": 0.7698,
+          "obs_depth_ppm": 14222.1,
+          "model_depth_ppm": 14345.6,
+          "residual_sigma": -3.16
+        },
+        {
+          "wav_um": 1.5196,
+          "obs_depth_ppm": 14472.9,
+          "model_depth_ppm": 14278.4,
+          "residual_sigma": 3.48
+        },
+        {
+          "wav_um": 3.6,
+          "obs_depth_ppm": 13501.4,
+          "model_depth_ppm": 14237.3,
+          "residual_sigma": -4.33
+        },
+        {
+          "wav_um": 4.5,
+          "obs_depth_ppm": 13333.0,
+          "model_depth_ppm": 14231.6,
+          "residual_sigma": -3.57
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HAT-P-1 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 8.143,
+      "n_outliers_ge3sig": 4,
+      "max_abs_residual_sigma": 6.31,
+      "outliers": [
+        {
+          "wav_um": 0.5347,
+          "obs_depth_ppm": 13528.2,
+          "model_depth_ppm": 13867.3,
+          "residual_sigma": -4.52
+        },
+        {
+          "wav_um": 0.6447,
+          "obs_depth_ppm": 13586.3,
+          "model_depth_ppm": 13826.6,
+          "residual_sigma": -3.96
+        },
+        {
+          "wav_um": 0.9675,
+          "obs_depth_ppm": 14283.5,
+          "model_depth_ppm": 13763.7,
+          "residual_sigma": 6.31
+        },
+        {
+          "wav_um": 1.2696,
+          "obs_depth_ppm": 13528.7,
+          "model_depth_ppm": 13736.2,
+          "residual_sigma": -3.08
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HD 209458 b",
+      "best_model": "M3_JOINT_ATMOS_PLUS_STELLAR_TLSE",
+      "best_reduced_chi2": 6.042,
+      "n_outliers_ge3sig": 2,
+      "max_abs_residual_sigma": 5.59,
+      "outliers": [
+        {
+          "wav_um": 1.287,
+          "obs_depth_ppm": 14584.2,
+          "model_depth_ppm": 14631.6,
+          "residual_sigma": -3.44
+        },
+        {
+          "wav_um": 1.5074,
+          "obs_depth_ppm": 14710.6,
+          "model_depth_ppm": 14646.0,
+          "residual_sigma": 5.59
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HAT-P-26 b",
+      "best_model": "M2_MOLECULAR_ATMOSPHERE",
+      "best_reduced_chi2": 3.992,
+      "n_outliers_ge3sig": 2,
+      "max_abs_residual_sigma": 3.37,
+      "outliers": [
+        {
+          "wav_um": 0.8511,
+          "obs_depth_ppm": 5124.3,
+          "model_depth_ppm": 4942.9,
+          "residual_sigma": 3.37
+        },
+        {
+          "wav_um": 1.617,
+          "obs_depth_ppm": 4773.4,
+          "model_depth_ppm": 4978.0,
+          "residual_sigma": -3.29
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-107 b",
+      "best_model": "M2_MOLECULAR_ATMOSPHERE",
+      "best_reduced_chi2": 3.663,
+      "n_outliers_ge3sig": 2,
+      "max_abs_residual_sigma": 4.14,
+      "outliers": [
+        {
+          "wav_um": 1.0787,
+          "obs_depth_ppm": 20833.6,
+          "model_depth_ppm": 20613.9,
+          "residual_sigma": 4.14
+        },
+        {
+          "wav_um": 1.413,
+          "obs_depth_ppm": 20931.0,
+          "model_depth_ppm": 20820.3,
+          "residual_sigma": 3.01
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-17 b",
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "best_reduced_chi2": 3.23,
+      "n_outliers_ge3sig": 2,
+      "max_abs_residual_sigma": 3.62,
+      "outliers": [
+        {
+          "wav_um": 0.365,
+          "obs_depth_ppm": 17956.0,
+          "model_depth_ppm": 15070.6,
+          "residual_sigma": 3.59
+        },
+        {
+          "wav_um": 0.85,
+          "obs_depth_ppm": 13632.9,
+          "model_depth_ppm": 15070.6,
+          "residual_sigma": -3.62
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-76 b",
+      "best_model": "M2_MOLECULAR_ATMOSPHERE",
+      "best_reduced_chi2": 2.07,
+      "n_outliers_ge3sig": 2,
+      "max_abs_residual_sigma": 3.49,
+      "outliers": [
+        {
+          "wav_um": 1.3038,
+          "obs_depth_ppm": 11414.0,
+          "model_depth_ppm": 11581.5,
+          "residual_sigma": -3.49
+        },
+        {
+          "wav_um": 1.3226,
+          "obs_depth_ppm": 11480.0,
+          "model_depth_ppm": 11604.9,
+          "residual_sigma": -3.47
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HD 189733 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 2.88,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 3.5,
+      "outliers": [
+        {
+          "wav_um": 3.5886,
+          "obs_depth_ppm": 24145.1,
+          "model_depth_ppm": 23970.0,
+          "residual_sigma": 3.5
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-43 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 3.285,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 3.11,
+      "outliers": [
+        {
+          "wav_um": 1.3883,
+          "obs_depth_ppm": 25555.3,
+          "model_depth_ppm": 25451.0,
+          "residual_sigma": 3.11
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "GJ 1214 b",
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "best_reduced_chi2": 2.64,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 4.5,
+      "outliers": [
+        {
+          "wav_um": 4.5,
+          "obs_depth_ppm": 13672.3,
+          "model_depth_ppm": 13517.2,
+          "residual_sigma": 4.5
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "GJ 436 b",
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "best_reduced_chi2": 2.01,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 4.58,
+      "outliers": [
+        {
+          "wav_um": 3.6,
+          "obs_depth_ppm": 6694.0,
+          "model_depth_ppm": 6973.6,
+          "residual_sigma": -4.58
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HAT-P-11 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 4.404,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 4.06,
+      "outliers": [
+        {
+          "wav_um": 1.435,
+          "obs_depth_ppm": 3591.0,
+          "model_depth_ppm": 3412.2,
+          "residual_sigma": 4.06
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-121 b",
+      "best_model": "M3_JOINT_ATMOS_PLUS_STELLAR_TLSE",
+      "best_reduced_chi2": 2.944,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 3.72,
+      "outliers": [
+        {
+          "wav_um": 0.2673,
+          "obs_depth_ppm": 18865.0,
+          "model_depth_ppm": 16238.9,
+          "residual_sigma": 3.72
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HAT-P-12 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 2.758,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 3.46,
+      "outliers": [
+        {
+          "wav_um": 1.5229,
+          "obs_depth_ppm": 18287.0,
+          "model_depth_ppm": 18793.4,
+          "residual_sigma": -3.46
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "WASP-6 b",
+      "best_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+      "best_reduced_chi2": 3.204,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 3.1,
+      "outliers": [
+        {
+          "wav_um": 0.7315,
+          "obs_depth_ppm": 18171.0,
+          "model_depth_ppm": 19007.1,
+          "residual_sigma": -3.1
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    },
+    {
+      "planet": "HAT-P-32 b",
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "best_reduced_chi2": 2.156,
+      "n_outliers_ge3sig": 1,
+      "max_abs_residual_sigma": 3.01,
+      "outliers": [
+        {
+          "wav_um": 0.8054,
+          "obs_depth_ppm": 23293.7,
+          "model_depth_ppm": 22981.0,
+          "residual_sigma": 3.01
+        }
+      ],
+      "likely_explanations_to_rule_out_first": [
+        "Inter-instrument transit-depth offsets (HST STIS vs WFC3 vs Spitzer vs ground) in combined archival tables",
+        "High-resolution line-core opacity details beyond band-calibrated cross sections (requires line-by-line ExoMol/HITRAN)",
+        "Unmodeled non-gray aerosol scattering or stellar-activity epoch differences between transits"
+      ],
+      "classification": "RESIDUAL_UNEXPLAINED_BY_CURRENT_MODEL_NOT_EXOTIC_CHEMISTRY"
+    }
+  ]
+}

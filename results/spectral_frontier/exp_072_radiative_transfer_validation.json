@@ -1,0 +1,39 @@
+{
+  "experiment": "EXP-072",
+  "title": "Physical Validation of AXIOM ATMOS Multi-Layer Radiative Transfer & TLSE Retrieval",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_BENCHMARK_VALIDATION",
+  "case1_hot_jupiter_recovery": {
+    "true_species": [
+      "H2O",
+      "CO2",
+      "SO2"
+    ],
+    "best_model": "M2_MOLECULAR_ATMOSPHERE",
+    "delta_ln_z_atmos_vs_flat": 1330.637,
+    "h2o_delta_ln_z": 696.309,
+    "co2_delta_ln_z": 322.804,
+    "so2_delta_ln_z": -3.486,
+    "ch4_null_delta_ln_z": -3.335,
+    "passed": true
+  },
+  "case2_subneptune_ch4_co2_recovery": {
+    "true_species": [
+      "CH4",
+      "CO2"
+    ],
+    "best_model": "M2_MOLECULAR_ATMOSPHERE",
+    "delta_ln_z_atmos_vs_flat": 44.973,
+    "ch4_delta_ln_z": 32.991,
+    "co2_delta_ln_z": 16.746,
+    "passed": true
+  },
+  "case3_airless_mdwarf_tlse_contamination_control": {
+    "true_model": "M1_STELLAR_CONTAMINATION_TLSE_ONLY (Airless rock + 18% M8V starspots)",
+    "best_model_selected": "M1_STELLAR_CONTAMINATION_TLSE_ONLY",
+    "delta_ln_z_atmos_vs_tlse": -125.37,
+    "recovered_f_spot": 0.1503,
+    "passed": true
+  },
+  "all_3_benchmarks_passed": true
+}

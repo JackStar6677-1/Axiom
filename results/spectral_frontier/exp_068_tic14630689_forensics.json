@@ -1,0 +1,160 @@
+{
+  "experiment": "EXP-068",
+  "title": "Multi-Sector Deep Forensics of TIC 14630689 (HD 194558)",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "tic_id": "14630689",
+  "label": "TIC_14630689_HD194558",
+  "ra_deg": 306.20331943582,
+  "dec_deg": 40.1536158850987,
+  "tess_mag": 5.5827198,
+  "n_sectors_available": 6,
+  "n_sectors_analyzed": 6,
+  "sectors_analyzed": [
+    14,
+    15,
+    41,
+    75,
+    81,
+    82
+  ],
+  "total_quality0_cadences": 101340,
+  "total_baseline_days": 1875.89,
+  "per_sector_ls_coherence": [
+    {
+      "sector": 14,
+      "best_ls_period_d": 1.89279,
+      "ls_power": 0.2156
+    },
+    {
+      "sector": 15,
+      "best_ls_period_d": 1.83293,
+      "ls_power": 0.2255
+    },
+    {
+      "sector": 41,
+      "best_ls_period_d": 1.94665,
+      "ls_power": 0.2218
+    },
+    {
+      "sector": 75,
+      "best_ls_period_d": 1.45611,
+      "ls_power": 0.2078
+    },
+    {
+      "sector": 81,
+      "best_ls_period_d": 1.98495,
+      "ls_power": 0.2317
+    },
+    {
+      "sector": 82,
+      "best_ls_period_d": 1.71339,
+      "ls_power": 0.1354
+    }
+  ],
+  "lomb_scargle_multi_sector": {
+    "best_period_d": 1.47814,
+    "peak_power": 0.09,
+    "fap": 4.184e-291,
+    "boundary_pinned": false,
+    "harmonic_ratio_A2_over_A1": 0.09,
+    "r2_sinusoid_fit": 0.0904
+  },
+  "bls_transit_search": {
+    "best_period_d": 1.478172,
+    "epoch_btjd": 1683.88067,
+    "duration_hours": 3.36,
+    "depth_ppm": 453.8,
+    "depth_err_ppm": 3.5,
+    "bls_snr": 131.43,
+    "r2_box_fit": 0.017
+  },
+  "vetting_diagnostics": {
+    "odd_depth_ppm": 226.1,
+    "even_depth_ppm": 346.9,
+    "odd_even_mismatch_sigma": 6.68,
+    "secondary_eclipse_depth_ppm": -468.9,
+    "secondary_eclipse_snr": -45.15,
+    "centroid_shift_pixels": 0.00017,
+    "centroid_shift_arcsec": 0.004,
+    "centroid_shift_sigma": 1.13,
+    "n_oc_epochs_measured": 9,
+    "oc_rms_minutes": 59.76,
+    "oc_sample": [
+      {
+        "cycle": 1,
+        "t_obs": 1685.38588,
+        "oc_minutes": 38.94
+      },
+      {
+        "cycle": 3,
+        "t_obs": 1688.25122,
+        "oc_minutes": -92.11
+      },
+      {
+        "cycle": 4,
+        "t_obs": 1689.84431,
+        "oc_minutes": 73.37
+      },
+      {
+        "cycle": 8,
+        "t_obs": 1695.74165,
+        "oc_minutes": 51.27
+      },
+      {
+        "cycle": 11,
+        "t_obs": 1700.2056,
+        "oc_minutes": 93.65
+      },
+      {
+        "cycle": 12,
+        "t_obs": 1701.62505,
+        "oc_minutes": 9.1
+      },
+      {
+        "cycle": 21,
+        "t_obs": 1714.90706,
+        "oc_minutes": -21.92
+      },
+      {
+        "cycle": 28,
+        "t_obs": 1725.35145,
+        "oc_minutes": 118.03
+      },
+      {
+        "cycle": 31,
+        "t_obs": 1729.72777,
+        "oc_minutes": 34.23
+      }
+    ]
+  },
+  "external_catalog_crossmatch": {
+    "gaia_dr3": {
+      "source_id": 2067477207669515136,
+      "ra": 306.2033458821362,
+      "dec": 40.15364163643887,
+      "parallax": 4.715577559513054,
+      "parallax_error": 0.017384,
+      "pmra": 4.507408641798079,
+      "pmdec": 5.627492446642995,
+      "phot_g_mean_mag": 6.31952,
+      "bp_rp": 1.4713726,
+      "ruwe": 0.96853215,
+      "phot_variable_flag": "NOT_AVAILABLE",
+      "teff_gspphot": 4984.9785,
+      "logg_gspphot": 2.3119,
+      "distance_pc": 212.06,
+      "abs_M_G": -0.313
+    },
+    "aavso_vsx": {
+      "exact_match_within_15arcsec": false,
+      "exact_matches": [],
+      "nearby_within_54arcsec": []
+    },
+    "nasa_toi": null,
+    "known_in_vsx_or_gaia_var": false,
+    "known_in_nasa_toi": false
+  },
+  "astrophysical_classification": "RED_GIANT_STOCHASTIC_OSCILLATION_OR_GRANULATION_NOT_TRANSIT",
+  "physical_resolution_note": "Gaia DR3 reveals HD 194558 is a bright single G8/K0 Red Giant (Teff=4985 K, logg=2.31, M_G=-0.31, RUWE=0.969, d=212 pc). A 1.48 d planetary/binary orbit would lie inside the ~12 R_sun stellar photosphere; together with +469 ppm phase-0.5 brightening, 0.004 arcsec centroid stability, and 1.46-1.98 d wandering across 6 TESS sectors (O-C RMS=59.8 min), this definitively rules out a planetary transit and identifies intrinsic solar-like red-giant oscillation/granulation absent from AAVSO VSX.",
+  "novelty_level": "N2_UNCLASSIFIED_CANDIDATE"
+}

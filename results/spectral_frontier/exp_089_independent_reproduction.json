@@ -1,0 +1,10 @@
+{
+  "experiment": "EXP-089",
+  "title": "Independent Deterministic Reproduction Verification of Core Phase V Validators",
+  "evidence_origin": "REPRODUCIBILITY_AUDIT",
+  "coarse_doppler_repro_unresolved": true,
+  "fine_doppler_repro_resolved": true,
+  "nexus_v3_isolated_repro_sha256_exact": true,
+  "nexus_v3_isolated_null_repro_zero": true,
+  "all_repro_verified": true
+}

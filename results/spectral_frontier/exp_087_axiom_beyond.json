@@ -1,0 +1,85 @@
+{
+  "experiment": "EXP-087",
+  "title": "AXIOM Beyond: Blind Discovery of Nonlinear/Limit-Cycle Portals & Small-Amplitude Model Degeneracy",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_COMPUTATIONAL_PHYSICS",
+  "n_systems": 4,
+  "null_false_coupling_zero": true,
+  "small_amplitude_degeneracy_demonstrated": true,
+  "systems": [
+    {
+      "system_id": "BEYOND-1_SINUSOIDAL_PORTAL",
+      "true_terms": {
+        "xA": -1.21,
+        "vA": -0.18,
+        "sin(xB)": 0.55
+      },
+      "discovered_terms": {
+        "xA": -1.21,
+        "vA": -0.1801,
+        "sin(xB)": 0.5501
+      },
+      "support_f1": 1.0,
+      "r2": 0.97108,
+      "r2_linear_xB_surrogate": 0.78355,
+      "r2_sin_xB_surrogate": 0.97108,
+      "degeneracy_detected": false
+    },
+    {
+      "system_id": "BEYOND-2_VANDERPOL_NONLINEAR_DAMPING_PLUS_COUPLED",
+      "true_terms": {
+        "xA": -1.0,
+        "vA": 0.35,
+        "xA^2*vA": -0.35,
+        "xB": 0.4
+      },
+      "discovered_terms": {
+        "xA": -1.0,
+        "vA": 0.3498,
+        "xB": 0.4,
+        "xA^2*vA": -0.3499
+      },
+      "support_f1": 1.0,
+      "r2": 0.99803,
+      "r2_linear_xB_surrogate": 0.81517,
+      "r2_sin_xB_surrogate": 0.8247,
+      "degeneracy_detected": false
+    },
+    {
+      "system_id": "BEYOND-3_WEAK_LINEAR_VS_SIN_DEGENERACY_TEST",
+      "true_terms": {
+        "xA": -1.44,
+        "vA": -0.16,
+        "sin(xB)": 0.45
+      },
+      "discovered_terms": {
+        "xA": -1.4401,
+        "vA": -0.1604,
+        "sin(xB)": 0.45
+      },
+      "support_f1": 1.0,
+      "r2": 0.92222,
+      "r2_linear_xB_surrogate": 0.92221,
+      "r2_sin_xB_surrogate": 0.92222,
+      "degeneracy_detected": true
+    },
+    {
+      "system_id": "BEYOND-4_UNCOUPLED_NULL_CONTROL",
+      "true_terms": {
+        "xA": -1.69,
+        "vA": -0.2,
+        "xA^3": -0.3
+      },
+      "discovered_terms": {
+        "xA": -1.6898,
+        "vA": -0.2001,
+        "xA^3": -0.301
+      },
+      "support_f1": 1.0,
+      "r2": 0.88703,
+      "r2_linear_xB_surrogate": 0.88559,
+      "r2_sin_xB_surrogate": 0.88559,
+      "degeneracy_detected": false
+    }
+  ]
+}

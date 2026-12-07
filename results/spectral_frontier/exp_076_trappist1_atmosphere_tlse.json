@@ -1,0 +1,128 @@
+{
+  "experiment": "EXP-076",
+  "title": "TRAPPIST-1 System Atmospheric Reconnaissance & M8V TLSE Contamination Dominance Audit",
+  "evidence_origin": "OBSERVATIONAL_REAL_AND_PHYSICAL_MODEL",
+  "nasa_spectra_archive_holdings_trappist1": {
+    "TRAPPIST-1 b": {
+      "pl_name": "TRAPPIST-1 b",
+      "n_spectra": 4,
+      "n_transmission": 2,
+      "n_jwst": 3,
+      "total_datapoints": 377,
+      "wav_span_um": [
+        0.803,
+        15.0
+      ],
+      "coverage_score": 43.39,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 c": {
+      "pl_name": "TRAPPIST-1 c",
+      "n_spectra": 5,
+      "n_transmission": 4,
+      "n_jwst": 4,
+      "total_datapoints": 427,
+      "wav_span_um": [
+        0.72,
+        15.0
+      ],
+      "coverage_score": 50.56,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 d": {
+      "pl_name": "TRAPPIST-1 d",
+      "n_spectra": 3,
+      "n_transmission": 3,
+      "n_jwst": 2,
+      "total_datapoints": 60,
+      "wav_span_um": [
+        0.696,
+        4.978
+      ],
+      "coverage_score": 21.06,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 e": {
+      "pl_name": "TRAPPIST-1 e",
+      "n_spectra": 6,
+      "n_transmission": 6,
+      "n_jwst": 4,
+      "total_datapoints": 292,
+      "wav_span_um": [
+        0.629,
+        5.208
+      ],
+      "coverage_score": 34.16,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 f": {
+      "pl_name": "TRAPPIST-1 f",
+      "n_spectra": 7,
+      "n_transmission": 7,
+      "n_jwst": 6,
+      "total_datapoints": 311,
+      "wav_span_um": [
+        0.734,
+        2.796
+      ],
+      "coverage_score": 38.62,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 g": {
+      "pl_name": "TRAPPIST-1 g",
+      "n_spectra": 2,
+      "n_transmission": 2,
+      "n_jwst": 0,
+      "total_datapoints": 24,
+      "wav_span_um": [
+        1.137,
+        1.649
+      ],
+      "coverage_score": 4.02,
+      "facilities": [
+        "Hubble Space Telescope satellite"
+      ]
+    },
+    "TRAPPIST-1 h": {
+      "pl_name": "TRAPPIST-1 h",
+      "n_spectra": 1,
+      "n_transmission": 1,
+      "n_jwst": 0,
+      "total_datapoints": 18,
+      "wav_span_um": [
+        1.126,
+        1.624
+      ],
+      "coverage_score": 2.49,
+      "facilities": [
+        "Hubble Space Telescope satellite"
+      ]
+    }
+  },
+  "total_public_spectra_metadata_records": 28,
+  "tap_transitspec_numeric_rows_available": 0,
+  "honest_data_availability_note": "NASA Exoplanet Archive lists 28 published spectra across TRAPPIST-1 b-h (mostly JWST NIRISS/MIRI/NIRSpec & HST), whose `.tbl` files are hosted behind the interactive Firefly UI rather than TAP `transitspec`. AXIOM therefore documents the verified archive holdings and quantifies the physical M8V TLSE contamination vs secondary-atmosphere scale.",
+  "m8v_tlse_vs_secondary_atmosphere_budget": {
+    "host_teff_k": 2566.0,
+    "trappist1e_scale_height_km_N2_CO2_mu28": 9.22,
+    "trappist1e_co2_secondary_atmos_peak_to_peak_ppm": 119.1,
+    "m8v_15pct_spot_faculae_tlse_peak_to_peak_ppm": 1021.2,
+    "tlse_to_planet_signal_ratio": 8.58,
+    "physical_implication": "M8V stellar contamination (~hundreds of ppm) exceeds a heavy secondary atmosphere signal (~tens of ppm) by an order of magnitude, matching Lim et al. (2023) findings on TRAPPIST-1 b."
+  }
+}

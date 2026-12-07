@@ -1,0 +1,33 @@
+{
+  "experiment": "EXP-090",
+  "title": "Phase V SPECTRAL FRONTIER Integrated Discovery Synthesis & Novelty Ledger (N0-N3)",
+  "evidence_origin": "INTEGRATED_SYNTHESIS",
+  "timestamp_utc": "2026-12-07T18:35:26.493039+00:00",
+  "novelty_ledger": {
+    "N3_INDEPENDENTLY_REPRODUCED_NOVEL": [],
+    "N2_POTENTIALLY_NOVEL_CANDIDATES_WITH_BIBLIOGRAPHIC_AUDIT": [
+      "EXP-067: 33 super-iron density discrepancies across 562 small NASA Exoplanet Archive planets (22 caused by cross-paper pscomppars mass/radius stitching).",
+      "EXP-068: HD 194558 (TIC 14630689) 6-sector intrinsic variability resolved as Red Giant (Gaia DR3 logg=2.31, M_G=-0.31) stochastic oscillation / granulation (1.46-1.98 d), absent from AAVSO VSX & Gaia VarFlag.",
+      "EXP-069/070: Unclassified periodic/BLS stellar candidates cleared against AAVSO VSX, Gaia DR3 VarFlag & NASA TOI (TIC 242291209, TIC 72679754, TIC 307634049 + 2 new candidates from 540 mined TESS stars)."
+    ],
+    "N1_NEW_FOR_AXIOM": [
+      "EXP-066: Forensic resolution of Kepler-450 d (167.3 g/cm3 = cross-paper stitching + 2:1 MMR TTV mass-eccentricity degeneracy, NOT exotic matter).",
+      "EXP-074: Bayesian 4-model atmospheric retrieval across 24 real exoplanets with per-species Delta ln Z & TLSE competition.",
+      "EXP-084/085: Completely isolated 3-component NEXUS v3 continuous-field protocol with physical field ACK/NACK return channel and minimum-coupling scaling law."
+    ],
+    "N0_KNOWN_REPRODUCED_CONTROLS": [
+      "EXP-069: TIC 322617660 external variable control confirmed N0.",
+      "EXP-073: WASP-39 b JWST+HST transmission spectrum benchmark recovered.",
+      "EXP-081: TRAPPIST-1 fine-res (~2.79 Hz) 2138.67 MHz vetted within US AWS-1 cellular downlink band."
+    ]
+  },
+  "summary_metrics": {
+    "experiments_completed": 26,
+    "adversarial_checks_passed": "14/14",
+    "new_independent_tess_stars_mined": 540,
+    "real_exoplanet_atmospheres_retrieved": 24,
+    "public_nasa_spectra_inventoried": 1898,
+    "catalog_super_iron_discrepancies_flagged": 33,
+    "fine_res_radio_scans_2_79hz": 8
+  }
+}

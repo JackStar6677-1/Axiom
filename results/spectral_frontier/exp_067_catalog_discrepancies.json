@@ -1,0 +1,550 @@
+{
+  "experiment": "EXP-067",
+  "title": "Permanent Systematic Mass-Radius Physical Discrepancy Miner (Full NASA Exoplanet Archive vs Zeng+2019 Pure-Iron EOS)",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "novelty_level": "N2_CATALOG_INCONSISTENCY_AUDIT",
+  "n_small_measured_planets_audited_R_le_3RE": 562,
+  "n_super_iron_discrepancies_flagged": 33,
+  "n_with_mixed_mass_radius_papers": 22,
+  "class_breakdown": {
+    "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON": 16,
+    "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE": 7,
+    "CLASS_C_BORDERLINE_SUPER_MERCURY_OR_MARGINAL_IRON_EXCESS": 10
+  },
+  "named_extreme_planets_audit": [
+    {
+      "pl_name": "Kepler-450 d",
+      "hostname": "Kepler-450",
+      "pl_bmasse": 17.6,
+      "pl_rade": 0.837,
+      "rho_nominal_gcc": 165.502,
+      "rho_mc_med_gcc": 167.3862,
+      "rho_mc_ci68_gcc": [
+        97.2949,
+        263.8856
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 11.869,
+      "excess_over_pure_iron_ratio": 13.94,
+      "prob_exceeds_pure_iron": 0.9977,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=YOFFE_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021ApJ...908..114Y/abstract target=ref>Yof",
+      "rad_ref": "<a refstr=VAN_EYLEN___ALBRECHT_2015 href=https://ui.adsabs.harvard.edu/abs/2015ApJ...808..126V/abstract target",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "K2-184 b",
+      "hostname": "K2-184",
+      "pl_bmasse": 10.9,
+      "pl_rade": 1.216,
+      "rho_nominal_gcc": 33.427,
+      "rho_mc_med_gcc": 33.2761,
+      "rho_mc_ci68_gcc": [
+        18.9326,
+        48.2256
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 17.653,
+      "excess_over_pure_iron_ratio": 1.89,
+      "prob_exceeds_pure_iron": 0.8612,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=HOBSON_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...711A.198H/abstract target=ref>Hob",
+      "rad_ref": "<a refstr=HOBSON_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...711A.198H/abstract target=ref>Hob",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-122 f",
+      "hostname": "Kepler-122",
+      "pl_bmasse": 36.0,
+      "pl_rade": 1.75,
+      "rho_nominal_gcc": 37.039,
+      "rho_mc_med_gcc": 30.3861,
+      "rho_mc_ci68_gcc": [
+        12.0797,
+        58.3302
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 28.748,
+      "excess_over_pure_iron_ratio": 1.29,
+      "prob_exceeds_pure_iron": 0.5218,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "discrepancy_class": "CLASS_C_BORDERLINE_SUPER_MERCURY_OR_MARGINAL_IRON_EXCESS"
+    }
+  ],
+  "top_25_catalog_discrepancies": [
+    {
+      "pl_name": "KOI-2513.01",
+      "hostname": "KOI-2513",
+      "pl_bmasse": 7310.053,
+      "pl_rade": 2.802,
+      "rho_nominal_gcc": 1831.761,
+      "rho_mc_med_gcc": 1706.3889,
+      "rho_mc_ci68_gcc": [
+        2.4669,
+        3565.7725
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 20.046,
+      "excess_over_pure_iron_ratio": 91.38,
+      "prob_exceeds_pure_iron": 0.6737,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=CA_NTILDE_AS_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265...50C/abstract target=",
+      "rad_ref": "<a refstr=CA_NTILDE_AS_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265...50C/abstract target=",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-415 b",
+      "hostname": "Kepler-415",
+      "pl_bmasse": 119.9,
+      "pl_rade": 1.21,
+      "rho_nominal_gcc": 373.19,
+      "rho_mc_med_gcc": 391.6773,
+      "rho_mc_ci68_gcc": [
+        162.1542,
+        708.3561
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 17.554,
+      "excess_over_pure_iron_ratio": 21.26,
+      "prob_exceeds_pure_iron": 0.9882,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-450 d",
+      "hostname": "Kepler-450",
+      "pl_bmasse": 17.6,
+      "pl_rade": 0.837,
+      "rho_nominal_gcc": 165.502,
+      "rho_mc_med_gcc": 167.3862,
+      "rho_mc_ci68_gcc": [
+        97.2949,
+        263.8856
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 11.869,
+      "excess_over_pure_iron_ratio": 13.94,
+      "prob_exceeds_pure_iron": 0.9977,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=YOFFE_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021ApJ...908..114Y/abstract target=ref>Yof",
+      "rad_ref": "<a refstr=VAN_EYLEN___ALBRECHT_2015 href=https://ui.adsabs.harvard.edu/abs/2015ApJ...808..126V/abstract target",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-203 c",
+      "hostname": "Kepler-203",
+      "pl_bmasse": 749.9,
+      "pl_rade": 2.47,
+      "rho_nominal_gcc": 274.397,
+      "rho_mc_med_gcc": 270.5945,
+      "rho_mc_ci68_gcc": [
+        121.5332,
+        570.2533
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 29.273,
+      "excess_over_pure_iron_ratio": 9.37,
+      "prob_exceeds_pure_iron": 0.9858,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-327 c",
+      "hostname": "Kepler-327",
+      "pl_bmasse": 20.3,
+      "pl_rade": 1.03,
+      "rho_nominal_gcc": 102.436,
+      "rho_mc_med_gcc": 124.4653,
+      "rho_mc_ci68_gcc": [
+        45.5402,
+        246.9248
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 14.714,
+      "excess_over_pure_iron_ratio": 6.96,
+      "prob_exceeds_pure_iron": 0.9548,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-272 b",
+      "hostname": "Kepler-272",
+      "pl_bmasse": 78.0,
+      "pl_rade": 1.43,
+      "rho_nominal_gcc": 147.08,
+      "rho_mc_med_gcc": 150.3754,
+      "rho_mc_ci68_gcc": [
+        31.7888,
+        1138.5227
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 21.452,
+      "excess_over_pure_iron_ratio": 6.86,
+      "prob_exceeds_pure_iron": 0.8934,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-131 c",
+      "hostname": "Kepler-131",
+      "pl_bmasse": 8.25,
+      "pl_rade": 0.84,
+      "rho_nominal_gcc": 76.751,
+      "rho_mc_med_gcc": 80.7117,
+      "rho_mc_ci68_gcc": [
+        34.4152,
+        138.2213
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 11.912,
+      "excess_over_pure_iron_ratio": 6.44,
+      "prob_exceeds_pure_iron": 0.9557,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=MARCY_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJS..210...20M/abstract target=ref> Ma",
+      "rad_ref": "<a refstr=MARCY_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJS..210...20M/abstract target=ref> Ma",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-281 b",
+      "hostname": "Kepler-281",
+      "pl_bmasse": 324.0,
+      "pl_rade": 2.82,
+      "rho_nominal_gcc": 79.664,
+      "rho_mc_med_gcc": 80.4528,
+      "rho_mc_ci68_gcc": [
+        28.394,
+        337.6258
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 19.67,
+      "excess_over_pure_iron_ratio": 4.05,
+      "prob_exceeds_pure_iron": 0.9205,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=OFIR_ET_AL__2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....169...90O/abstract target=ref>Ofir",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-333 b",
+      "hostname": "Kepler-333",
+      "pl_bmasse": 28.2,
+      "pl_rade": 1.32,
+      "rho_nominal_gcc": 67.607,
+      "rho_mc_med_gcc": 76.3084,
+      "rho_mc_ci68_gcc": [
+        28.8737,
+        153.0455
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 19.428,
+      "excess_over_pure_iron_ratio": 3.48,
+      "prob_exceeds_pure_iron": 0.9003,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-272 c",
+      "hostname": "Kepler-272",
+      "pl_bmasse": 97.8,
+      "pl_rade": 1.79,
+      "rho_nominal_gcc": 94.026,
+      "rho_mc_med_gcc": 89.0052,
+      "rho_mc_ci68_gcc": [
+        23.2778,
+        604.0159
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 29.889,
+      "excess_over_pure_iron_ratio": 3.15,
+      "prob_exceeds_pure_iron": 0.7847,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-326 b",
+      "hostname": "Kepler-326",
+      "pl_bmasse": 44.6,
+      "pl_rade": 1.52,
+      "rho_nominal_gcc": 70.028,
+      "rho_mc_med_gcc": 78.0379,
+      "rho_mc_ci68_gcc": [
+        31.073,
+        154.3013
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 23.253,
+      "excess_over_pure_iron_ratio": 3.01,
+      "prob_exceeds_pure_iron": 0.8871,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-339 d",
+      "hostname": "Kepler-339",
+      "pl_bmasse": 14.7,
+      "pl_rade": 1.17,
+      "rho_nominal_gcc": 50.609,
+      "rho_mc_med_gcc": 50.8519,
+      "rho_mc_ci68_gcc": [
+        12.8713,
+        285.5068
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 16.902,
+      "excess_over_pure_iron_ratio": 2.99,
+      "prob_exceeds_pure_iron": 0.7887,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-203 d",
+      "hostname": "Kepler-203",
+      "pl_bmasse": 33.9,
+      "pl_rade": 1.44,
+      "rho_nominal_gcc": 62.601,
+      "rho_mc_med_gcc": 126.7767,
+      "rho_mc_ci68_gcc": [
+        24.6108,
+        470.97
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 21.645,
+      "excess_over_pure_iron_ratio": 2.89,
+      "prob_exceeds_pure_iron": 0.8652,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-363 c",
+      "hostname": "Kepler-363",
+      "pl_bmasse": 66.4,
+      "pl_rade": 1.69,
+      "rho_nominal_gcc": 75.853,
+      "rho_mc_med_gcc": 85.9356,
+      "rho_mc_ci68_gcc": [
+        31.0714,
+        190.1685
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 27.157,
+      "excess_over_pure_iron_ratio": 2.79,
+      "prob_exceeds_pure_iron": 0.8658,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-211 c",
+      "hostname": "Kepler-211",
+      "pl_bmasse": 18.3,
+      "pl_rade": 1.29,
+      "rho_nominal_gcc": 47.006,
+      "rho_mc_med_gcc": 56.6193,
+      "rho_mc_ci68_gcc": [
+        20.6024,
+        109.3902
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 18.904,
+      "excess_over_pure_iron_ratio": 2.49,
+      "prob_exceeds_pure_iron": 0.8552,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "HD 224018 b",
+      "hostname": "HD 224018",
+      "pl_bmasse": 4.1,
+      "pl_rade": 0.91,
+      "rho_nominal_gcc": 30.0,
+      "rho_mc_med_gcc": 25.8128,
+      "rho_mc_ci68_gcc": [
+        5.4247,
+        188.4056
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 12.927,
+      "excess_over_pure_iron_ratio": 2.32,
+      "prob_exceeds_pure_iron": 0.6526,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=DAMASSO_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025A&A...702A.118D/abstract target=ref>Da",
+      "rad_ref": "<a refstr=DAMASSO_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025A&A...702A.118D/abstract target=ref>Da",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-349 b",
+      "hostname": "Kepler-349",
+      "pl_bmasse": 94.5,
+      "pl_rade": 1.9,
+      "rho_nominal_gcc": 75.969,
+      "rho_mc_med_gcc": 74.4251,
+      "rho_mc_ci68_gcc": [
+        22.1741,
+        318.0826
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 33.448,
+      "excess_over_pure_iron_ratio": 2.27,
+      "prob_exceeds_pure_iron": 0.7481,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-406 c",
+      "hostname": "Kepler-406",
+      "pl_bmasse": 2.71,
+      "pl_rade": 0.85,
+      "rho_nominal_gcc": 24.332,
+      "rho_mc_med_gcc": 25.7433,
+      "rho_mc_ci68_gcc": [
+        11.3877,
+        40.5895
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 12.056,
+      "excess_over_pure_iron_ratio": 2.02,
+      "prob_exceeds_pure_iron": 0.8257,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=MARCY_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJS..210...20M/abstract target=ref> Ma",
+      "rad_ref": "<a refstr=MARCY_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJS..210...20M/abstract target=ref> Ma",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-1972 b",
+      "hostname": "Kepler-1972",
+      "pl_bmasse": 2.02,
+      "pl_rade": 0.802,
+      "rho_nominal_gcc": 21.592,
+      "rho_mc_med_gcc": 21.2259,
+      "rho_mc_ci68_gcc": [
+        14.4379,
+        28.2754
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 11.367,
+      "excess_over_pure_iron_ratio": 1.9,
+      "prob_exceeds_pure_iron": 0.9272,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=LELEU_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...661A.141L/abstract target=ref>Lele",
+      "rad_ref": "<a refstr=LELEU_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...661A.141L/abstract target=ref>Lele",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "K2-184 b",
+      "hostname": "K2-184",
+      "pl_bmasse": 10.9,
+      "pl_rade": 1.216,
+      "rho_nominal_gcc": 33.427,
+      "rho_mc_med_gcc": 33.2761,
+      "rho_mc_ci68_gcc": [
+        18.9326,
+        48.2256
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 17.653,
+      "excess_over_pure_iron_ratio": 1.89,
+      "prob_exceeds_pure_iron": 0.8612,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=HOBSON_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...711A.198H/abstract target=ref>Hob",
+      "rad_ref": "<a refstr=HOBSON_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...711A.198H/abstract target=ref>Hob",
+      "discrepancy_class": "CLASS_B_SAME_PAPER_SUPER_IRON_MASS_OVERESTIMATE"
+    },
+    {
+      "pl_name": "Kepler-326 c",
+      "hostname": "Kepler-326",
+      "pl_bmasse": 17.4,
+      "pl_rade": 1.4,
+      "rho_nominal_gcc": 34.965,
+      "rho_mc_med_gcc": 37.3277,
+      "rho_mc_ci68_gcc": [
+        16.3259,
+        66.6295
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 20.882,
+      "excess_over_pure_iron_ratio": 1.67,
+      "prob_exceeds_pure_iron": 0.7728,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-339 c",
+      "hostname": "Kepler-339",
+      "pl_bmasse": 7.3,
+      "pl_rade": 1.15,
+      "rho_nominal_gcc": 26.466,
+      "rho_mc_med_gcc": 27.9619,
+      "rho_mc_ci68_gcc": [
+        6.8007,
+        153.156
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 16.581,
+      "excess_over_pure_iron_ratio": 1.6,
+      "prob_exceeds_pure_iron": 0.6356,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-317 b",
+      "hostname": "Kepler-317",
+      "pl_bmasse": 109.8,
+      "pl_rade": 2.09,
+      "rho_nominal_gcc": 66.318,
+      "rho_mc_med_gcc": 69.5392,
+      "rho_mc_ci68_gcc": [
+        16.6509,
+        404.1182
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 41.875,
+      "excess_over_pure_iron_ratio": 1.58,
+      "prob_exceeds_pure_iron": 0.6335,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_A_CROSS_PAPER_STITCHING_PLUS_UNPHYSICAL_SUPER_IRON"
+    },
+    {
+      "pl_name": "Kepler-226 b",
+      "hostname": "Kepler-226",
+      "pl_bmasse": 24.0,
+      "pl_rade": 1.55,
+      "rho_nominal_gcc": 35.537,
+      "rho_mc_med_gcc": 33.9604,
+      "rho_mc_ci68_gcc": [
+        10.7462,
+        150.9984
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 23.889,
+      "excess_over_pure_iron_ratio": 1.49,
+      "prob_exceeds_pure_iron": 0.6128,
+      "mixed_mass_and_radius_papers": true,
+      "mass_ref": "<a refstr=HADDEN_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...787...80H/abstract target=ref> H",
+      "rad_ref": "<a refstr=ROWE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...784...45R/abstract target=ref> Row",
+      "discrepancy_class": "CLASS_C_BORDERLINE_SUPER_MERCURY_OR_MARGINAL_IRON_EXCESS"
+    },
+    {
+      "pl_name": "Kepler-1972 c",
+      "hostname": "Kepler-1972",
+      "pl_bmasse": 2.11,
+      "pl_rade": 0.868,
+      "rho_nominal_gcc": 17.791,
+      "rho_mc_med_gcc": 17.4888,
+      "rho_mc_ci68_gcc": [
+        11.7808,
+        23.5554
+      ],
+      "zeng2019_100pct_iron_max_rho_gcc": 12.316,
+      "excess_over_pure_iron_ratio": 1.44,
+      "prob_exceeds_pure_iron": 0.8135,
+      "mixed_mass_and_radius_papers": false,
+      "mass_ref": "<a refstr=LELEU_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...661A.141L/abstract target=ref>Lele",
+      "rad_ref": "<a refstr=LELEU_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...661A.141L/abstract target=ref>Lele",
+      "discrepancy_class": "CLASS_C_BORDERLINE_SUPER_MERCURY_OR_MARGINAL_IRON_EXCESS"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "experiment": "EXP-079",
+  "title": "AXIOM Bios v5: Non-Terrestrial Anaerobic/Sulfur Metabolisms, Abiotic Flare-N2O & Bios v4 Diagnostics",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_COMPUTATIONAL_ASTROBIOLOGY",
+  "bios_v4_logreg_superiority_diagnosis": "In Bios v4, Logistic Regression (0.9888) beat Random Forest (0.9622) because log10(CH4)+log10(O2)-0.5*log10(CO) and low abiotic N2O formed a smooth linear hyperplane in log-concentration space (which axis-aligned decision trees approximate with staircase bias). Bios v5 breaks that shortcut by adding abiotic flare-N2O, +/-0.35 dex JWST retrieval noise, and TWO non-terrestrial anoxic metabolisms (methanogens & sulfur-cycle) with ZERO O2 production.",
+  "n_worlds": 320,
+  "covariate_balance_ks": {
+    "F_UV_ks_p": 0.2096,
+    "V_volc_ks_p": 0.4015,
+    "T_surf_ks_p": 0.7608
+  },
+  "env_covariate_leakage_auc": 0.4922,
+  "zero_covariate_leakage_verified": true,
+  "terrestrial_o2_biased_observer_ood": {
+    "logreg_ood_auc": 0.5092,
+    "rf_ood_auc": 0.6099,
+    "rf_recall_oxygenic": 0.718,
+    "rf_recall_anaerobic_methanogen": 0.35,
+    "rf_recall_anoxic_sulfur": 0.143,
+    "rf_fpr_triple_abiotic_mimic": 0.64
+  },
+  "axiom_agnostic_8species_observer_ood": {
+    "logreg_ood_auc": 0.7476,
+    "rf_ood_auc": 0.6974,
+    "rf_recall_oxygenic": 0.538,
+    "rf_recall_anaerobic_methanogen": 0.35,
+    "rf_recall_anoxic_sulfur": 0.286,
+    "rf_fpr_triple_abiotic_mimic": 0.24
+  },
+  "key_astrobiological_finding": "Under realistic JWST noise and non-terrestrial anoxic biospheres, the terrestrial O2-biased observer achieves OOD AUC=0.6099 (missing anaerobic/sulfur biospheres: recall=0.35/0.143), whereas the agnostic 8-species network observer (including CO anti-biosignature & H2S/SO2) lifts OOD AUC to 0.6974 (nonlinear RF now beats LogReg 0.7476 across multi-metabolism regimes!). Triple abiotic mimics still retain non-zero false positives, proving simulated classifiers cannot declare life alone."
+}

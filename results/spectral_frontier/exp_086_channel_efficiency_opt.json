@@ -1,0 +1,121 @@
+{
+  "experiment": "EXP-086",
+  "title": "NEXUS Channel & Resonance Energy-Efficiency Optimization (Pareto Frontier at Weak Coupling eps=0.08)",
+  "evidence_origin": "PHYSICAL_SIMULATION",
+  "tier": "TIER_2_COMPUTATIONAL_PHYSICS",
+  "n_configs_evaluated": 15,
+  "most_efficient_config": {
+    "omega": 0.75,
+    "gamma": 0.12,
+    "rx_signal_energy": 0.021753,
+    "tx_injected_work": 0.76969,
+    "transfer_efficiency_rx_over_tx": 0.028262
+  },
+  "grid": [
+    {
+      "omega": 0.75,
+      "gamma": 0.12,
+      "rx_signal_energy": 0.021753,
+      "tx_injected_work": 0.76969,
+      "transfer_efficiency_rx_over_tx": 0.028262
+    },
+    {
+      "omega": 0.95,
+      "gamma": 0.12,
+      "rx_signal_energy": 0.023413,
+      "tx_injected_work": 0.84951,
+      "transfer_efficiency_rx_over_tx": 0.027561
+    },
+    {
+      "omega": 1.05,
+      "gamma": 0.12,
+      "rx_signal_energy": 0.022447,
+      "tx_injected_work": 0.83212,
+      "transfer_efficiency_rx_over_tx": 0.026976
+    },
+    {
+      "omega": 1.15,
+      "gamma": 0.12,
+      "rx_signal_energy": 0.020493,
+      "tx_injected_work": 0.78474,
+      "transfer_efficiency_rx_over_tx": 0.026114
+    },
+    {
+      "omega": 0.75,
+      "gamma": 0.22,
+      "rx_signal_energy": 0.018157,
+      "tx_injected_work": 0.73839,
+      "transfer_efficiency_rx_over_tx": 0.024589
+    },
+    {
+      "omega": 0.95,
+      "gamma": 0.22,
+      "rx_signal_energy": 0.019533,
+      "tx_injected_work": 0.81565,
+      "transfer_efficiency_rx_over_tx": 0.023947
+    },
+    {
+      "omega": 1.05,
+      "gamma": 0.22,
+      "rx_signal_energy": 0.018721,
+      "tx_injected_work": 0.79882,
+      "transfer_efficiency_rx_over_tx": 0.023436
+    },
+    {
+      "omega": 1.15,
+      "gamma": 0.22,
+      "rx_signal_energy": 0.017085,
+      "tx_injected_work": 0.7541,
+      "transfer_efficiency_rx_over_tx": 0.022657
+    },
+    {
+      "omega": 1.35,
+      "gamma": 0.12,
+      "rx_signal_energy": 0.014817,
+      "tx_injected_work": 0.66174,
+      "transfer_efficiency_rx_over_tx": 0.022392
+    },
+    {
+      "omega": 0.75,
+      "gamma": 0.35,
+      "rx_signal_energy": 0.014569,
+      "tx_injected_work": 0.70085,
+      "transfer_efficiency_rx_over_tx": 0.020788
+    },
+    {
+      "omega": 0.95,
+      "gamma": 0.35,
+      "rx_signal_energy": 0.015667,
+      "tx_injected_work": 0.77492,
+      "transfer_efficiency_rx_over_tx": 0.020218
+    },
+    {
+      "omega": 1.05,
+      "gamma": 0.35,
+      "rx_signal_energy": 0.015012,
+      "tx_injected_work": 0.75878,
+      "transfer_efficiency_rx_over_tx": 0.019785
+    },
+    {
+      "omega": 1.35,
+      "gamma": 0.22,
+      "rx_signal_energy": 0.012342,
+      "tx_injected_work": 0.63689,
+      "transfer_efficiency_rx_over_tx": 0.019379
+    },
+    {
+      "omega": 1.15,
+      "gamma": 0.35,
+      "rx_signal_energy": 0.013695,
+      "tx_injected_work": 0.71714,
+      "transfer_efficiency_rx_over_tx": 0.019097
+    },
+    {
+      "omega": 1.35,
+      "gamma": 0.35,
+      "rx_signal_energy": 0.00988,
+      "tx_injected_work": 0.60673,
+      "transfer_efficiency_rx_over_tx": 0.016285
+    }
+  ]
+}

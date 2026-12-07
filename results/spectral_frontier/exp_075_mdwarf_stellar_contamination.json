@@ -1,0 +1,41 @@
+{
+  "experiment": "EXP-075",
+  "title": "M-Dwarf Stellar Contamination (TLSE) Audit Across Cool-Host Exoplanets",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "n_mdwarf_planets_audited": 4,
+  "mdwarf_tlse_audit": [
+    {
+      "planet": "K2-18 b",
+      "star_teff_k": 3457.0,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "delta_ln_z_atmos_vs_tlse": 0.631,
+      "tlse_inferred_f_spot": 0.2413,
+      "stellar_contamination_competitive": true
+    },
+    {
+      "planet": "GJ 1214 b",
+      "star_teff_k": 3101.0,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "delta_ln_z_atmos_vs_tlse": 4.452,
+      "tlse_inferred_f_spot": 0.0481,
+      "stellar_contamination_competitive": true
+    },
+    {
+      "planet": "GJ 436 b",
+      "star_teff_k": 3586.1,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "delta_ln_z_atmos_vs_tlse": -14.483,
+      "tlse_inferred_f_spot": 0.1764,
+      "stellar_contamination_competitive": false
+    },
+    {
+      "planet": "GJ 3470 b",
+      "star_teff_k": 3600.0,
+      "best_model": "M0_FLAT_CLOUD_OR_AIRLESS",
+      "delta_ln_z_atmos_vs_tlse": -8.935,
+      "tlse_inferred_f_spot": 0.1592,
+      "stellar_contamination_competitive": false
+    }
+  ],
+  "scientific_conclusion": "Around cool M-dwarfs (Teff < 3700 K), unocculted starspots carrying TiO and photospheric H2O bands produce transmission slopes and 1.4/1.9 um features that compete directly with planetary atmospheres (explicitly testable via M1 vs M2 vs M3 Bayesian evidence)."
+}

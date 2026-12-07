@@ -179,3 +179,101 @@ def check_periodogram_boundary_pin(
     if span <= 0:
         return True
     return (best_freq - min_freq) / span < rel_margin or (max_freq - best_freq) / span < rel_margin
+
+
+def check_doppler_resolvability(
+    df_hz: float,
+    duration_s: float,
+    min_drift_hz_s: float,
+    max_drift_hz_s: float,
+    measured_drift_hz_s: float,
+    n_drift_steps: int = 81,
+) -> dict[str, Any]:
+    """Audit whether a de-drift measurement is physically resolvable by the instrument's (df_hz, duration_s).
+
+    Prevents claiming physical Doppler drifts when `|drift| * duration_s < df_hz` (sub-channel ties
+    where every trial drift traverses 0 channels and argmax defaults to `min_drift_hz_s`).
+    """
+    df = abs(float(df_hz))
+    dur = max(float(duration_s), 1e-9)
+    max_abs_grid = max(abs(float(min_drift_hz_s)), abs(float(max_drift_hz_s)))
+    drift_res_hz_s = df / dur  # minimum resolvable drift rate (1 channel over full observation)
+    max_grid_shift_hz = max_abs_grid * dur
+    max_grid_channels = max_grid_shift_hz / max(df, 1e-12)
+    meas_shift_hz = abs(float(measured_drift_hz_s)) * dur
+    meas_channels = meas_shift_hz / max(df, 1e-12)
+    step_hz_s = (max_drift_hz_s - min_drift_hz_s) / max(n_drift_steps - 1, 1)
+    boundary_pinned = (
+        abs(measured_drift_hz_s - min_drift_hz_s) <= 0.51 * step_hz_s
+        or abs(measured_drift_hz_s - max_drift_hz_s) <= 0.51 * step_hz_s
+    )
+    # Count how many grid trials fall inside +/-0.5 channels of the measured trajectory (numerical tie band)
+    n_equivalent_trials = max(1, int(round((drift_res_hz_s / max(step_hz_s, 1e-12)))))
+
+    if max_grid_channels < 2.0:
+        status = "DOPPLER_UNRESOLVED"
+        resolvable = False
+        reason = (
+            f"Maximum grid sweep ({max_grid_shift_hz:.1f} Hz = {max_grid_channels:.3f} channels) is < 2 channels "
+            f"(df={df:.2f} Hz, T={dur:.2f} s); all drift trials are numerically degenerate."
+        )
+    elif meas_channels < 1.0 and abs(measured_drift_hz_s) > 0.0:
+        status = "DOPPLER_UNRESOLVED"
+        resolvable = False
+        reason = (
+            f"Measured drift shift ({meas_shift_hz:.2f} Hz = {meas_channels:.3f} ch) is sub-channel "
+            f"(drift resolution = +/-{drift_res_hz_s:.4f} Hz/s)."
+        )
+    elif boundary_pinned:
+        status = "DOPPLER_BOUNDARY_PINNED"
+        resolvable = False
+        reason = (
+            f"Measured drift {measured_drift_hz_s:+.4f} Hz/s sits pinned at search boundary "
+            f"[{min_drift_hz_s:+.2f}, {max_drift_hz_s:+.2f}] Hz/s."
+        )
+    else:
+        status = "DOPPLER_RESOLVED"
+        resolvable = True
+        reason = (
+            f"Physically resolved: {meas_channels:.2f} channels traversed over {dur:.1f} s "
+            f"(drift resolution = +/-{drift_res_hz_s:.4f} Hz/s)."
+        )
+
+    return {
+        "status": status,
+        "physically_resolvable": resolvable,
+        "df_hz": round(df, 4),
+        "duration_s": round(dur, 4),
+        "drift_resolution_hz_s": round(drift_res_hz_s, 6),
+        "drift_uncertainty_hz_s": round(0.5 * drift_res_hz_s, 6),
+        "max_grid_channels_crossed": round(max_grid_channels, 4),
+        "measured_channels_crossed": round(meas_channels, 4),
+        "boundary_pinned": bool(boundary_pinned),
+        "estimated_degenerate_grid_trials": min(n_drift_steps, n_equivalent_trials),
+        "reason": reason,
+    }
+
+
+def validate_observational_coordinates(ra_deg: float | None, dec_deg: float | None) -> tuple[float | None, float | None]:
+    """Never substitute (0.0, 0.0) for missing astronomical coordinates; return (None, None) if invalid."""
+    if ra_deg is None or dec_deg is None:
+        return None, None
+    ra, dec = float(ra_deg), float(dec_deg)
+    if not (math.isfinite(ra) and math.isfinite(dec)):
+        return None, None
+    if abs(ra) < 1e-9 and abs(dec) < 1e-9:
+        return None, None
+    if not (0.0 <= ra <= 360.0 and -90.0 <= dec <= 90.0):
+        raise ContractViolationError(f"Invalid ICRS coordinates: RA={ra}, Dec={dec}")
+    return ra, dec
+
+
+def clopper_pearson_ci95(k: int, n: int) -> tuple[float, float]:
+    """Exact two-sided 95% Clopper-Pearson binomial confidence interval (never claims 0.00% true FPR from small n)."""
+    from scipy.stats import beta as beta_dist
+
+    if n <= 0:
+        return (0.0, 1.0)
+    lo = 0.0 if k <= 0 else float(beta_dist.ppf(0.025, k, n - k + 1))
+    hi = 1.0 if k >= n else float(beta_dist.ppf(0.975, k + 1, n - k))
+    return (round(lo, 5), round(hi, 5))

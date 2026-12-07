@@ -1,0 +1,1034 @@
+{
+  "experiment": "EXP-071",
+  "title": "Complete Public Inventory of NASA Exoplanet Archive Atmospheric Spectra",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "novelty_level": "N0_ARCHIVE_INVENTORY",
+  "total_public_spectra_records": 1898,
+  "n_distinct_planets_with_spectra": 293,
+  "n_jwst_spectra_records": 413,
+  "n_hst_spectra_records": 333,
+  "by_spec_type": {
+    "Transmission": 1009,
+    "Eclipse": 802,
+    "Direct Imaging": 87
+  },
+  "top_facilities": {
+    "Spitzer Space Telescope satellite": 750,
+    "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission": 404,
+    "Hubble Space Telescope satellite": 333,
+    "The Kepler Mission": 45,
+    "Gran Telescopio CANARIAS 10.4m telescope": 31,
+    "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory": 23,
+    "Transiting Exoplanet Survey Satellite": 17,
+    "Multiple Observatories": 14,
+    "Magellan I Walter Baade Telescope": 14,
+    "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory": 13,
+    "Isaac Newton Group (ING) 4.2m William Herschel Telescope (WHT) at Observatorio del Roque de los Muchachos": 12,
+    "3.58m Canada-France-Hawaii Telescope (CFHT) at Mauna Kea Observatory": 10
+  },
+  "top_instruments": {
+    "Infrared Array Camera (IRAC)": 743,
+    "Wide Field Camera 3": 251,
+    "Near Infrared Spectrograph (NIRSpec) - G395H": 93,
+    "Near Infrared Spectrograph (NIRSpec)": 77,
+    "Space Telescope Imaging Spectrograph": 65,
+    "Near Infrared Camera (NIRCam)": 63,
+    "Near Infrared Imager and Slitless Spectrograph (NIRISS)": 53,
+    "Mid-Infrared Instrument (MIRI)": 53,
+    "Kepler CCD Array": 43,
+    "OSIRIS": 32,
+    "Mid-Infrared Instrument (MIRI) - LRS": 29,
+    "Near Infrared Spectrograph (NIRSpec) - PRISM": 28,
+    "FORS2": 21,
+    "TESS CCD Array": 17,
+    "GROND": 15
+  },
+  "priority_targets_availability": {
+    "WASP-39 b": {
+      "pl_name": "WASP-39 b",
+      "n_spectra": 31,
+      "n_transmission": 28,
+      "n_jwst": 17,
+      "total_datapoints": 2154,
+      "wav_span_um": [
+        0.33,
+        11.875
+      ],
+      "coverage_score": 133.09,
+      "facilities": [
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Observatorio Astronomico Nacional's 0.84m Telescope",
+        "Observatorio Astronomico Nacional's 2.1m Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    "WASP-96 b": {
+      "pl_name": "WASP-96 b",
+      "n_spectra": 13,
+      "n_transmission": 10,
+      "n_jwst": 2,
+      "total_datapoints": 3114,
+      "wav_span_um": [
+        0.376,
+        4.5
+      ],
+      "coverage_score": 31.25,
+      "facilities": [
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "Hubble Space Telescope satellite",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "Transiting Exoplanet Survey Satellite"
+      ]
+    },
+    "HD 209458 b": {
+      "pl_name": "HD 209458 b",
+      "n_spectra": 49,
+      "n_transmission": 12,
+      "n_jwst": 2,
+      "total_datapoints": 478,
+      "wav_span_um": [
+        0.121,
+        24.0
+      ],
+      "coverage_score": 73.76,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    "HD 189733 b": {
+      "pl_name": "HD 189733 b",
+      "n_spectra": 68,
+      "n_transmission": 37,
+      "n_jwst": 5,
+      "total_datapoints": 695,
+      "wav_span_um": [
+        0.212,
+        24.0
+      ],
+      "coverage_score": 123.08,
+      "facilities": [
+        "ESA XMM-Newton X-Ray Multi-Mirror Mission Satellite",
+        "European Southern Observatory&apos;s 3.6 meter Telescope",
+        "European Southern Observatory's 3.6 meter Telescope",
+        "Hubble Space Telescope satellite",
+        "Max Planck Institute for Astronomy and Institute of Astrophysics of Andalusia (CSIC) 3.5m Telescope at Calar Alto Observatory",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "Stratospheric Observatory For Infrared Astronomy"
+      ]
+    },
+    "WASP-43 b": {
+      "pl_name": "WASP-43 b",
+      "n_spectra": 40,
+      "n_transmission": 14,
+      "n_jwst": 9,
+      "total_datapoints": 307,
+      "wav_span_um": [
+        0.477,
+        11.75
+      ],
+      "coverage_score": 79.55,
+      "facilities": [
+        "3.58m Canada-France-Hawaii Telescope (CFHT) at Mauna Kea Observatory",
+        "Australian National University (ANU) 3.9m Anglo-Australian Telescope (AAT) at Siding Spring Observatory (SSO)",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Yepun at Paranal Observatory",
+        "European Southern Observatory (ESO)/Max Planck Gesellschaft (MPG) 2.2m Telescope at La Silla Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "LCOGT 1m telescope at Cerro Tololo Inter-American Observatory",
+        "Magellan I Walter Baade Telescope",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Observatorio Astronomico Nacional's 0.84m Telescope",
+        "Observatorio Astronomico Nacional's Harold Johnson Telescope",
+        "Observatorio del Teide's 0.8 meter Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    "K2-18 b": {
+      "pl_name": "K2-18 b",
+      "n_spectra": 8,
+      "n_transmission": 8,
+      "n_jwst": 4,
+      "total_datapoints": 4506,
+      "wav_span_um": [
+        0.66,
+        11.791
+      ],
+      "coverage_score": 50.26,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "The Kepler Mission"
+      ]
+    },
+    "LHS 1140 b": {
+      "pl_name": "LHS 1140 b",
+      "n_spectra": 5,
+      "n_transmission": 5,
+      "n_jwst": 3,
+      "total_datapoints": 244,
+      "wav_span_um": [
+        0.653,
+        5.15
+      ],
+      "coverage_score": 28.49,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Transiting Exoplanet Survey Satellite"
+      ]
+    },
+    "TOI-270 d": {
+      "pl_name": "TOI-270 d",
+      "n_spectra": 10,
+      "n_transmission": 10,
+      "n_jwst": 8,
+      "total_datapoints": 15846,
+      "wav_span_um": [
+        0.851,
+        5.174
+      ],
+      "coverage_score": 55.65,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "GJ 1214 b": {
+      "pl_name": "GJ 1214 b",
+      "n_spectra": 27,
+      "n_transmission": 26,
+      "n_jwst": 5,
+      "total_datapoints": 370,
+      "wav_span_um": [
+        0.454,
+        11.75
+      ],
+      "coverage_score": 81.59,
+      "facilities": [
+        "Canada-France-Hawaii Telescope",
+        "Carnegie Institution for Science (CIS) 6.5m Landon Clay Telescope at Las Campanas Observatory (LCO)",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "Infrared Survey Facility",
+        "Isaac Newton Group (ING) 4.2m William Herschel Telescope (WHT) at Observatorio del Roque de los Muchachos",
+        "Isaac Newton Group's Isaac Newton Telescope",
+        "Large Binocular Telescope Observatory",
+        "Magellan I Walter Baade Telescope",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Nordic Optical Telescope",
+        "Spitzer Space Telescope satellite",
+        "The Southern Astrophysical Research Telescope"
+      ]
+    },
+    "GJ 436 b": {
+      "pl_name": "GJ 436 b",
+      "n_spectra": 12,
+      "n_transmission": 3,
+      "n_jwst": 6,
+      "total_datapoints": 186,
+      "wav_span_um": [
+        0.553,
+        24.0
+      ],
+      "coverage_score": 75.39,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    "GJ 3470 b": {
+      "pl_name": "GJ 3470 b",
+      "n_spectra": 34,
+      "n_transmission": 33,
+      "n_jwst": 3,
+      "total_datapoints": 402,
+      "wav_span_um": [
+        0.357,
+        4.963
+      ],
+      "coverage_score": 70.71,
+      "facilities": [
+        "Calar Alto observatory's 1.23m Telescope",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "Faulkes Telescope North",
+        "Hubble Space Telescope satellite",
+        "LCOGT 1m telescope at Cerro Tololo Inter-American Observatory",
+        "LCOGT 1m telescope at McDonald Observatory",
+        "LCOGT 1m telescope at South African Astronomical Observatory",
+        "LCOGT 2m telescope at Haleakala Observatory",
+        "LCOGT 2m telescope at Siding Springs Observatory",
+        "Large Binocular Telescope Observatory",
+        "Lick Observatory's 1m Nickel Telescope",
+        "Lowell Observatory's 4.3-m Discovery Channel Telescope",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "National Astronomical Observatory of Japan's Okayama Astrophysical Observatory 0.5m Telescope",
+        "National Astronomical Observatory of Japan's Okayama Astrophysical Observatory 1.88m Telescope",
+        "Spitzer Space Telescope satellite",
+        "Steward Observatory's 1.5 meter Kuiper Telescope",
+        "Thai National Observatory's 2.4m Telescope",
+        "The Swiss Euler 1.2m Telescope",
+        "W. M. Keck Observatory"
+      ]
+    },
+    "TRAPPIST-1 b": {
+      "pl_name": "TRAPPIST-1 b",
+      "n_spectra": 4,
+      "n_transmission": 2,
+      "n_jwst": 3,
+      "total_datapoints": 377,
+      "wav_span_um": [
+        0.803,
+        15.0
+      ],
+      "coverage_score": 43.39,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 c": {
+      "pl_name": "TRAPPIST-1 c",
+      "n_spectra": 5,
+      "n_transmission": 4,
+      "n_jwst": 4,
+      "total_datapoints": 427,
+      "wav_span_um": [
+        0.72,
+        15.0
+      ],
+      "coverage_score": 50.56,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 d": {
+      "pl_name": "TRAPPIST-1 d",
+      "n_spectra": 3,
+      "n_transmission": 3,
+      "n_jwst": 2,
+      "total_datapoints": 60,
+      "wav_span_um": [
+        0.696,
+        4.978
+      ],
+      "coverage_score": 21.06,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 e": {
+      "pl_name": "TRAPPIST-1 e",
+      "n_spectra": 6,
+      "n_transmission": 6,
+      "n_jwst": 4,
+      "total_datapoints": 292,
+      "wav_span_um": [
+        0.629,
+        5.208
+      ],
+      "coverage_score": 34.16,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 f": {
+      "pl_name": "TRAPPIST-1 f",
+      "n_spectra": 7,
+      "n_transmission": 7,
+      "n_jwst": 6,
+      "total_datapoints": 311,
+      "wav_span_um": [
+        0.734,
+        2.796
+      ],
+      "coverage_score": 38.62,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    "TRAPPIST-1 g": {
+      "pl_name": "TRAPPIST-1 g",
+      "n_spectra": 2,
+      "n_transmission": 2,
+      "n_jwst": 0,
+      "total_datapoints": 24,
+      "wav_span_um": [
+        1.137,
+        1.649
+      ],
+      "coverage_score": 4.02,
+      "facilities": [
+        "Hubble Space Telescope satellite"
+      ]
+    },
+    "TRAPPIST-1 h": {
+      "pl_name": "TRAPPIST-1 h",
+      "n_spectra": 1,
+      "n_transmission": 1,
+      "n_jwst": 0,
+      "total_datapoints": 18,
+      "wav_span_um": [
+        1.126,
+        1.624
+      ],
+      "coverage_score": 2.49,
+      "facilities": [
+        "Hubble Space Telescope satellite"
+      ]
+    },
+    "Kepler-51 b": {
+      "pl_name": "Kepler-51 b",
+      "n_spectra": 2,
+      "n_transmission": 2,
+      "n_jwst": 0,
+      "total_datapoints": 40,
+      "wav_span_um": [
+        1.164,
+        1.613
+      ],
+      "coverage_score": 3.9,
+      "facilities": [
+        "Hubble Space Telescope satellite"
+      ]
+    },
+    "Kepler-51 d": {
+      "pl_name": "Kepler-51 d",
+      "n_spectra": 4,
+      "n_transmission": 4,
+      "n_jwst": 1,
+      "total_datapoints": 473,
+      "wav_span_um": [
+        0.602,
+        5.296
+      ],
+      "coverage_score": 19.39,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    }
+  },
+  "top_30_dynamically_ranked_targets": [
+    {
+      "pl_name": "GJ 1132 b",
+      "n_spectra": 28,
+      "n_transmission": 27,
+      "n_jwst": 22,
+      "total_datapoints": 1450,
+      "wav_span_um": [
+        0.475,
+        11.75
+      ],
+      "coverage_score": 151.05,
+      "facilities": [
+        "Carnegie Institution for Science (CIS) 6.5m Landon Clay Telescope at Las Campanas Observatory (LCO)",
+        "Hubble Space Telescope satellite",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "WASP-39 b",
+      "n_spectra": 31,
+      "n_transmission": 28,
+      "n_jwst": 17,
+      "total_datapoints": 2154,
+      "wav_span_um": [
+        0.33,
+        11.875
+      ],
+      "coverage_score": 133.09,
+      "facilities": [
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Observatorio Astronomico Nacional's 0.84m Telescope",
+        "Observatorio Astronomico Nacional's 2.1m Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "HD 189733 b",
+      "n_spectra": 68,
+      "n_transmission": 37,
+      "n_jwst": 5,
+      "total_datapoints": 695,
+      "wav_span_um": [
+        0.212,
+        24.0
+      ],
+      "coverage_score": 123.08,
+      "facilities": [
+        "ESA XMM-Newton X-Ray Multi-Mirror Mission Satellite",
+        "European Southern Observatory&apos;s 3.6 meter Telescope",
+        "European Southern Observatory's 3.6 meter Telescope",
+        "Hubble Space Telescope satellite",
+        "Max Planck Institute for Astronomy and Institute of Astrophysics of Andalusia (CSIC) 3.5m Telescope at Calar Alto Observatory",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "Stratospheric Observatory For Infrared Astronomy"
+      ]
+    },
+    {
+      "pl_name": "WASP-107 b",
+      "n_spectra": 24,
+      "n_transmission": 20,
+      "n_jwst": 14,
+      "total_datapoints": 1605,
+      "wav_span_um": [
+        0.604,
+        13.628
+      ],
+      "coverage_score": 112.05,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "WASP-17 b",
+      "n_spectra": 34,
+      "n_transmission": 26,
+      "n_jwst": 10,
+      "total_datapoints": 3589,
+      "wav_span_um": [
+        0.34,
+        11.875
+      ],
+      "coverage_score": 102.07,
+      "facilities": [
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Kueyen (UT2) at Paranal Observatory",
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "New Technology Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "55 Cnc e",
+      "n_spectra": 23,
+      "n_transmission": 4,
+      "n_jwst": 17,
+      "total_datapoints": 383,
+      "wav_span_um": [
+        0.473,
+        11.454
+      ],
+      "coverage_score": 95.96,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Nordic Optical Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "GJ 1214 b",
+      "n_spectra": 27,
+      "n_transmission": 26,
+      "n_jwst": 5,
+      "total_datapoints": 370,
+      "wav_span_um": [
+        0.454,
+        11.75
+      ],
+      "coverage_score": 81.59,
+      "facilities": [
+        "Canada-France-Hawaii Telescope",
+        "Carnegie Institution for Science (CIS) 6.5m Landon Clay Telescope at Las Campanas Observatory (LCO)",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "Infrared Survey Facility",
+        "Isaac Newton Group (ING) 4.2m William Herschel Telescope (WHT) at Observatorio del Roque de los Muchachos",
+        "Isaac Newton Group's Isaac Newton Telescope",
+        "Large Binocular Telescope Observatory",
+        "Magellan I Walter Baade Telescope",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Nordic Optical Telescope",
+        "Spitzer Space Telescope satellite",
+        "The Southern Astrophysical Research Telescope"
+      ]
+    },
+    {
+      "pl_name": "HAT-P-12 b",
+      "n_spectra": 28,
+      "n_transmission": 24,
+      "n_jwst": 5,
+      "total_datapoints": 710,
+      "wav_span_um": [
+        0.374,
+        12.3
+      ],
+      "coverage_score": 79.85,
+      "facilities": [
+        "Asiago Observatory's Copernico Telescope",
+        "Fred Lawrence Whipple Observatory's 1.2 meter Telescope",
+        "Hubble Space Telescope satellite",
+        "Large Binocular Telescope Observatory",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Nordic Optical Telescope",
+        "STELLA Robotic Observatory",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "WASP-43 b",
+      "n_spectra": 40,
+      "n_transmission": 14,
+      "n_jwst": 9,
+      "total_datapoints": 307,
+      "wav_span_um": [
+        0.477,
+        11.75
+      ],
+      "coverage_score": 79.55,
+      "facilities": [
+        "3.58m Canada-France-Hawaii Telescope (CFHT) at Mauna Kea Observatory",
+        "Australian National University (ANU) 3.9m Anglo-Australian Telescope (AAT) at Siding Spring Observatory (SSO)",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Yepun at Paranal Observatory",
+        "European Southern Observatory (ESO)/Max Planck Gesellschaft (MPG) 2.2m Telescope at La Silla Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "LCOGT 1m telescope at Cerro Tololo Inter-American Observatory",
+        "Magellan I Walter Baade Telescope",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Observatorio Astronomico Nacional's 0.84m Telescope",
+        "Observatorio Astronomico Nacional's Harold Johnson Telescope",
+        "Observatorio del Teide's 0.8 meter Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "GJ 436 b",
+      "n_spectra": 12,
+      "n_transmission": 3,
+      "n_jwst": 6,
+      "total_datapoints": 186,
+      "wav_span_um": [
+        0.553,
+        24.0
+      ],
+      "coverage_score": 75.39,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "HD 209458 b",
+      "n_spectra": 49,
+      "n_transmission": 12,
+      "n_jwst": 2,
+      "total_datapoints": 478,
+      "wav_span_um": [
+        0.121,
+        24.0
+      ],
+      "coverage_score": 73.76,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "GJ 3470 b",
+      "n_spectra": 34,
+      "n_transmission": 33,
+      "n_jwst": 3,
+      "total_datapoints": 402,
+      "wav_span_um": [
+        0.357,
+        4.963
+      ],
+      "coverage_score": 70.71,
+      "facilities": [
+        "Calar Alto observatory's 1.23m Telescope",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "Faulkes Telescope North",
+        "Hubble Space Telescope satellite",
+        "LCOGT 1m telescope at Cerro Tololo Inter-American Observatory",
+        "LCOGT 1m telescope at McDonald Observatory",
+        "LCOGT 1m telescope at South African Astronomical Observatory",
+        "LCOGT 2m telescope at Haleakala Observatory",
+        "LCOGT 2m telescope at Siding Springs Observatory",
+        "Large Binocular Telescope Observatory",
+        "Lick Observatory's 1m Nickel Telescope",
+        "Lowell Observatory's 4.3-m Discovery Channel Telescope",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "National Astronomical Observatory of Japan's Okayama Astrophysical Observatory 0.5m Telescope",
+        "National Astronomical Observatory of Japan's Okayama Astrophysical Observatory 1.88m Telescope",
+        "Spitzer Space Telescope satellite",
+        "Steward Observatory's 1.5 meter Kuiper Telescope",
+        "Thai National Observatory's 2.4m Telescope",
+        "The Swiss Euler 1.2m Telescope",
+        "W. M. Keck Observatory"
+      ]
+    },
+    {
+      "pl_name": "GJ 341 b",
+      "n_spectra": 12,
+      "n_transmission": 12,
+      "n_jwst": 12,
+      "total_datapoints": 664,
+      "wav_span_um": [
+        3.906,
+        5.004
+      ],
+      "coverage_score": 68.19,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "eps Ind A b",
+      "n_spectra": 5,
+      "n_transmission": 0,
+      "n_jwst": 4,
+      "total_datapoints": 12,
+      "wav_span_um": [
+        1.988,
+        25.5
+      ],
+      "coverage_score": 63.02,
+      "facilities": [
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Melipal (UT3) at Paranal Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "L 168-9 b",
+      "n_spectra": 8,
+      "n_transmission": 8,
+      "n_jwst": 8,
+      "total_datapoints": 404,
+      "wav_span_um": [
+        2.883,
+        11.86
+      ],
+      "coverage_score": 61.95,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "TOI-1685 b",
+      "n_spectra": 10,
+      "n_transmission": 9,
+      "n_jwst": 10,
+      "total_datapoints": 367,
+      "wav_span_um": [
+        2.861,
+        5.155
+      ],
+      "coverage_score": 58.09,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "TOI-270 d",
+      "n_spectra": 10,
+      "n_transmission": 10,
+      "n_jwst": 8,
+      "total_datapoints": 15846,
+      "wav_span_um": [
+        0.851,
+        5.174
+      ],
+      "coverage_score": 55.65,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "TOI-5205 b",
+      "n_spectra": 8,
+      "n_transmission": 8,
+      "n_jwst": 8,
+      "total_datapoints": 3760,
+      "wav_span_um": [
+        0.52,
+        5.586
+      ],
+      "coverage_score": 54.13,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "VHS J125601.92-125723.9 b",
+      "n_spectra": 4,
+      "n_transmission": 0,
+      "n_jwst": 4,
+      "total_datapoints": 18487,
+      "wav_span_um": [
+        0.97,
+        19.8
+      ],
+      "coverage_score": 53.66,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "GJ 3090 b",
+      "n_spectra": 8,
+      "n_transmission": 8,
+      "n_jwst": 8,
+      "total_datapoints": 538,
+      "wav_span_um": [
+        0.607,
+        5.18
+      ],
+      "coverage_score": 53.15,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "WASP-19 b",
+      "n_spectra": 43,
+      "n_transmission": 25,
+      "n_jwst": 0,
+      "total_datapoints": 497,
+      "wav_span_um": [
+        0.42,
+        8.0
+      ],
+      "coverage_score": 52.66,
+      "facilities": [
+        "0.3-m Perth Exoplanet Survey Telescope",
+        "Australian National University (ANU) 3.9m Anglo-Australian Telescope (AAT) at Siding Spring Observatory (SSO)",
+        "Carnegie Institution for Science (CIS) 6.5m Landon Clay Telescope at Las Campanas Observatory (LCO)",
+        "Danish 1.54m telescope at European Southern Observatory",
+        "European Southern Observatory (ESO) 0.6m TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) at La Silla Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Yepun at Paranal Observatory",
+        "Hubble Space Telescope satellite",
+        "Las Cumbres Observatory Global Telescope Network (LCOGTN) 2m Faulkes Telescope South at Siding Spring Observatory (SSO)",
+        "Magellan I Walter Baade Telescope",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "New Technology Telescope",
+        "Spitzer Space Telescope satellite",
+        "The Swiss Euler 1.2m Telescope",
+        "Transiting Exoplanet Survey Satellite"
+      ]
+    },
+    {
+      "pl_name": "WASP-121 b",
+      "n_spectra": 29,
+      "n_transmission": 14,
+      "n_jwst": 5,
+      "total_datapoints": 5030,
+      "wav_span_um": [
+        0.235,
+        5.171
+      ],
+      "coverage_score": 50.87,
+      "facilities": [
+        "4.1m Southern Astrophysical Research (SOAR) Telescope at Cerro Pachon",
+        "Association of Universities for Research in Astronomy (AURA) 8.1m Gemini South Telescope at Cerro Pachon",
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "The Neil Gehrels Swift Observatory"
+      ]
+    },
+    {
+      "pl_name": "TRAPPIST-1 c",
+      "n_spectra": 5,
+      "n_transmission": 4,
+      "n_jwst": 4,
+      "total_datapoints": 427,
+      "wav_span_um": [
+        0.72,
+        15.0
+      ],
+      "coverage_score": 50.56,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "K2-18 b",
+      "n_spectra": 8,
+      "n_transmission": 8,
+      "n_jwst": 4,
+      "total_datapoints": 4506,
+      "wav_span_um": [
+        0.66,
+        11.791
+      ],
+      "coverage_score": 50.26,
+      "facilities": [
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "The Kepler Mission"
+      ]
+    },
+    {
+      "pl_name": "LTT 3780 c",
+      "n_spectra": 5,
+      "n_transmission": 5,
+      "n_jwst": 5,
+      "total_datapoints": 2751,
+      "wav_span_um": [
+        0.853,
+        11.793
+      ],
+      "coverage_score": 49.38,
+      "facilities": [
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission"
+      ]
+    },
+    {
+      "pl_name": "WASP-80 b",
+      "n_spectra": 28,
+      "n_transmission": 17,
+      "n_jwst": 3,
+      "total_datapoints": 421,
+      "wav_span_um": [
+        0.442,
+        4.5
+      ],
+      "coverage_score": 45.62,
+      "facilities": [
+        "Danish 1.54m telescope at European Southern Observatory",
+        "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Antu (UT1) at Paranal Observatory",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "Infrared Survey Facility",
+        "Isaac Newton Group (ING) 4.2m William Herschel Telescope (WHT) at Observatorio del Roque de los Muchachos",
+        "Max Planck Gesellschaft 2.2 meter Telescope at European Southern Observatory",
+        "Multiple Observatories",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "National Astronomical Observatory of Japan's Okayama Astrophysical Observatory 0.5m Telescope",
+        "National Astronomical Observatory of Japan's Okayama Astrophysical Observatory 1.88m Telescope",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "HAT-P-26 b",
+      "n_spectra": 18,
+      "n_transmission": 18,
+      "n_jwst": 2,
+      "total_datapoints": 586,
+      "wav_span_um": [
+        0.34,
+        5.147
+      ],
+      "coverage_score": 44.61,
+      "facilities": [
+        "0.7 m Thai Robotic Telescope (TRT)",
+        "2.4 m Thai National Telescope (TNT)",
+        "Carnegie Institution for Science (CIS) 6.5m Landon Clay Telescope at Las Campanas Observatory (LCO)",
+        "Hubble Space Telescope satellite",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Spitzer Space Telescope satellite",
+        "Transiting Exoplanet Survey Satellite"
+      ]
+    },
+    {
+      "pl_name": "HAT-P-32 b",
+      "n_spectra": 31,
+      "n_transmission": 24,
+      "n_jwst": 0,
+      "total_datapoints": 235,
+      "wav_span_um": [
+        0.31,
+        4.5
+      ],
+      "coverage_score": 44.38,
+      "facilities": [
+        "Association of Universities for Research in Astronomy (AURA) 8.1m Frederick C. Gillett Gemini North Telescope at Mauna Kea Observatory",
+        "Calar Alto Observatory&apos;s 1.2 meter Telescope",
+        "Calar Alto Observatory&apos;s 2.2 meter Telescope",
+        "Calar Alto Observatory's 2.2 meter Telescope",
+        "California Institute of Technology 5.1m (200inch) Hale Telescope at Palomar Observatory",
+        "Cassini 1.52m Telescope",
+        "Fred Lawrence Whipple Observatory's 1.2 meter Telescope",
+        "Gran Telescopio CANARIAS 10.4m telescope",
+        "Hubble Space Telescope satellite",
+        "Isaac Newton Group (ING) 4.2m William Herschel Telescope (WHT) at Observatorio del Roque de los Muchachos",
+        "Large Binocular Telescope Observatory",
+        "Multiple Observatories",
+        "National Autonomous University of Mexico (UNAM) 0.84m Telescope at El Observatorio Astronomico Nacional/Sierra San Pedro Martir (OAN/SPM)",
+        "Spitzer Space Telescope satellite"
+      ]
+    },
+    {
+      "pl_name": "HR 8799 c",
+      "n_spectra": 10,
+      "n_transmission": 0,
+      "n_jwst": 6,
+      "total_datapoints": 8938,
+      "wav_span_um": [
+        1.16,
+        11.3
+      ],
+      "coverage_score": 44.28,
+      "facilities": [
+        "Association of Universities for Research in Astronomy (AURA) 8.1m Gemini South Telescope at Cerro Pachon",
+        "Large Binocular Telescope Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Subaru Telescope"
+      ]
+    },
+    {
+      "pl_name": "HR 8799 d",
+      "n_spectra": 10,
+      "n_transmission": 0,
+      "n_jwst": 6,
+      "total_datapoints": 8938,
+      "wav_span_um": [
+        1.16,
+        11.3
+      ],
+      "coverage_score": 44.28,
+      "facilities": [
+        "Association of Universities for Research in Astronomy (AURA) 8.1m Gemini South Telescope at Cerro Pachon",
+        "Large Binocular Telescope Observatory",
+        "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+        "Subaru Telescope"
+      ]
+    }
+  ],
+  "api_access_transparency_note": "NASA Exoplanet Archive `spectra` exposes full metadata (1,898 records including JWST) via TAP, while numeric data points for transmission spectra are directly queryable via TAP `transitspec` (including WASP-39 b's 1,488 JWST+HST bins, K2-18 b, HD 209458 b, HD 189733 b, WASP-96 b, GJ 1214 b, etc.). Newer Firefly-only spectra (e.g. TRAPPIST-1 JWST tables) are honestly inventoried without fabrication."
+}

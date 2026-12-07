@@ -166,6 +166,21 @@ def cmd_audit() -> int:
             )
             if not u_ok:
                 all_ok = False
+        v5_path = root / "results" / "spectral_frontier" / "exp_088_adversarial_refutation.json"
+        v5_syn = root / "results" / "spectral_frontier" / "exp_090_integrated_synthesis.json"
+        if v5_path.exists() and v5_syn.exists():
+            v5 = json.loads(v5_path.read_text(encoding="utf-8"))
+            vs = json.loads(v5_syn.read_text(encoding="utf-8")).get("summary_metrics", {})
+            v5_ok = bool(v5.get("all_passed")) and int(vs.get("new_independent_tess_stars_mined", 0)) >= 500
+            print(
+                f"[{'PASS' if v5_ok else 'FAIL'}] Phase V SPECTRAL FRONTIER (EXP-065..090): "
+                f"{v5.get('checks_passed')}/{v5.get('checks_total')} checks, "
+                f"{vs.get('new_independent_tess_stars_mined')} TESS stars, "
+                f"{vs.get('real_exoplanet_atmospheres_retrieved')} real atmospheres, "
+                f"{vs.get('fine_res_radio_scans_2_79hz')} fine-res 2.79 Hz scans"
+            )
+            if not v5_ok:
+                all_ok = False
     if all_ok:
         print("ALL SCIENTIFIC & MATHEMATICAL INVARIANTS VERIFIED")
         return 0

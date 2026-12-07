@@ -1,0 +1,287 @@
+{
+  "experiment": "EXP-081",
+  "title": "Radio Frontier v2: True Fine-Spectral-Resolution (~2.79 Hz) HTTP-206 Investigation of TRAPPIST-1 at 2138.670444 MHz",
+  "evidence_origin": "OBSERVATIONAL_REAL",
+  "novelty_level": "N0_HIGH_RES_RFI_VETTING",
+  "target_frequency_investigated_mhz": 2138.670444,
+  "fcc_itu_band_allocation": "2110-2155 MHz US AWS-1 / LTE Cellular & Fixed Mobile Downlink Band",
+  "n_fine_res_scans_analyzed": 8,
+  "all_scans_doppler_physically_resolved": true,
+  "zero_waste_http206_savings": {
+    "bytes_downloaded_via_http206": 1589248,
+    "mb_downloaded": 1.59,
+    "gb_full_files_avoided": 6.44
+  },
+  "trappist1_2138mhz_fine_res_verdict": "TERRESTRIAL_RFI_OR_BAND_NOISE_NO_SURVIVING_ON_ONLY_DRIFTING_TECHNOSIGNATURE",
+  "surviving_on_only_drifting_hits": [],
+  "epoch1_cadence_scans": [
+    {
+      "epoch_group": "EPOCH1_2138MHZ_CADENCE",
+      "source_name": "DIAG_TRAPPIST1",
+      "filename": "blc00_guppi_57807_75725_DIAG_TRAPPIST1_0015.gpuspec.0000.fil",
+      "url": "http://blpd0.ssl.berkeley.edu/trappist/blc00_guppi_57807_75725_DIAG_TRAPPIST1_0015.gpuspec.0000.fil",
+      "is_off_pointing": false,
+      "mjd_start": 57807.876447,
+      "df_hz": 2.794,
+      "tsamp_s": 18.2536,
+      "n_time": 3,
+      "duration_s": 54.76,
+      "slice_freq_mhz": [
+        2138.647558,
+        2138.693331
+      ],
+      "http206_bytes_downloaded": 198656,
+      "full_file_bytes_avoided": 805108106,
+      "doppler_resolvability_audit": {
+        "status": "DOPPLER_RESOLVED",
+        "physically_resolvable": true,
+        "df_hz": 2.794,
+        "duration_s": 54.7608,
+        "drift_resolution_hz_s": 0.051021,
+        "drift_uncertainty_hz_s": 0.025511,
+        "max_grid_channels_crossed": 78.3987,
+        "measured_channels_crossed": 0.0,
+        "boundary_pinned": false,
+        "estimated_degenerate_grid_trials": 1,
+        "reason": "Physically resolved: 0.00 channels traversed over 54.8 s (drift resolution = +/-0.0510 Hz/s)."
+      },
+      "max_snr": 250.602,
+      "n_hits_ge10": 7,
+      "n_stationary_rfi_hits": 1,
+      "n_drifting_hits": 6,
+      "top_5_hits": [
+        {
+          "freq_mhz": 2138.671874,
+          "drift_hz_s": 0.0,
+          "snr": 250.6,
+          "sk": 0.001
+        },
+        {
+          "freq_mhz": 2138.671776,
+          "drift_hz_s": 2.65,
+          "snr": 86.26,
+          "sk": 0.032
+        },
+        {
+          "freq_mhz": 2138.672011,
+          "drift_hz_s": -3.75,
+          "snr": 85.26,
+          "sk": 0.002
+        },
+        {
+          "freq_mhz": 2138.671826,
+          "drift_hz_s": 2.55,
+          "snr": 84.92,
+          "sk": 0.05
+        },
+        {
+          "freq_mhz": 2138.671932,
+          "drift_hz_s": -3.15,
+          "snr": 84.18,
+          "sk": 0.009
+        }
+      ]
+    },
+    {
+      "epoch_group": "EPOCH1_2138MHZ_CADENCE",
+      "source_name": "DIAG_TRAPPIST1_OFF",
+      "filename": "blc00_guppi_57807_75805_DIAG_TRAPPIST1_OFF_0016.gpuspec.0000.fil",
+      "url": "http://blpd0.ssl.berkeley.edu/trappist/blc00_guppi_57807_75805_DIAG_TRAPPIST1_OFF_0016.gpuspec.0000.fil",
+      "is_off_pointing": true,
+      "mjd_start": 57807.877373,
+      "df_hz": 2.794,
+      "tsamp_s": 18.2536,
+      "n_time": 3,
+      "duration_s": 54.76,
+      "slice_freq_mhz": [
+        2138.647558,
+        2138.693331
+      ],
+      "http206_bytes_downloaded": 198656,
+      "full_file_bytes_avoided": 805108114,
+      "doppler_resolvability_audit": {
+        "status": "DOPPLER_RESOLVED",
+        "physically_resolvable": true,
+        "df_hz": 2.794,
+        "duration_s": 54.7608,
+        "drift_resolution_hz_s": 0.051021,
+        "drift_uncertainty_hz_s": 0.025511,
+        "max_grid_channels_crossed": 78.3987,
+        "measured_channels_crossed": 0.0,
+        "boundary_pinned": false,
+        "estimated_degenerate_grid_trials": 1,
+        "reason": "Physically resolved: 0.00 channels traversed over 54.8 s (drift resolution = +/-0.0510 Hz/s)."
+      },
+      "max_snr": 662.821,
+      "n_hits_ge10": 5,
+      "n_stationary_rfi_hits": 1,
+      "n_drifting_hits": 4,
+      "top_5_hits": [
+        {
+          "freq_mhz": 2138.671874,
+          "drift_hz_s": 0.0,
+          "snr": 662.82,
+          "sk": 0.001
+        },
+        {
+          "freq_mhz": 2138.671812,
+          "drift_hz_s": 3.35,
+          "snr": 228.05,
+          "sk": 0.021
+        },
+        {
+          "freq_mhz": 2138.671935,
+          "drift_hz_s": -3.4,
+          "snr": 226.08,
+          "sk": 0.003
+        },
+        {
+          "freq_mhz": 2138.671731,
+          "drift_hz_s": 3.9,
+          "snr": 216.13,
+          "sk": 0.011
+        },
+        {
+          "freq_mhz": 2138.671997,
+          "drift_hz_s": -3.4,
+          "snr": 214.61,
+          "sk": 0.01
+        }
+      ]
+    },
+    {
+      "epoch_group": "EPOCH1_2138MHZ_CADENCE",
+      "source_name": "DIAG_TRAPPIST1",
+      "filename": "blc00_guppi_57807_75885_DIAG_TRAPPIST1_0017.gpuspec.0000.fil",
+      "url": "http://blpd0.ssl.berkeley.edu/trappist/blc00_guppi_57807_75885_DIAG_TRAPPIST1_0017.gpuspec.0000.fil",
+      "is_off_pointing": false,
+      "mjd_start": 57807.878299,
+      "df_hz": 2.794,
+      "tsamp_s": 18.2536,
+      "n_time": 3,
+      "duration_s": 54.76,
+      "slice_freq_mhz": [
+        2138.647558,
+        2138.693331
+      ],
+      "http206_bytes_downloaded": 198656,
+      "full_file_bytes_avoided": 805108106,
+      "doppler_resolvability_audit": {
+        "status": "DOPPLER_RESOLVED",
+        "physically_resolvable": true,
+        "df_hz": 2.794,
+        "duration_s": 54.7608,
+        "drift_resolution_hz_s": 0.051021,
+        "drift_uncertainty_hz_s": 0.025511,
+        "max_grid_channels_crossed": 78.3987,
+        "measured_channels_crossed": 0.0,
+        "boundary_pinned": false,
+        "estimated_degenerate_grid_trials": 1,
+        "reason": "Physically resolved: 0.00 channels traversed over 54.8 s (drift resolution = +/-0.0510 Hz/s)."
+      },
+      "max_snr": 50.49,
+      "n_hits_ge10": 6,
+      "n_stationary_rfi_hits": 1,
+      "n_drifting_hits": 5,
+      "top_5_hits": [
+        {
+          "freq_mhz": 2138.671874,
+          "drift_hz_s": 0.0,
+          "snr": 50.49,
+          "sk": 0.001
+        },
+        {
+          "freq_mhz": 2138.671739,
+          "drift_hz_s": 3.65,
+          "snr": 19.79,
+          "sk": 0.002
+        },
+        {
+          "freq_mhz": 2138.671784,
+          "drift_hz_s": 2.45,
+          "snr": 19.76,
+          "sk": 0.031
+        },
+        {
+          "freq_mhz": 2138.67198,
+          "drift_hz_s": -2.9,
+          "snr": 19.76,
+          "sk": 0.045
+        },
+        {
+          "freq_mhz": 2138.671927,
+          "drift_hz_s": -2.9,
+          "snr": 17.82,
+          "sk": 0.001
+        }
+      ]
+    },
+    {
+      "epoch_group": "EPOCH1_2138MHZ_CADENCE",
+      "source_name": "DIAG_TRAPPIST1_OFF",
+      "filename": "blc00_guppi_57807_75965_DIAG_TRAPPIST1_OFF_0018.gpuspec.0000.fil",
+      "url": "http://blpd0.ssl.berkeley.edu/trappist/blc00_guppi_57807_75965_DIAG_TRAPPIST1_OFF_0018.gpuspec.0000.fil",
+      "is_off_pointing": true,
+      "mjd_start": 57807.879225,
+      "df_hz": 2.794,
+      "tsamp_s": 18.2536,
+      "n_time": 3,
+      "duration_s": 54.76,
+      "slice_freq_mhz": [
+        2138.647558,
+        2138.693331
+      ],
+      "http206_bytes_downloaded": 198656,
+      "full_file_bytes_avoided": 805108114,
+      "doppler_resolvability_audit": {
+        "status": "DOPPLER_RESOLVED",
+        "physically_resolvable": true,
+        "df_hz": 2.794,
+        "duration_s": 54.7608,
+        "drift_resolution_hz_s": 0.051021,
+        "drift_uncertainty_hz_s": 0.025511,
+        "max_grid_channels_crossed": 78.3987,
+        "measured_channels_crossed": 0.0,
+        "boundary_pinned": false,
+        "estimated_degenerate_grid_trials": 1,
+        "reason": "Physically resolved: 0.00 channels traversed over 54.8 s (drift resolution = +/-0.0510 Hz/s)."
+      },
+      "max_snr": 83.567,
+      "n_hits_ge10": 7,
+      "n_stationary_rfi_hits": 1,
+      "n_drifting_hits": 6,
+      "top_5_hits": [
+        {
+          "freq_mhz": 2138.671874,
+          "drift_hz_s": 0.0,
+          "snr": 83.57,
+          "sk": 0.0
+        },
+        {
+          "freq_mhz": 2138.671818,
+          "drift_hz_s": 3.1,
+          "snr": 30.9,
+          "sk": 0.003
+        },
+        {
+          "freq_mhz": 2138.671966,
+          "drift_hz_s": -2.55,
+          "snr": 30.6,
+          "sk": 0.009
+        },
+        {
+          "freq_mhz": 2138.671728,
+          "drift_hz_s": 3.95,
+          "snr": 29.45,
+          "sk": 0.001
+        },
+        {
+          "freq_mhz": 2138.671918,
+          "drift_hz_s": -1.25,
+          "snr": 28.31,
+          "sk": 0.009
+        }
+      ]
+    }
+  ]
+}

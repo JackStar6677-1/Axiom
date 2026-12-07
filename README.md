@@ -6,10 +6,10 @@
 
 [![CI](https://github.com/JackStar6677-1/Axiom/actions/workflows/ci.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/actions/workflows/ci.yml)
 [![Release Binaries](https://github.com/JackStar6677-1/Axiom/actions/workflows/release.yml/badge.svg)](https://github.com/JackStar6677-1/Axiom/releases)
-[![Version](https://img.shields.io/badge/version-v0.4.0%20THE%20UNSEEN-0ea5e9?style=flat-square)](PROGRESS.md)
+[![Version](https://img.shields.io/badge/version-v0.5.0%20SPECTRAL%20FRONTIER-0ea5e9?style=flat-square)](PROGRESS.md)
 [![Rust](https://img.shields.io/badge/Rust-axiom__core%20(7%2F7)-ea580c?style=flat-square&logo=rust&logoColor=white)](rust/Cargo.toml)
-[![Python](https://img.shields.io/badge/Python-3.12%2B%20(42%2F42)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
-[![Invariants](https://img.shields.io/badge/invariants-28%2F28%20verified-10b981?style=flat-square)](VALIDATION.md)
+[![Python](https://img.shields.io/badge/Python-3.12%2B%20(50%2F50)-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Invariants](https://img.shields.io/badge/invariants-29%2F29%20verified-10b981?style=flat-square)](VALIDATION.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-475569?style=flat-square)](LICENSE)
 
 <p>
@@ -38,7 +38,7 @@
 > **Guiding Principle:** *Do not break the laws of reality. Discover the laws we have yet to understand.*  
 > **Verification Standard:** *Real data as foundation. Mathematics as language. Simulation as laboratory. Reproducible evidence as criterion of truth.*
 
-- **Independent CI verification:** Every push runs **GitHub Actions CI** on clean `ubuntu-latest` and `windows-latest` runners, compiling `axiom-cli` from scratch and executing `cargo test --release` (7/7), `AXIOM_REQUIRE_RUST=1 uv run pytest -v` (26/26), and `uv run axiom audit` (26/26 invariants).
+- **Independent CI verification:** Every push runs **GitHub Actions CI** on clean `ubuntu-latest` and `windows-latest` runners, compiling `axiom-cli` from scratch and executing `cargo test --release` (7/7), `AXIOM_REQUIRE_RUST=1 uv run pytest -v` (50/50), and `uv run axiom audit` (29/29 invariants).
 - **Zero fabricated detections:** AXIOM reports **0 confirmed extraterrestrial technosignatures** across `5.66M` real Green Bank Telescope channels, leaves `08_Origen_Desconocido/` empty of synthetic audio, and records unreachable external APIs in `data/manifest.json` without substitution.
 - **Documented self-correction:** Phase III audited and overturned premature Phase II conclusions — resolving `GW170814` arrival-lag closure (`-7.08 ms` → `0.0000 ms`), refuting a continuous birdie label on `OFF-1` via time-bin burst forensics, and exposing real cross-pointing background shift (`80/80` FPs) to reject uncalibrated `"0.00 FA/hr"` claims.
 
@@ -56,7 +56,8 @@
 | **Gravitational-Wave Events** | **`4` real GWOSC mergers** (`11` HDF5 streams) | `GW150914`, `GW170814`, `GW170817`, `GW190521` (`352` detector-s) |
 | **Space Weather & Exoplanets** | **`168 h` GOES-18/Kp + `51.3 h` RTSW + `501` planets** | NOAA SWPC live feeds + NASA Exoplanet Archive TAP (`400` transit spectra) |
 | **Phase IV: THE UNSEEN (`EXP-053`..`064`)** | **`116` new real obs across `5` instruments + `6,476` exoplanets** | GBT, Parkes, TESS, Kepler, LIGO/Virgo · `12/12` adversarial refutation PASS |
-| **Automated CI Verification** | **`7/7` Rust + `42/42` Pytest + `28/28` Invariants** | Verified on clean Ubuntu & Windows GitHub Actions runners |
+| **Phase V: SPECTRAL FRONTIER (`EXP-065`..`090`)** | **`540` new TESS stars · `24` real exoplanet atmospheres · `8` fine-res `2.79 Hz` scans** | `1,898` NASA spectra · `33` super-iron catalog audits · isolated `NEXUS v3` · `14/14` refutation PASS |
+| **Automated CI Verification** | **`7/7` Rust + `50/50` Pytest + `29/29` Invariants** | Verified on clean Ubuntu & Windows GitHub Actions runners |
 | **AXIOM Auditory Lab** | **`13` signals · `136` audio files (`65 WAV` + `71 MP3`)** | 5 processing variants + spectrograms + `GUIA_DE_ESCUCHA.docx` + WebAudio UI |
 | **Code & Knowledge Graph** | **`1,063` nodes · `2,155` edges · `95` communities** | [graphify-out/GRAPH_REPORT.md](graphify-out/GRAPH_REPORT.md) |
 
@@ -141,7 +142,7 @@ All figures below are direct outputs from measured runs stored under `results/fi
 | :--- | :--- | :--- |
 | **Rust Core** (`rust/src/`) | `spectrum.rs`, `genesis.rs`, `nexus.rs`, `continuum.rs` | Rayon parallel Doppler de-drifting, FFT/PSD, I/Q check, 4th-order Yoshida symplectic Klein-Gordon PDE, coupled 2-sector field bridge, RK4 Schwarzschild geodesics & Morris-Thorne NEC violation auditing. |
 | **Observational Forensics** | `atlas.py`, `geolocator.py`, `phase3_audit.py`, `historical_lab.py`, `unknown_signals.py` | SHA-256 dataset ingestion, **AXIOM GEOLOCATOR** (GUPPI RAW Range Stokes, SGP4 historical TLEs, JPL Horizons, MAST/HEASARC/ERA5, interactive Sky/Earth/3D maps), `GW170814` matched-filter closure, 6-scan GBT ABACAD forensics, Kepler Q16 photometry, Hilbert/Cepstrum/LZ76/DWT OOD detection. |
-| **Physics & Astrobiology** | `nexus_ssh.py`, `quantum.py`, `bios_v3.py`, `beyond.py`, `discovery.py` | Resonant QPSK + Hamming(7,4) + CRC-8 full-duplex portal protocol, Lindblad capacity & GJW no-signaling, independent photochemical ODE worlds, Fisher observability horizons, blind SINDy recovery, 7-role Scientific Committee. |
+| **Physics & Astrobiology** | `atmos.py`, `nexus_ssh.py`, `quantum.py`, `bios_v3.py`, `beyond.py`, `discovery.py` | 36-layer spherical slant-path exoplanet transmission radiative transfer & M-dwarf TLSE Bayesian retrieval (`AXIOM ATMOS`), isolated `NEXUS v3` continuous-field protocol, Lindblad capacity & GJW no-signaling, unbiased non-terrestrial photochemical ODEs (`Bios v5`), blind SINDy recovery & degeneracy auditing. |
 | **Observatory & Audio** | `observatory.py`, `auditory_lab.py`, `desktop_entry.py`, `ecosystem/astrocontrol_server.py` | Local web observatory (`http://127.0.0.1:8765`), WebAudio scientific player (0.25×–2× speed, biquad filters, live FFT), 11-folder WAV+MP3 generator, live 50-antenna 86-byte TCP bridge (`127.0.0.1:9000`), audited `omnisky-miner` adapter. |
 
 ---

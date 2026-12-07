@@ -45,6 +45,7 @@ build/
 .DS_Store
 Thumbs.db
 
-# Phase IV intermediate waveform/cutout arrays (JSON checkpoints & PNG figures remain tracked)
+# Phase IV & V intermediate waveform/cutout arrays (JSON checkpoints & PNG figures remain tracked)
 results/the_unseen/*.npz
+results/spectral_frontier/*.npz
 
